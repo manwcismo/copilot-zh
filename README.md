@@ -1,5 +1,7 @@
 # copilot-zh · GitHub Copilot 桌面版底层汉化工程
 
+> ⚠️ **仅供个人学习与研究**：请只在自己的机器上使用，不要对外分发修改后的 `github.zh.exe`。本项目与 GitHub / Microsoft 无任何关联，也未获其授权或认可；使用前请自行确认符合 GitHub Copilot 的许可协议与所在地法律。
+
 把 GitHub Copilot 桌面版（Tauri v2 应用）的界面**直接汉化进 `github.exe` 本体**，不使用注入、preload、插件或外部补丁文件。
 
 > 逆向目标版本：**2.102.0**（不同版本偏移会变，流水线里的 `discover` 会自动重新定位）。
@@ -117,4 +119,6 @@ powershell -ExecutionPolicy Bypass -File .\restore.ps1
 
 ## 许可
 
-本仓库的脚本与译表可自由参考、复用。GitHub Copilot 本身的全部权利归 GitHub / Microsoft 所有；本项目与 GitHub 无关，也未获其认可。
+- 本仓库的脚本与译表以 [MIT](LICENSE) 许可发布，可自由参考、复用。
+- 译表由 GitHub Copilot 界面文案派生，原文权利仍归 GitHub / Microsoft 所有；GitHub Copilot 本身的全部权利也归 GitHub / Microsoft 所有。本项目与 GitHub 无关，也未获其认可。
+- **鸣谢**：[brotli](https://github.com/google/brotli)（资源解压/重压）、[pefile](https://github.com/erocarrera/pefile)（PE 资源表解析），以及所有让这套流水线跑起来的开源工具作者。
