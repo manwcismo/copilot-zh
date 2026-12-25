@@ -1,0 +1,1607 @@
+{"i":11271,"zh":"无响应"}
+{"i":11272,"zh":"不安全的 URL"}
+{"i":11273,"zh":"无法限定范围"}
+{"i":11274,"zh":"未共享的浏览器标签页"}
+{"i":11275,"zh":"非结构化转换"}
+{"i":11276,"zh":"不支持的协议。使用 GitHub Enterprise Cloud 进行身份验证时仅支持 HTTPS。"}
+{"i":11277,"zh":"未命名操作"}
+{"i":11278,"zh":"未命名提交"}
+{"i":11279,"zh":"未命名文档"}
+{"i":11280,"zh":"未命名笔记"}
+{"i":11281,"zh":"未命名演示文稿"}
+{"i":11282,"zh":"未命名电子表格"}
+{"i":11283,"zh":"未跟踪的应用自有根目录"}
+{"i":11284,"zh":"未跟踪的根目录"}
+{"i":11285,"zh":"未验证"}
+{"i":11286,"zh":"上移和下移"}
+{"i":11287,"zh":"为任意提示词提供最新的代码文档"}
+{"i":11288,"zh":"全部更新"}
+{"i":11289,"zh":"更新之前附加到链接议题的制品。"}
+{"i":11290,"zh":"更新应用授权"}
+{"i":11291,"zh":"更新指派对象"}
+{"i":11292,"zh":"更新可访问此仓库的 GitHub 账户的授权。"}
+{"i":11293,"zh":"更新使用连接器的授权"}
+{"i":11294,"zh":"更新授权，尚不支持"}
+{"i":11295,"zh":"更新正文"}
+{"i":11296,"zh":"更新已推迟，直至有兼容版本可用。你的数据未被更改。"}
+{"i":11297,"zh":"更新正在进行中。"}
+{"i":11298,"zh":"更新议题制品提示词"}
+{"i":11299,"zh":"更新标签"}
+{"i":11300,"zh":"更新消息"}
+{"i":11301,"zh":"从源代码更新或生成文档。"}
+{"i":11302,"zh":"更新插件"}
+{"i":11303,"zh":"更新已推迟"}
+{"i":11304,"zh":"更新优先级"}
+{"i":11305,"zh":"更新已排队消息"}
+{"i":11306,"zh":"企业策略要求更新"}
+{"i":11307,"zh":"更新幻灯片"}
+{"i":11308,"zh":"更新电子表格"}
+{"i":11309,"zh":"更新仍在进行中"}
+{"i":11310,"zh":"更新变更日志"}
+{"i":11311,"zh":"使用合并提交更新"}
+{"i":11312,"zh":"使用变基更新"}
+{"i":11313,"zh":"已更新 "}
+{"i":11314,"zh":"最近一个月内更新过"}
+{"i":11315,"zh":"已为以下对象更新记忆："}
+{"i":11316,"zh":"已更新计划任务"}
+{"i":11317,"zh":"已更新待办列表"}
+{"i":11318,"zh":"更新之前附加到链接的 GitHub 议题的制品。"}
+{"i":11319,"zh":"将本会话的分支更新到其基线——按需变基或合并。"}
+{"i":11320,"zh":"正在全部更新…"}
+{"i":11321,"zh":"正在更新筛选器..."}
+{"i":11322,"zh":"正在更新优先级...请稍候。"}
+{"i":11323,"zh":"正在更新优先级…请稍候。"}
+{"i":11324,"zh":"正在更新优先级…会话选择不可用。"}
+{"i":11325,"zh":"正在更新必需的插件"}
+{"i":11326,"zh":"正在更新计划任务"}
+{"i":11327,"zh":"正在更新登录时启动设置。"}
+{"i":11328,"zh":"正在更新待办列表"}
+{"i":11329,"zh":"正在更新小组件"}
+{"i":11330,"zh":"正在更新你的小组件..."}
+{"i":11331,"zh":"升级 Copilot"}
+{"i":11332,"zh":"升级过时的依赖并修复破坏性变更。"}
+{"i":11333,"zh":"升级套餐"}
+{"i":11334,"zh":"升级后即可超过上限继续使用。"}
+{"i":11335,"zh":"升级以继续。"}
+{"i":11336,"zh":"升级优先于其他所有临近上限的情形。"}
+{"i":11337,"zh":"当没有额外预算覆盖用量时，优先提示升级。"}
+{"i":11338,"zh":"升级你的 Copilot 套餐，获得更高的用量上限、高级模型、AI 审查等。"}
+{"i":11339,"zh":"上传文件"}
+{"i":11340,"zh":"上传来自 "}
+{"i":11341,"zh":"将调试日志归档上传为秘密 gist。"}
+{"i":11342,"zh":"正在上传调试日志…"}
+{"i":11343,"zh":"将文件上传为制品失败。"}
+{"i":11344,"zh":"上栈"}
+{"i":11345,"zh":"上游跟踪分支（若已设置）；无上游时为「none」。"}
+{"i":11346,"zh":"用量和套餐"}
+{"i":11347,"zh":"用量和套餐数据需要 GitHub Copilot 访问权限。请订阅 Copilot，或连接模型提供方，以使用你自己的模型继续。"}
+{"i":11348,"zh":"共享屏幕时会隐藏用量和套餐详情。"}
+{"i":11349,"zh":"使用 "}
+{"i":11350,"zh":"使用「/sandbox on」或「/sandbox off」。"}
+{"i":11351,"zh":"使用 /remote off 禁用。"}
+{"i":11352,"zh":"请使用不超过 2,000 个字符。"}
+{"i":11353,"zh":"请使用不超过 200 个字符。"}
+{"i":11354,"zh":"使用「全部批准」"}
+{"i":11355,"zh":"使用「协助」"}
+{"i":11356,"zh":"为终端启用 GPU 加速或 DOM 渲染器。"}
+{"i":11357,"zh":"为此项目使用自定义分支前缀。"}
+{"i":11358,"zh":"使用其他账户"}
+{"i":11359,"zh":"使用 443 端口的完整限定 GitHub Enterprise Server HTTPS 主机名，不要带路径、查询或片段。"}
+{"i":11360,"zh":"请使用不含斜杠的名称。"}
+{"i":11361,"zh":"使用管理员绕过，无需完成每一项必需步骤即可合并。"}
+{"i":11362,"zh":"使用精确的模型名称或 ID，或运行 /model 选择一个。"}
+{"i":11363,"zh":"使用另一个已登录的 GitHub 账户。"}
+{"i":11364,"zh":"使用方向键移动此铅笔标注。"}
+{"i":11365,"zh":"用于无需在本地克隆的云会话。"}
+{"i":11366,"zh":"使用 manual、assisted、allow-all 或 show。"}
+{"i":11367,"zh":"使用 on、off 或 show。"}
+{"i":11368,"zh":"在此主机上使用或克隆该仓库。"}
+{"i":11369,"zh":"使用 agency harness 及其功能。"}
+{"i":11370,"zh":"使用我在表单中选择的答案。"}
+{"i":11371,"zh":"使用默认智能体"}
+{"i":11372,"zh":"使用精确的模型 ID，或运行 /model 选择一个。"}
+{"i":11373,"zh":"使用我为该任务附加的文件。"}
+{"i":11374,"zh":"使用浅色或深色主题，或跟随系统。"}
+{"i":11375,"zh":"改用拉取请求的链接。"}
+{"i":11376,"zh":"在应用各处使用同一密钥。"}
+{"i":11377,"zh":"使用与你的 shell 匹配的版本。"}
+{"i":11378,"zh":"使用此 MCP 工具"}
+{"i":11379,"zh":"使用此文件夹"}
+{"i":11380,"zh":"用于非 GitHub 仓库，或无需应用访问权限的私有仓库。"}
+{"i":11381,"zh":"使用显卡绘制终端。若出现显示问题请关闭此项。"}
+{"i":11382,"zh":"已使用"}
+{"i":11383,"zh":"已使用 "}
+{"i":11384,"zh":"默认用于项目与会话"}
+{"i":11385,"zh":"用于与 GitHub 交互。"}
+{"i":11386,"zh":"用于仓库操作与工作树管理。"}
+{"i":11387,"zh":"用户代理"}
+{"i":11388,"zh":"用户配置"}
+{"i":11389,"zh":"用户扩展"}
+{"i":11390,"zh":"用户输入"}
+{"i":11391,"zh":"用户消息"}
+{"i":11392,"zh":"用户资料和设置"}
+{"i":11393,"zh":"用户跳过："}
+{"i":11394,"zh":"UserAccounts"}
+{"i":11395,"zh":"UserGroup"}
+{"i":11396,"zh":"UserGuest"}
+{"i":11397,"zh":"正在使用 "}
+{"i":11398,"zh":"正在使用系统可执行文件"}
+{"i":11399,"zh":"正在使用默认智能体"}
+{"i":11400,"zh":"实用工具"}
+{"i":11401,"zh":"VHDL"}
+{"i":11402,"zh":"VOID IMPORT RETURNS DEFINE LOAD FILTER FOREACH ORDER CUBE DISTINCT COGROUP JOIN CROSS UNION SPLIT INTO IF OTHERWISE ALL AS BY USING INNER OUTER ONSCHEMA PARALLEL PARTITION GROUP AND OR NOT GENERATE FLATTEN ASC DESC IS STREAM THROUGH STORE MAPREDUCE SHIP CACHE INPUT OUTPUT STDERROR STDIN STDOUT LIMIT SAMPLE LEFT RIGHT FULL EQ GT LT GTE LTE NEQ MATCHES TRUE FALSE DUMP"}
+{"i":11403,"zh":"VOX"}
+{"i":11404,"zh":"Vaaya"}
+{"i":11405,"zh":"Vagrantfile"}
+{"i":11406,"zh":"值超出范围"}
+{"i":11407,"zh":"你在此输入的值（包括令牌）会像其他 MCP 服务器一样保存在你的 MCP 配置文件中。"}
+{"i":11408,"zh":"Vaporizer Turquoise"}
+{"i":11409,"zh":"VarSpec"}
+{"i":11410,"zh":"保管库"}
+{"i":11411,"zh":"Velocity Random"}
+{"i":11412,"zh":"Venomseven Nslookup"}
+{"i":11413,"zh":"Vercel Next Dev Tools"}
+{"i":11414,"zh":"验证 SSH 主机"}
+{"i":11415,"zh":"在信任此指纹之前，请与主机管理员核实。若不一致，请取消连接。"}
+{"i":11416,"zh":"Verilog"}
+{"i":11417,"zh":"版本错误"}
+{"i":11418,"zh":"版本号超出范围"}
+{"i":11419,"zh":"版本不可用"}
+{"i":11420,"zh":"版本值超出范围"}
+{"i":11421,"zh":"用于连接远程环境的版本。"}
+{"i":11422,"zh":"非常不满意"}
+{"i":11423,"zh":"非常满意"}
+{"i":11424,"zh":"查看 PR"}
+{"i":11425,"zh":"查看你所在组织目录中的插件。"}
+{"i":11426,"zh":"查看全部"}
+{"i":11427,"zh":"在 GitHub 上查看所有提交"}
+{"i":11428,"zh":"以平台视角查看"}
+{"i":11429,"zh":"以角色视角查看"}
+{"i":11430,"zh":"查看文档"}
+{"i":11431,"zh":"查看文档。将在新浏览器标签页中打开。"}
+{"i":11432,"zh":"在「自定义」中查看"}
+{"i":11433,"zh":"在「议题」中查看"}
+{"i":11434,"zh":"在「拉取请求」中查看"}
+{"i":11435,"zh":"查看议题"}
+{"i":11436,"zh":"在 GitHub 上查看议题"}
+{"i":11437,"zh":"查看键盘快捷键"}
+{"i":11438,"zh":"已达到查看上限"}
+{"i":11439,"zh":"视图模式"}
+{"i":11440,"zh":"在 GitHub 上查看..."}
+{"i":11441,"zh":"仅查看 — 渲染后的文档与编辑器模型不同步。"}
+{"i":11442,"zh":"查看打开的拉取请求详情"}
+{"i":11443,"zh":"查看选项"}
+{"i":11444,"zh":"查看插件详情"}
+{"i":11445,"zh":"查看策略说明"}
+{"i":11446,"zh":"查看策略说明。将在新浏览器标签页中打开。"}
+{"i":11447,"zh":"查看结果 JSON"}
+{"i":11448,"zh":"查看运行"}
+{"i":11449,"zh":"从另一台设备查看会话活动"}
+{"i":11450,"zh":"查看会话历史与活动记录。"}
+{"i":11451,"zh":"查看技术详情"}
+{"i":11452,"zh":"查看最新版本以下载并安装更新"}
+{"i":11453,"zh":"查看用量和套餐…"}
+{"i":11454,"zh":"视口"}
+{"i":11455,"zh":"视口未能稳定"}
+{"i":11456,"zh":"视图"}
+{"i":11457,"zh":"虚拟内存"}
+{"i":11458,"zh":"已复制虚拟化跟踪信息"}
+{"i":11459,"zh":"Visibility abstract final static"}
+{"i":11460,"zh":"可见的自动化"}
+{"i":11461,"zh":"在已登录的 Chromium 中可见的本地浏览器自动化，可选择启用策略与审计。"}
+{"i":11462,"zh":"可见行"}
+{"i":11463,"zh":"可见范围"}
+{"i":11464,"zh":"VisuallyHidden"}
+{"i":11465,"zh":"语音在合并或删除等风险操作前会先询问。「发送」会等待 1.5 秒。按 Esc 取消。"}
+{"i":11466,"zh":"语音只能允许一次。"}
+{"i":11467,"zh":"语音无法按下此类控件。"}
+{"i":11468,"zh":"语音命令，最新在前"}
+{"i":11469,"zh":"语音控制"}
+{"i":11470,"zh":"语音控制简介"}
+{"i":11471,"zh":"语音控制未开启。"}
+{"i":11472,"zh":"语音控制需要语音模型。"}
+{"i":11473,"zh":"语音控制需要语音模型。下载后即可试用。"}
+{"i":11474,"zh":"语音控制需要语音模型。它在本地计算机上运行。"}
+{"i":11475,"zh":"语音控制需要设置。关闭此项以进行设置。"}
+{"i":11476,"zh":"语音控制需要桌面应用窗口。"}
+{"i":11477,"zh":"语音控制就绪状态"}
+{"i":11478,"zh":"语音未能完成该操作。"}
+{"i":11479,"zh":"语音听写无法初始化麦克风。"}
+{"i":11480,"zh":"语音听写无法打开所选麦克风。请改用「系统默认」。"}
+{"i":11481,"zh":"语音听写无法处理实时音频流。"}
+{"i":11482,"zh":"语音听写无法访问转写模型目录。如果你使用的是受管理的工作计算机，你的组织网络或安全设置可能限制此连接。请联系内部 IT 或安全团队，然后重试。"}
+{"i":11483,"zh":"语音听写无法访问转写模型"}
+{"i":11484,"zh":"语音听写无法加载"}
+{"i":11485,"zh":"语音听写正在聆听"}
+{"i":11486,"zh":"语音听写正在启动"}
+{"i":11487,"zh":"此平台不支持语音听写。它可在 Apple 芯片 Mac、Windows 和 Linux 上运行。"}
+{"i":11488,"zh":"语音听写需要桌面应用窗口中的麦克风访问权限。"}
+{"i":11489,"zh":"语音听写将使用系统默认麦克风。"}
+{"i":11490,"zh":"此版本中语音不可用。"}
+{"i":11491,"zh":"语音模式无法初始化麦克风。"}
+{"i":11492,"zh":"语音模式无法处理实时音频流。"}
+{"i":11493,"zh":"语音模式无法启动"}
+{"i":11494,"zh":"语音模式正忙"}
+{"i":11495,"zh":"语音模式需要本地转写模型。请在「设置 → 语音模式」中下载一个，然后重试。"}
+{"i":11496,"zh":"语音模式需要桌面应用窗口中的麦克风访问权限。"}
+{"i":11497,"zh":"语音模型"}
+{"i":11498,"zh":"删除语音模型失败。"}
+{"i":11499,"zh":"语音模型下载失败"}
+{"i":11500,"zh":"语音模型下载暂时受到速率限制。"}
+{"i":11501,"zh":"语音模型暂时不可用"}
+{"i":11502,"zh":"语音模型暂时不可用。请重启 GitHub App 后重试。"}
+{"i":11503,"zh":"为此记忆投票"}
+{"i":11504,"zh":"Vue"}
+{"i":11505,"zh":"WS 接收"}
+{"i":11506,"zh":"WS 发送"}
+{"i":11507,"zh":"不支持 WSL 1"}
+{"i":11508,"zh":"需要 WSL Git 身份验证"}
+{"i":11509,"zh":"WSL 连接已取消。"}
+{"i":11510,"zh":"未安装 WSL。安装 WSL 后即可在此处使用各发行版。"}
+{"i":11511,"zh":"WSL 版本"}
+{"i":11512,"zh":"WScript"}
+{"i":11513,"zh":"等待"}
+{"i":11514,"zh":"在使用这些控件之前，请等待 Computer Use 状态加载完成。"}
+{"i":11515,"zh":"在使用这些控件之前，请等待 Computer Use 完成禁用。"}
+{"i":11516,"zh":"在使用这些控件之前，请等待 Computer Use 完成启用。"}
+{"i":11517,"zh":"等待 Copilot 完成编辑。"}
+{"i":11518,"zh":"等待 Copilot 完成。"}
+{"i":11519,"zh":"等待 GitHub Copilot 重新连接，然后重试。"}
+{"i":11520,"zh":"等待 WebView 诊断信息加载"}
+{"i":11521,"zh":"等待附件处理完成"}
+{"i":11522,"zh":"在测试之前，请等待主机注册完成。"}
+{"i":11523,"zh":"等待安装完成。"}
+{"i":11524,"zh":"等待模型加载完成，然后重试。"}
+{"i":11525,"zh":"等待平台数据诊断信息加载。"}
+{"i":11526,"zh":"在打开此画布之前，请等待插件变更完成。"}
+{"i":11527,"zh":"等待插件变更完成。"}
+{"i":11528,"zh":"等待插件加载。"}
+{"i":11529,"zh":"等待项目设置完成，然后重试。"}
+{"i":11530,"zh":"在打开此画布之前，请等待应用重新连接。"}
+{"i":11531,"zh":"等待应用重新连接，然后刷新画布检查器。"}
+{"i":11532,"zh":"等待画布完成打开。"}
+{"i":11533,"zh":"等待画布完成重新加载。"}
+{"i":11534,"zh":"等待检查完成"}
+{"i":11535,"zh":"在保存之前，请等待连接测试完成。"}
+{"i":11536,"zh":"等待当前操作完成"}
+{"i":11537,"zh":"等待当前自动化更新完成。"}
+{"i":11538,"zh":"等待当前连接完成"}
+{"i":11539,"zh":"等待当前扩展请求完成。"}
+{"i":11540,"zh":"等待当前移除完成"}
+{"i":11541,"zh":"等待当前请求完成后再创建另一个拉取请求。"}
+{"i":11542,"zh":"等待当前响应完成"}
+{"i":11543,"zh":"等待当前响应完成。"}
+{"i":11544,"zh":"在部署 Fleet 之前，请等待当前运行完成。"}
+{"i":11545,"zh":"等待当前侧边提问完成。"}
+{"i":11546,"zh":"等待目标检查完成。"}
+{"i":11547,"zh":"等待关闭完成。"}
+{"i":11548,"zh":"等待文件夹加载"}
+{"i":11549,"zh":"等待市场列表加载。"}
+{"i":11550,"zh":"等待搜索完成。"}
+{"i":11551,"zh":"在使用 /compact 之前，请等待会话执行位置加载完成。"}
+{"i":11552,"zh":"等待会话启动完成，然后重试。"}
+{"i":11553,"zh":"等待会话报告其模型。"}
+{"i":11554,"zh":"等待输入框可用后再移除此附件"}
+{"i":11555,"zh":"已等待"}
+{"i":11556,"zh":"正在等待 "}
+{"i":11557,"zh":"正在等待 SSH 身份验证…"}
+{"i":11558,"zh":"正在等待活动…"}
+{"i":11559,"zh":"等待审批后才可运行检查。"}
+{"i":11560,"zh":"发送消息前正在等待附件处理完成。"}
+{"i":11561,"zh":"正在等待授权…"}
+{"i":11562,"zh":"正在等待连接"}
+{"i":11563,"zh":"正在等待分组访问权限。你的更改已保留。"}
+{"i":11564,"zh":"正在等待本地注册。请查看「设置」中的任务控制中心。"}
+{"i":11565,"zh":"正在等待输出…"}
+{"i":11566,"zh":"正在等待运行事件"}
+{"i":11567,"zh":"正在等待 shell 输出…"}
+{"i":11568,"zh":"正在等待报告状态。"}
+{"i":11569,"zh":"正在等待此阶段开始。"}
+{"i":11570,"zh":"等待"}
+{"i":11571,"zh":"等待你审查计划"}
+{"i":11572,"zh":"等待 1.5 秒。按 Esc 取消。"}
+{"i":11573,"zh":"正在唤醒"}
+{"i":11574,"zh":"墙面偏移"}
+{"i":11575,"zh":"壁纸"}
+{"i":11576,"zh":"暖色"}
+{"i":11577,"zh":"洗衣机"}
+{"i":11578,"zh":"波浪"}
+{"i":11579,"zh":"我们无法自动创建 GitHub 议题。请在 GitHub 上打开预填的议题以提交你的反馈。"}
+{"i":11580,"zh":"我们无法确定此引用是议题还是拉取请求。请重试。"}
+{"i":11581,"zh":"无法加载云端自动化工具。"}
+{"i":11582,"zh":"无法加载更多活动。请重试。"}
+{"i":11583,"zh":"无法加载已更改的文件。请重试。"}
+{"i":11584,"zh":"无法加载许可声明。"}
+{"i":11585,"zh":"无法加载此议题。请重试。"}
+{"i":11586,"zh":"无法加载此拉取请求。请重试。"}
+{"i":11587,"zh":"无法加载你的自动化。"}
+{"i":11588,"zh":"无法重新连接到你的会话。"}
+{"i":11589,"zh":"无法运行 Copilot 运行状况检查。在解决此问题之前会话不会启动。"}
+{"i":11590,"zh":"我们无法确定此项目的所有环境。请重试后再选择打开位置"}
+{"i":11591,"zh":"我们会阅读每一条反馈，你的意见有助于改进产品。"}
+{"i":11592,"zh":"应用重新连接后，我们会加载你的收件箱。"}
+{"i":11593,"zh":"我们正在尝试自动重新连接。"}
+{"i":11594,"zh":"Web 设计指南"}
+{"i":11595,"zh":"Web IDL"}
+{"i":11596,"zh":"Web 抓取 MCP 服务器 — 抓取、提取结构化数据、对任意站点截图，并绕过反爬。"}
+{"i":11597,"zh":"WebAssembly"}
+{"i":11598,"zh":"WebSocket 与存储活动"}
+{"i":11599,"zh":"WebSocket 日志记录变更会持久化到 localStorage 并立即生效。"}
+{"i":11600,"zh":"已接收 WebSocket"}
+{"i":11601,"zh":"已发送 WebSocket"}
+{"i":11602,"zh":"WebSocket 传输拒绝了远程文件补全。"}
+{"i":11603,"zh":"WebSocket 传输拒绝了 MCP App RPC。"}
+{"i":11604,"zh":"WebSocket 传输拒绝了资源读取。"}
+{"i":11605,"zh":"WebView"}
+{"i":11606,"zh":"WebView 诊断"}
+{"i":11607,"zh":"WebView 运行状况摘要"}
+{"i":11608,"zh":"Webflow"}
+{"i":11609,"zh":"Webhook"}
+{"i":11610,"zh":"网站"}
+{"i":11611,"zh":"周三"}
+{"i":11612,"zh":"每周上限"}
+{"i":11613,"zh":"在权衡选项？请求一份比较来帮你决定。"}
+{"i":11614,"zh":"长时运行应用中内存泄漏最常见的原因是什么？说明如何使用内置性能分析工具检测它们，以及如何修复每一种类型。先使用与语言无关的概念，然后给出示例。"}
+{"i":11615,"zh":"长时运行的应用为什么会出现内存泄漏，我该如何找出它们？"}
+{"i":11616,"zh":"有什么变化？"}
+{"i":11617,"zh":"什么可能 "}
+{"i":11618,"zh":"你觉得最有价值的是什么？"}
+{"i":11619,"zh":"你想做什么？"}
+{"i":11620,"zh":"你想分享什么反馈？"}
+{"i":11621,"zh":"有什么缺失或可改进之处？"}
+{"i":11622,"zh":"此会话应处理什么？"}
+{"i":11623,"zh":"快速路径发现了什么"}
+{"i":11624,"zh":"时间花在了哪里？"}
+{"i":11625,"zh":"什么能让这个应用对你更好..."}
+{"i":11626,"zh":"你想处理什么？"}
+{"i":11627,"zh":"当 "}
+{"i":11628,"zh":"当你的分支已分叉时，传入的更改会通过合并提交合并进来。"}
+{"i":11629,"zh":"当你的分支已分叉时，你的本地提交会在传入更改之上重放。"}
+{"i":11630,"zh":"位置"}
+{"i":11631,"zh":"工作位置"}
+{"i":11632,"zh":"上游跟踪分支是否存在未推送的提交。"}
+{"i":11633,"zh":"工作区中是否存在未提交的更改。"}
+{"i":11634,"zh":"WhileDragging"}
+{"i":11635,"zh":"原因"}
+{"i":11636,"zh":"为什么"}
+{"i":11637,"zh":"为什么有帮助"}
+{"i":11638,"zh":"小组件创建日志可在 Copilot 桌面应用中查看。"}
+{"i":11639,"zh":"已复制小组件创建日志"}
+{"i":11640,"zh":"小组件装饰只能使用零长度范围"}
+{"i":11641,"zh":"小组件收件箱提示词"}
+{"i":11642,"zh":"小组件预览"}
+{"i":11643,"zh":"小组件槽位 / 画布"}
+{"i":11644,"zh":"WidgetAfter"}
+{"i":11645,"zh":"WidgetBefore"}
+{"i":11646,"zh":"WidgetRange"}
+{"i":11647,"zh":"很快会启动失败的作业。"}
+{"i":11648,"zh":"很快会启动此作业。"}
+{"i":11649,"zh":"很快会停止此运行。"}
+{"i":11650,"zh":"Windows ML"}
+{"i":11651,"zh":"Windows 长路径风险"}
+{"i":11652,"zh":"Windows 路径"}
+{"i":11653,"zh":"Wire API"}
+{"i":11654,"zh":"Wix"}
+{"i":11655,"zh":"不再询问记忆更新"}
+{"i":11656,"zh":"不再询问"}
+{"i":11657,"zh":"不再询问此确切命令"}
+{"i":11658,"zh":"不再询问工作流审批"}
+{"i":11659,"zh":"不再询问 "}
+{"i":11660,"zh":"不再询问在此次运行中写入文件"}
+{"i":11661,"zh":"Wopee"}
+{"i":11662,"zh":"本会话直接在此文件夹中工作"}
+{"i":11663,"zh":"在现有检出中工作"}
+{"i":11664,"zh":"使用 Chroma 向量数据库与集合。"}
+{"i":11665,"zh":"处理你的文档、研究或代码。任何文件夹都可以。"}
+{"i":11666,"zh":"工作、学校或个人账户"}
+{"i":11667,"zh":"工作进程 "}
+{"i":11668,"zh":"工作流已批准，等待启动。"}
+{"i":11669,"zh":"工作流调试命令需要非空的工作流 ID。"}
+{"i":11670,"zh":"工作流管理失败"}
+{"i":11671,"zh":"工作流需要审批"}
+{"i":11672,"zh":"工作流阶段"}
+{"i":11673,"zh":"工作流运行已取消。"}
+{"i":11674,"zh":"工作流运行失败"}
+{"i":11675,"zh":"工作流运行已暂停。"}
+{"i":11676,"zh":"工作流运行时间线"}
+{"i":11677,"zh":"可恢复的工作流运行"}
+{"i":11678,"zh":"WorkflowStore"}
+{"i":11679,"zh":"已批准的工作流"}
+{"i":11680,"zh":"需要审批的工作流"}
+{"i":11681,"zh":"WorkflowsView"}
+{"i":11682,"zh":"正在修复…"}
+{"i":11683,"zh":"正在处理委派的任务"}
+{"i":11684,"zh":"正在忙这些事！我会通知你。"}
+{"i":11685,"zh":"正在处理你的请求…"}
+{"i":11686,"zh":"工作区 / 插件"}
+{"i":11687,"zh":"工作区初始化未失败。"}
+{"i":11688,"zh":"工作区重试超时。请检查仓库并重试。"}
+{"i":11689,"zh":"工作区摘要"}
+{"i":11690,"zh":"工作区视图"}
+{"i":11691,"zh":"工作区视图 DOM"}
+{"i":11692,"zh":"WorkspaceStore"}
+{"i":11693,"zh":"工作区"}
+{"i":11694,"zh":"工作区与会话"}
+{"i":11695,"zh":"工作线"}
+{"i":11696,"zh":"工作树位置需要关注"}
+{"i":11697,"zh":"工作树位置，自定义模板"}
+{"i":11698,"zh":"工作树已就绪"}
+{"i":11699,"zh":"工作树设置失败"}
+{"i":11700,"zh":"值得了解"}
+{"i":11701,"zh":"自动换行"}
+{"i":11702,"zh":"扳手"}
+{"i":11703,"zh":"写入"}
+{"i":11704,"zh":"编写一个 Python 或 bash 脚本，监视文件夹中新的 CSV 文件，并将每个文件自动转换为格式化 JSON 文件存入输出目录。处理表头、特殊字符，并记录每次转换。"}
+{"i":11705,"zh":"写一条消息以继续。"}
+{"i":11706,"zh":"编写一份生产事故复盘模板，包含行动项。"}
+{"i":11707,"zh":"编写一个脚本，监视文件夹并将 CSV 文件转换为 JSON。"}
+{"i":11708,"zh":"记录笔记、计划和实时参考…"}
+{"i":11709,"zh":"写入工作表值"}
+{"i":11710,"zh":"编写技能说明..."}
+{"i":11711,"zh":"将此制品写入仓库相对路径。后续编辑将更新仓库文件并出现在 git 差异中。"}
+{"i":11712,"zh":"写入此文件"}
+{"i":11713,"zh":"写入到"}
+{"i":11714,"zh":"XID"}
+{"i":11715,"zh":"XLSX"}
+{"i":11716,"zh":"XQuery"}
+{"i":11717,"zh":"Xquik MCP 服务器"}
+{"i":11718,"zh":"Y 偏移"}
+{"i":11719,"zh":"YYYY"}
+{"i":11720,"zh":"Yacas"}
+{"i":11721,"zh":"是的，我同意 GitHub 和 Microsoft 将我的调查回答与我的 Copilot 用量数据关联用于研究目的。请参阅"}
+{"i":11722,"zh":"是，且不再询问"}
+{"i":11723,"zh":"你似乎已离线。请重新连接后重试。"}
+{"i":11724,"zh":"你正在使用额外用量额度。 "}
+{"i":11725,"zh":"你也可以使用以下方式对你的应用进行性能分析："}
+{"i":11726,"zh":"套餐额度用尽后，你可以通过额外用量继续。 "}
+{"i":11727,"zh":"你可以在没有 git 的情况下继续，或初始化 git 仓库以启用分支、差异和拉取请求。"}
+{"i":11728,"zh":"你最多可以打开 50 个终端。"}
+{"i":11729,"zh":"你只能重新运行上个月的工作流运行。"}
+{"i":11730,"zh":"你可以随时从设置中恢复它们。"}
+{"i":11731,"zh":"你仍可使用当前文件夹。"}
+{"i":11732,"zh":"你可以使用「Ranked」标签页尝试优化渲染，看看性能问题是否仍然存在。"}
+{"i":11733,"zh":"插桩后的处理函数不能被重复调用"}
+{"i":11734,"zh":"你无权合并此拉取请求。"}
+{"i":11735,"zh":"无需一直打开此面板，React Scan 也能记录卡顿"}
+{"i":11736,"zh":"你没有任何 "}
+{"i":11737,"zh":"你的组织未设置 AI 用量的每月上限。 "}
+{"i":11738,"zh":"必须为 createRouter 提供非空的路由数组"}
+{"i":11739,"zh":"你需要付费的 GitHub Copilot 订阅才能继续，或使用你自己的 API 密钥或本地模型。"}
+{"i":11740,"zh":"你需要一个有效的"}
+{"i":11741,"zh":"你应使用以下方式对你的应用进行性能分析："}
+{"i":11742,"zh":"你应该尝试优化以下内容的渲染："}
+{"i":11743,"zh":"你应尝试在使用以下工具分析你的网站时重现卡顿："}
+{"i":11744,"zh":"你需要重新登录才能使用 Copilot。"}
+{"i":11745,"zh":"安装任何内容之前，你都会先审查它。"}
+{"i":11746,"zh":"你也受邀加入其他早期采用者，分享技巧、想法和你的学习心得。"}
+{"i":11747,"zh":"你已触及上限。"}
+{"i":11748,"zh":"你已用完所有 AI 额度。额外预算现在正在覆盖额外用量。"}
+{"i":11749,"zh":"你已用完所有 AI 额度。请联系管理员提高你的上限。"}
+{"i":11750,"zh":"你已用完所有 AI 额度。提高你的预算以继续构建。"}
+{"i":11751,"zh":"你已用完所有 AI 额度。管理你的预算以继续构建。"}
+{"i":11752,"zh":"你已用完所有 AI 额度。升级以继续。"}
+{"i":11753,"zh":"你已用完所有额度"}
+{"i":11754,"zh":"你的 API 密钥保持私密，并直接发送到你的提供方。"}
+{"i":11755,"zh":"你的 GitHub 地址"}
+{"i":11756,"zh":"你的 GitHub 授权已过期，请重新登录后继续。"}
+{"i":11757,"zh":"你的 GitHub 凭据将在无传输加密的情况下发送到此主机。仅在你自己控制的本地主机上启用。"}
+{"i":11758,"zh":"你的 Google Workspace 管理员已阻止此应用访问 Drive。请请求其允许访问，然后重试。"}
+{"i":11759,"zh":"你的库为空"}
+{"i":11760,"zh":"你的 WSL 发行版和项目文件已保留。"}
+{"i":11761,"zh":"加载此小组件期间你的账户发生了变化。请重试。"}
+{"i":11762,"zh":"你的管理员需要启用 "}
+{"i":11763,"zh":"你的编辑已保留。请打开此智能体的设置后重试。"}
+{"i":11764,"zh":"你现有的文件不会被删除或覆盖。"}
+{"i":11765,"zh":"你的反馈有助于我们决定接下来构建什么。你可以随时从此处发送更多："}
+{"i":11766,"zh":"你的反馈将用于诊断和修复 GitHub Copilot 应用问题。反馈对其他 GitHub 员工可见。"}
+{"i":11767,"zh":"你的反馈将用于诊断和修复 GitHub Copilot 应用问题。反馈对其他内部 Microsoft 用户可见。"}
+{"i":11768,"zh":"你的 gist"}
+{"i":11769,"zh":"你的议题草稿将丢失。"}
+{"i":11770,"zh":"你的本地自动化仍然可用。重试以加载云端分组。"}
+{"i":11771,"zh":"你的合并权限未能通过验证。"}
+{"i":11772,"zh":"你的模型提供方对此请求做了速率限制。"}
+{"i":11773,"zh":"保留了你的较新草稿。发送前请先审查。"}
+{"i":11774,"zh":"你的组织不允许此客户端版本。请向管理员索取处于允许版本范围内的应用发行版。GitHub Copilot 不支持自动回滚。你仍可阅读对话并打开设置。"}
+{"i":11775,"zh":"你的组织已在 Copilot 中关闭 MCP 服务器，因此只能运行内置服务器。"}
+{"i":11776,"zh":"你组织的 MCP 策略不允许此连接器启动。"}
+{"i":11777,"zh":"你的个人资料"}
+{"i":11778,"zh":"你的节段更改已复制到剪贴板。请将其粘贴到完整源代码中。"}
+{"i":11779,"zh":"你的技能"}
+{"i":11780,"zh":"你的空间为空"}
+{"i":11781,"zh":"你未保存的优先级更改将丢失。"}
+{"i":11782,"zh":"你未保存的技能更改将丢失。"}
+{"i":11783,"zh":"小组件构建完成后将显示在此处。"}
+{"i":11784,"zh":"在新会话中使用此连接器之前，你需要重新连接它。"}
+{"i":11785,"zh":"下次你会在首页看到它们。"}
+{"i":11786,"zh":"你已全部看完。接下来做什么？"}
+{"i":11787,"zh":"ZIP 归档"}
+{"i":11788,"zh":"ZIP 文件…"}
+{"i":11789,"zh":"Zapier"}
+{"i":11790,"zh":"Zapier MCP 是一个远程 MCP 服务器，可让你的 AI 直接访问 8,000+ 个应用和 30,000+ 项操作——无需复杂的 API 集成。"}
+{"i":11791,"zh":"Zenbones Rosebones"}
+{"i":11792,"zh":"Zereight Gitlab"}
+{"i":11793,"zh":"Zhxo'red"}
+{"i":11794,"zh":"ZodArray"}
+{"i":11795,"zh":"ZodBoolean"}
+{"i":11796,"zh":"ZodCatch"}
+{"i":11797,"zh":"ZodCustom"}
+{"i":11798,"zh":"ZodDefault"}
+{"i":11799,"zh":"ZodEmail"}
+{"i":11800,"zh":"ZodEmoji"}
+{"i":11801,"zh":"ZodEnum"}
+{"i":11802,"zh":"ZodIntersection"}
+{"i":11803,"zh":"ZodLiteral"}
+{"i":11804,"zh":"ZodNever"}
+{"i":11805,"zh":"ZodNullable"}
+{"i":11806,"zh":"ZodNumber"}
+{"i":11807,"zh":"ZodObject"}
+{"i":11808,"zh":"ZodOptional"}
+{"i":11809,"zh":"ZodPipe"}
+{"i":11810,"zh":"ZodPrefault"}
+{"i":11811,"zh":"ZodReadonly"}
+{"i":11812,"zh":"ZodString"}
+{"i":11813,"zh":"ZodTransform"}
+{"i":11814,"zh":"ZodType"}
+{"i":11815,"zh":"ZodUnion"}
+{"i":11816,"zh":"ZodUnknown"}
+{"i":11817,"zh":"Zscaler Zero Trust Exchange"}
+{"i":11818,"zh":"Zsh"}
+{"i":11819,"zh":"Zustand 调试偏好设置会持久化到 localStorage。"}
+{"i":11820,"zh":"Zustand store 的控制台日志记录已禁用。"}
+{"i":11821,"zh":"` 不能为空"}
+{"i":11822,"zh":"` 已完成异步操作。请使用 `"}
+{"i":11823,"zh":"`，用于 `options.listItemIndent`，应为 `tab`、`one` 或 `mixed`"}
+{"i":11824,"zh":"`，用于 `options.quote`，应为 `\"` 或 `'`"}
+{"i":11825,"zh":"`，用于 `options.ruleRepetition`，应为 `3` 或更大"}
+{"i":11826,"zh":"`，位于大小为 ` 的拼接缓冲区中"}
+{"i":11827,"zh":"` 代替"}
+{"i":11828,"zh":"` 节点"}
+{"i":11829,"zh":"` 也要求设置 `path`"}
+{"i":11830,"zh":"`，但没有 `compiler`"}
+{"i":11831,"zh":"`，但没有 `parser`"}
+{"i":11832,"zh":"`，应为 `'` 或 `\"`"}
+{"i":11833,"zh":"`extname` 不能包含多个点"}
+{"i":11834,"zh":"`extname` 必须以 `.` 开头"}
+{"i":11835,"zh":"`useViewTransitionState` 必须在 `react-router-dom` 的 `RouterProvider` 内使用。你是否误从 `react-router` 导入了 `RouterProvider`？"}
+{"i":11836,"zh":"命令中的词语匹配上了，但动词或界面使其存疑"}
+{"i":11837,"zh":"重复项"}
+{"i":11838,"zh":"听写会话需要在名称前有一个动词"}
+{"i":11839,"zh":"找到了一个名称，但该句指的是其他内容"}
+{"i":11840,"zh":"一个停顿"}
+{"i":11841,"zh":"从提供项中选择一个"}
+{"i":11842,"zh":"一个指代词"}
+{"i":11843,"zh":"一个优先级"}
+{"i":11844,"zh":"提示词选项的字母或数字"}
+{"i":11845,"zh":"一份审查"}
+{"i":11846,"zh":"对提示词回答是或否"}
+{"i":11847,"zh":"是或否，但范围内的提示词都没有对应选项"}
+{"i":11848,"zh":"是，但该提示词仅有的允许选项授予的权限超过此请求"}
+{"i":11849,"zh":"a, button"}
+{"i":11850,"zh":"abort analyze attach autoincrement conflict database detach exclusive fail glob ignore index indexed instead isnull notnull offset plan pragma query raise regexp reindex rename replace temp vacuum virtual"}
+{"i":11851,"zh":"约 1 小时"}
+{"i":11852,"zh":"约 1 个月"}
+{"i":11853,"zh":"约 1 周"}
+{"i":11854,"zh":"约 1 年"}
+{"i":11855,"zh":"about version update check for updates build"}
+{"i":11856,"zh":"absolute -bottom-11 left-1/2 flex -translate-x-1/2 items-center gap-1 rounded-full bg-image-preview-control/70 p-1 text-image-preview-control"}
+{"i":11857,"zh":"absolute -left-5 top-0 bottom-0 w-5 cursor-default"}
+{"i":11858,"zh":"absolute -right-2 -bottom-2 size-4 cursor-nwse-resize rounded-small border-2 border-white shadow-floating-small"}
+{"i":11859,"zh":"absolute -right-2 top-0 z-10 flex h-full w-20 flex-col items-center py-4 pl-2 pr-4"}
+{"i":11860,"zh":"absolute -top-0.5 -right-0.5 size-2 rounded-full bg-accent-emphasis"}
+{"i":11861,"zh":"absolute inset-x-0 -bottom-1 flex border border-transparent"}
+{"i":11862,"zh":"absolute inset-x-0 -top-1 h-1"}
+{"i":11863,"zh":"absolute top-0 bottom-0 -left-3 w-3 cursor-default"}
+{"i":11864,"zh":"absolute top-1/2 -translate-y-1/2"}
+{"i":11865,"zh":"absolute top-1/2 right-2 -translate-y-1/2"}
+{"i":11866,"zh":"absolute top-16 left-1/2 -translate-x-1/2 z-50 rounded-medium border border-danger-muted bg-danger-muted px-4 py-2 text-body-ui text-default flex items-center gap-3"}
+{"i":11867,"zh":"absolute! right-0 top-1/2 -translate-y-1/2 z-20"}
+{"i":11868,"zh":"abstract actual aliased annotation by default deprecated doc final formal late license native optional sealed see serializable shared suppressWarnings tagged throws variable"}
+{"i":11869,"zh":"abstract as assert boolean break byte case catch char class const continue def default do double else enum extends final finally float for goto if implements import in instanceof int interface long native new package private protected public return short static strictfp super switch synchronized threadsafe throw throws trait transient try void volatile while"}
+{"i":11870,"zh":"abstract global Privacy readonly override"}
+{"i":11871,"zh":"abstracts alias assembly assert assign break case catch class continue dynamic else exists extends finally for function given if import in interface is let module new nonempty object of out outer package return satisfies super switch then this throw try value void while"}
+{"i":11872,"zh":"访问此 URL"}
+{"i":11873,"zh":"账户登录"}
+{"i":11874,"zh":"操作栏"}
+{"i":11875,"zh":"actions bulk selection selected"}
+{"i":11876,"zh":"活动已排队"}
+{"i":11877,"zh":"实际尺寸"}
+{"i":11878,"zh":"从 URL 添加"}
+{"i":11879,"zh":"add new direct remote host ahp url websocket"}
+{"i":11880,"zh":"添加到面板"}
+{"i":11881,"zh":"将此添加到 "}
+{"i":11882,"zh":"将此添加到一个项目"}
+{"i":11883,"zh":"将此添加到 "}
+{"i":11884,"zh":"添加到"}
+{"i":11885,"zh":"已添加到合并队列"}
+{"i":11886,"zh":"已添加到项目"}
+{"i":11887,"zh":"其他分析说明…"}
+{"i":11888,"zh":"additional budget cap aic ai credits overage entitlement pay as you go"}
+{"i":11889,"zh":"其他修复说明…"}
+{"i":11890,"zh":"拉取请求的其他说明…"}
+{"i":11891,"zh":"其他审查说明…"}
+{"i":11892,"zh":"处理审查意见"}
+{"i":11893,"zh":"agency mode ado azure devops"}
+{"i":11894,"zh":"agency mode ado azure devops pull requests microsoft internal emu account plugin marketplace extensions canvases install"}
+{"i":11895,"zh":"智能体 ID"}
+{"i":11896,"zh":"agent instructions custom prompt rules guidance system"}
+{"i":11897,"zh":"agent memory preferences remember durable profile"}
+{"i":11898,"zh":"agent merge attribution reply review thread comment signature automatic byline"}
+{"i":11899,"zh":"agent merge instructions custom guidance review feedback push back ci failures conflicts lifecycle"}
+{"i":11900,"zh":"智能体进度已排队"}
+{"i":11901,"zh":"空调"}
+{"i":11902,"zh":"空气清新剂"}
+{"i":11903,"zh":"别名声明"}
+{"i":11904,"zh":"允许"}
+{"i":11905,"zh":"仅允许一次"}
+{"i":11906,"zh":"允许该操作"}
+{"i":11907,"zh":"允许此操作"}
+{"i":11908,"zh":"将近 1 年"}
+{"i":11909,"zh":"游乐园"}
+{"i":11910,"zh":"并拖动行号。"}
+{"i":11911,"zh":"and or xor yield unset clone instanceof insteadof"}
+{"i":11912,"zh":"然后"}
+{"i":11913,"zh":"然后检查问题是否仍然存在。"}
+{"i":11914,"zh":"动物权利"}
+{"i":11915,"zh":"announcements announce screen reader sessions quick chats reasoning tool calls code search reading creating editing files cli commands model agent activity"}
+{"i":11916,"zh":"另一个应用实例已在管理 WSL 发行版"}
+{"i":11917,"zh":"anytype bitstring boolean char charstring default float hexstring integer objid octetstring universal verdicttype timer"}
+{"i":11918,"zh":"app permissions always allowed allow remove ask again approvals identifiers"}
+{"i":11919,"zh":"app.undo 不接受值。"}
+{"i":11920,"zh":"apply assert build buildindex evaluate fail keydiff keypatch loadxml nothor notify output parallel sequential soapcall wait"}
+{"i":11921,"zh":"apply derefers refers"}
+{"i":11922,"zh":"应用此扩展更改"}
+{"i":11923,"zh":"需要审批"}
+{"i":11924,"zh":"archive confirmation skip dialog sessions without local files worktree"}
+{"i":11925,"zh":"archive merged inactive days retention pull request"}
+{"i":11926,"zh":"area base br col command embed frame hr img input keygen link meta param source track wbr menuitem"}
+{"i":11927,"zh":"array binary bit boolean char character clob date decimal double float int integer interval large national nchar nclob numeric object precision real smallint time timestamp varchar varying "}
+{"i":11928,"zh":"制品已存在"}
+{"i":11929,"zh":"制品路径不是文件"}
+{"i":11930,"zh":"制品路径穿过符号链接"}
+{"i":11931,"zh":"在不打断智能体的情况下提一个侧边问题…"}
+{"i":11932,"zh":"ask auto approve assisted safe yolo mode permission tool calls automatic run without asking"}
+{"i":11933,"zh":"询问 Copilot"}
+{"i":11934,"zh":"要求回答是"}
+{"i":11935,"zh":"正在提出侧边问题"}
+{"i":11936,"zh":"assign capture endcapture"}
+{"i":11937,"zh":"位于服务器"}
+{"i":11938,"zh":"音频采集"}
+{"i":11939,"zh":"auth backup bail binary changes check clone databases dbinfo dump echo eqp exit explain fullschema headers help import imposter indexes iotrace limit lint load log mode nullvalue once open output print prompt quit read restore save scanstats schema separator session shell show stats system tables testcase timeout timer trace vfsinfo vfslist vfsname width"}
+{"i":11940,"zh":"auth backup bail changes clone databases dbinfo dump echo eqp explain fullschema headers help import imposter indexes iotrace lint load log mode nullvalue once print prompt quit restore save scanstats separator shell show stats system tables testcase timeout timer trace vfsinfo vfslist vfsname width"}
+{"i":11941,"zh":"需要身份验证"}
+{"i":11942,"zh":"请先进行身份验证"}
+{"i":11943,"zh":"编写此工作流"}
+{"i":11944,"zh":"auto $sizes$controlWidth"}
+{"i":11945,"zh":"auto $sizes$numberInputMinWidth"}
+{"i":11946,"zh":"auto 1.25rem"}
+{"i":11947,"zh":"auto 1fr auto auto"}
+{"i":11948,"zh":"auto 20px"}
+{"i":11949,"zh":"auto auto"}
+{"i":11950,"zh":"auto delete toast notification preview"}
+{"i":11951,"zh":"自动模型"}
+{"i":11952,"zh":"已启用自动变基"}
+{"i":11953,"zh":"自动基线更改失败"}
+{"i":11954,"zh":"自动基线更改成功"}
+{"i":11955,"zh":"自动节段"}
+{"i":11956,"zh":"自动更新"}
+{"i":11957,"zh":"automation auto start issue sessions project default github issues"}
+{"i":11958,"zh":"自动化详情"}
+{"i":11959,"zh":"azure devops ado extension provider activation describe"}
+{"i":11960,"zh":"后台智能体"}
+{"i":11961,"zh":"bank.building.capitol.finance.money.museum.art gallery.hall.institute.pediment.portico.doric.columns.pillars.classical.architecture.government.institution.monument.site.history.historic.library.temple.ancient.structure"}
+{"i":11962,"zh":"base break clone continue const default delete enum extends function in class foreach local resume return this throw typeof yield constructor instanceof static"}
+{"i":11963,"zh":"基线引用已删除"}
+{"i":11964,"zh":"被导入"}
+{"i":11965,"zh":"beach.sand.holiday.sealife.fossil.ammonite.biology.ocean.terminal.command line.session.bash.zsh.roll.wrap.chewing gum.bubble gum.sweet.sugar.hosepipe.carpet.string.spiral.spinner.hypnotise.hypnosis"}
+{"i":11966,"zh":"在合并之前。"}
+{"i":11967,"zh":"begin trigger proc view index for add constraint key primary foreign collate clustered nonclustered declare exec go if use index holdlock nolock nowait paglock readcommitted readcommittedlock readpast readuncommitted repeatableread rowlock serializable snapshot tablock tablockx updlock with"}
+{"i":11968,"zh":"bit2hex bit2int bit2oct bit2str char2int char2oct encvalue decomp decvalue float2int float2str hex2bit hex2int hex2oct hex2str int2bit int2char int2float int2hex int2oct int2str int2unichar isbound ischosen ispresent isvalue lengthof log2str oct2bit oct2char oct2hex oct2int oct2str regexp replace rnd sizeof str2bit str2float str2hex str2int str2oct substr unichar2int unichar2char enum2int"}
+{"i":11969,"zh":"发呆"}
+{"i":11970,"zh":"受阻于"}
+{"i":11971,"zh":"血压"}
+{"i":11972,"zh":"桌游"}
+{"i":11973,"zh":"bool byte char decimal double dynamic float int long object sbyte short string uint ulong ushort var void"}
+{"i":11974,"zh":"boolean callable defined divisibleby eq escaped even filter float ge gt in integer iterable le lower lt mapping ne none number odd sameas sequence string test undefined upper range lipsum dict joiner namespace"}
+{"i":11975,"zh":"分支名称"}
+{"i":11976,"zh":"branch prefix override custom namespace username generated worktree"}
+{"i":11977,"zh":"branch update strategy merge commit rebase incoming changes"}
+{"i":11978,"zh":"break case const continue default delete export extends false finally in instanceof let new return static super switch this throw true typeof var yield"}
+{"i":11979,"zh":"咧嘴大笑"}
+{"i":11980,"zh":"browser auto open run output local url localhost dev server link"}
+{"i":11981,"zh":"缓冲区错误"}
+{"i":11982,"zh":"bun run typecheck --silent"}
+{"i":11983,"zh":"burger.cheeseburger.meat.beef.patty.bun.fast food.junk food.takeaway.takeout.snack.dish.restaurant.lunch.meal.savory.savoury.cookery.cooking.grilled.barbecue.barbeque.bbq.lettuce.tomato.relish.pickles.onions.ketchup.mustard.mayonnaise"}
+{"i":11984,"zh":"但仅 "}
+{"i":11985,"zh":"by cdef cimport cpdef ctypedef enum except extern gil include nogil property public readonly struct union DEF IF ELIF ELSE"}
+{"i":11986,"zh":"计算器"}
+{"i":11987,"zh":"正在计算大小..."}
+{"i":11988,"zh":"call catch check clear getcall getreply halt raise receive reply send trigger"}
+{"i":11989,"zh":"调用位置 "}
+{"i":11990,"zh":"canvas dev mode developer tools toggle"}
+{"i":11991,"zh":"canvas refresh reload extensions reinitialize"}
+{"i":11992,"zh":"case catch class dynamic else finally for function if interface module new object switch try while"}
+{"i":11993,"zh":"case catch class else for foreach if switch try while"}
+{"i":11994,"zh":"case checker class clocking config function generate interface module package primitive program property specify sequence table task"}
+{"i":11995,"zh":"case do else for if switch while struct enum union"}
+{"i":11996,"zh":"case if else in and elsif default or"}
+{"i":11997,"zh":"catch class def do else enum finally for if interface switch trait try while"}
+{"i":11998,"zh":"catch class do else finally for foreach if struct switch try while"}
+{"i":11999,"zh":"catch class do else finally for if where try while enum"}
+{"i":12000,"zh":"catch class enum do else finally for forSome if match switch try while"}
+{"i":12001,"zh":"跟进"}
+{"i":12002,"zh":"中央空调"}
+{"i":12003,"zh":"更改是"}
+{"i":12004,"zh":"更改了项目状态"}
+{"i":12005,"zh":"更改是"}
+{"i":12006,"zh":"字符已隐藏。"}
+{"i":12007,"zh":"charset clear edit ego help nopager notee nowarning pager print prompt quit rehash source status system tee"}
+{"i":12008,"zh":"对话标签页"}
+{"i":12009,"zh":"checkpoint deprecated failcode failmessage failure global independent onwarning persist priority recovery stored success wait when"}
+{"i":12010,"zh":"checks tests build failure flaky"}
+{"i":12011,"zh":"chronicle improve"}
+{"i":12012,"zh":"chronicle reindex"}
+{"i":12013,"zh":"chronicle search"}
+{"i":12014,"zh":"chronicle standup"}
+{"i":12015,"zh":"chronicle tips"}
+{"i":12016,"zh":"class define site node include import inherits"}
+{"i":12017,"zh":"class dynamic function interface module object package value"}
+{"i":12018,"zh":"class enum def object package trait type val var"}
+{"i":12019,"zh":"class enum interface record struct"}
+{"i":12020,"zh":"class interface extends implements enum var"}
+{"i":12021,"zh":"class interface namespace record struct var"}
+{"i":12022,"zh":"class val var object interface fun"}
+{"i":12023,"zh":"cleaning.utensil.housekeeping.tool.sweeping.scrubbing.hygiene.maintenance.household.cleaner.chores.equipment.sanitation.bristles.handle.home care.sanitize.purify.wash.disinfect.sterilize.scrub.polish.decontaminate.wipe.spotless.remove.empty.erase.purge.eliminate"}
+{"i":12024,"zh":"cli command shell terminal"}
+{"i":12025,"zh":"cli copilot command line sessions sidebar show hide history days"}
+{"i":12026,"zh":"cli exit finish complete done"}
+{"i":12027,"zh":"点击「发送」"}
+{"i":12028,"zh":"点击"}
+{"i":12029,"zh":"点击或拖放"}
+{"i":12030,"zh":"clone url repository"}
+{"i":12031,"zh":"关闭标签页"}
+{"i":12032,"zh":"close to tray minimize background keep running quit exit window system tray notification area"}
+{"i":12033,"zh":"已关闭标签页"}
+{"i":12034,"zh":"适用的组织或企业未启用云沙箱。"}
+{"i":12035,"zh":"代码质量"}
+{"i":12036,"zh":"代码审查"}
+{"i":12037,"zh":"code search grep find"}
+{"i":12038,"zh":"code, div, li, ol, p, pre, table, ul"}
+{"i":12039,"zh":"code, pre"}
+{"i":12040,"zh":"冷存储"}
+{"i":12041,"zh":"颜色选择器"}
+{"i":12042,"zh":"紧凑列"}
+{"i":12043,"zh":"columns show hide table"}
+{"i":12044,"zh":"命令行"}
+{"i":12045,"zh":"找不到命令"}
+{"i":12046,"zh":"command.control.ctrl.option.alt.shift.meta.windows.win.function.fn.up arrow.down arrow.left arrow.right arrow.plus.minus.equals.question mark.comma.period.semicolon.apostrophe.slash.backslash.left bracket.right bracket.backtick.space.backspace.delete.del.tab.enter.return.escape.esc.page up.page down"}
+{"i":12047,"zh":"评论 ID 和其他说明…"}
+{"i":12048,"zh":"comments reviewers respond push back scope"}
+{"i":12049,"zh":"提交引用"}
+{"i":12050,"zh":"提交状态未通过"}
+{"i":12051,"zh":"compaction compact conversation"}
+{"i":12052,"zh":"complement ifpresent subset superset permutation"}
+{"i":12053,"zh":"输入框模式"}
+{"i":12054,"zh":"computer use macos permissions accessibility screen recording setup"}
+{"i":12055,"zh":"computer use screen display mouse keyboard control mcp permissions accessibility recording"}
+{"i":12056,"zh":"计算机病毒"}
+{"i":12057,"zh":"已关联此拉取请求"}
+{"i":12058,"zh":"上下文菜单"}
+{"i":12059,"zh":"持续集成"}
+{"i":12060,"zh":"操纵杆"}
+{"i":12061,"zh":"已从草稿转换"}
+{"i":12062,"zh":"已将笔记转换为议题"}
+{"i":12063,"zh":"已转换为讨论"}
+{"i":12064,"zh":"copilot account seat billing inference identity split"}
+{"i":12065,"zh":"copilot account seat billing inference identity split separate different project"}
+{"i":12066,"zh":"copilot quota plan entitlement upgrade banner preview override credits"}
+{"i":12067,"zh":"copilotd 版本"}
+{"i":12068,"zh":"copy session link share url"}
+{"i":12069,"zh":"copy virtualization virtualizer trace traces conversation row height estimate measure recalculate diagnostics debug"}
+{"i":12070,"zh":"cord.wire.connector.connection.link.signal.console.computer.equipment.electricity.energy.electronics.recharging.charger.power.supply.disconnected.unplugged.plugs.interface.input.output.audio video.av.rca.scart.tv.television.optical"}
+{"i":12071,"zh":"无法解码"}
+{"i":12072,"zh":"无法读取密码"}
+{"i":12073,"zh":"无法读取用户名"}
+{"i":12074,"zh":"无法读取工作区元数据"}
+{"i":12075,"zh":"已倒计时"}
+{"i":12076,"zh":"create connect disconnect done kill killed map unmap"}
+{"i":12077,"zh":"创建议题"}
+{"i":12078,"zh":"creating files new create"}
+{"i":12079,"zh":"信用卡号"}
+{"i":12080,"zh":"花括号"}
+{"i":12081,"zh":"货币代码"}
+{"i":12082,"zh":"current deprecated mandatory obsolete"}
+{"i":12083,"zh":"cybersecurity.secure.safety.protection.guardian.armored.armoured.defense.defence.defender.block.threat.prevention.antivirus.vigilance.vigilant.detection.scan.find.strength.strong.tough.invincible.invincibility.invulnerable.undamaged.audit.admin.verification.crest.bravery.knight.foot soldier.infantry.trooper.pawn.battle.war.military.army.cadet.scout"}
+{"i":12084,"zh":"cycle agent modes shift tab interactive plan autopilot switch mode"}
+{"i":12085,"zh":"cycle comment endcomment raw endraw echo increment decrement liquid if elsif else endif unless endunless case endcase for endfor tablerow endtablerow break continue assign capture endcapture render include"}
+{"i":12086,"zh":"cycle comment endcomment raw endraw echo increment decrement liquid in with as"}
+{"i":12087,"zh":"数据错误"}
+{"i":12088,"zh":"数据保护"}
+{"i":12089,"zh":"数据运行"}
+{"i":12090,"zh":"date datetimeoffset datetime2 smalldatetime datetime time"}
+{"i":12091,"zh":"date time timestamp datetime"}
+{"i":12092,"zh":"date timestamp"}
+{"i":12093,"zh":"月中的日期"}
+{"i":12094,"zh":"debug launch emoji fireworks easter egg celebrate confetti"}
+{"i":12095,"zh":"debug launch rocket easter egg fans fan takeoff blast off"}
+{"i":12096,"zh":"debug mark slow moment performance profile profiling sluggish lag freeze"}
+{"i":12097,"zh":"debug open bun oven-sh 30412 huge pr pull request files performance"}
+{"i":12098,"zh":"debug open bun oven-sh 30412 large conversation pr pull request comments performance"}
+{"i":12099,"zh":"debug open nodejs node 59805 large pr pull request files performance"}
+{"i":12100,"zh":"debug open platform data diagnostics provenance local store cache network sync prefetch"}
+{"i":12101,"zh":"debug open webview diagnostics renderer memory heap dom react websocket store responsiveness performance slow jank"}
+{"i":12102,"zh":"debug override current session create large conversation huge synthetic session transcript tool calls huge user messages mermaid diagrams performance switch capture"}
+{"i":12103,"zh":"debug preview onboarding onboarding preview"}
+{"i":12104,"zh":"debug print latest turn usage assistant.usage quota snapshots token deltas CAPI"}
+{"i":12105,"zh":"debug reload window refresh app"}
+{"i":12106,"zh":"debug start performance profile profiling slow heavy cpu memory responsiveness trace"}
+{"i":12107,"zh":"debug stop performance profile profiling export cpu memory responsiveness trace"}
+{"i":12108,"zh":"debug toggle instance banner dev label recording demo"}
+{"i":12109,"zh":"debug toggle mona panel invertocat walk tuning"}
+{"i":12110,"zh":"decimallessFloat zerolessFloat"}
+{"i":12111,"zh":"decimallessFloat zerolessFloat binaryNumber hexNumber"}
+{"i":12112,"zh":"深入了解"}
+{"i":12113,"zh":"深度学习"}
+{"i":12114,"zh":"默认智能体"}
+{"i":12115,"zh":"default agent start new sessions pick custom"}
+{"i":12116,"zh":"default branch base new sessions git reset github"}
+{"i":12117,"zh":"default branch prefix namespace username generated worktree branch name"}
+{"i":12118,"zh":"default-src 'none'"}
+{"i":12119,"zh":"delete archived permanent retention cleanup workflow runs"}
+{"i":12120,"zh":"delete chat confirmation skip dialog quick chats"}
+{"i":12121,"zh":"delete confirmation skip dialog sessions without"}
+{"i":12122,"zh":"删除会话"}
+{"i":12123,"zh":"拒绝"}
+{"i":12124,"zh":"拒绝该操作"}
+{"i":12125,"zh":"拒绝该请求"}
+{"i":12126,"zh":"拒绝此操作"}
+{"i":12127,"zh":"拒绝此请求"}
+{"i":12128,"zh":"拒绝，使用 pnpm"}
+{"i":12129,"zh":"部署环境已更改"}
+{"i":12130,"zh":"描述你的目标…"}
+{"i":12131,"zh":"开发缓存"}
+{"i":12132,"zh":"开发者调试工具"}
+{"i":12133,"zh":"development instance banner recording demo"}
+{"i":12134,"zh":"diary.romance.novel.journal.entry.entries.personal.private.secret.crush.like.love.emotion.feminine.girls.teens.teenager.therapy.theraputic.therapist.planner.organizer.organiser.notes.notepad.stationery.sketchbook.writing.written.reading.favorite.favourite.high school"}
+{"i":12135,"zh":"dictionary.reading.booklet.magazine.leaflet.pamphlet.tome.library.writing.written.writer.author.story.script.fiction.novel.information.knowledge.education.high school.university.college.academy.student.study.learning.homework.research.documentation.saved.later.future.reference.index.code.coding.version control.git.repository"}
+{"i":12136,"zh":"未完成初始化"}
+{"i":12137,"zh":"差异文件"}
+{"i":12138,"zh":"diff row cache budget lru chunks eviction scroll skeleton"}
+{"i":12139,"zh":"与所提供的密钥不同"}
+{"i":12140,"zh":"differentiate without color system on off macos windows manual labels io symbols switch accessibility"}
+{"i":12141,"zh":"已解除此拉取请求的关联"}
+{"i":12142,"zh":"discovery banners cards reset home dismissed"}
+{"i":12143,"zh":"卫星天线"}
+{"i":12144,"zh":"显示缩放"}
+{"i":12145,"zh":"div, li, p"}
+{"i":12146,"zh":"doc view update listener"}
+{"i":12147,"zh":"docxjs 文档编号样式"}
+{"i":12148,"zh":"docxjs 文档样式"}
+{"i":12149,"zh":"docxjs 文档主题值"}
+{"i":12150,"zh":"docxjs 库预定义样式"}
+{"i":12151,"zh":"拖放图片"}
+{"i":12152,"zh":"拖放到 "}
+{"i":12153,"zh":"例如 /accessibility-review"}
+{"i":12154,"zh":"例如：我的本地 LLM"}
+{"i":12155,"zh":"例如：用简短的要点总结用户可见的更改。"}
+{"i":12156,"zh":"例如：开发服务器"}
+{"i":12157,"zh":"例如：起草简洁的发布说明"}
+{"i":12158,"zh":"例如：重点关注 github-app 仓库。打开草稿拉取请求。用要点总结你的工作。"}
+{"i":12159,"zh":"例如：合并基线分支而不是变基，然后运行受影响的测试。"}
+{"i":12160,"zh":"例如：优先采用函数式模式。编写简洁的提交信息。始终为新代码添加测试。"}
+{"i":12161,"zh":"例如：优先采用最小化、局部化的修复。避免不相关的重构。"}
+{"i":12162,"zh":"例如：对扩大范围或与既定架构冲突的请求提出异议。"}
+{"i":12163,"zh":"例如：在本地重现失败，并在更改测试之前修复根本原因。"}
+{"i":12164,"zh":"例如：使用 pnpm，而不要用 npm。为分支名称加上 feat/ 或 fix/ 前缀。提交前运行 lint。"}
+{"i":12165,"zh":"例如：npm run dev"}
+{"i":12166,"zh":"early access feedback banner reset sidebar"}
+{"i":12167,"zh":"editing files edit modify"}
+{"i":12168,"zh":"编辑消息"}
+{"i":12169,"zh":"eeee 'at' p"}
+{"i":12170,"zh":"八分音符"}
+{"i":12171,"zh":"电子邮件地址"}
+{"i":12172,"zh":"emem，面向物理世界的可验证记忆协议"}
+{"i":12173,"zh":"急诊室"}
+{"i":12174,"zh":"empty forloop tablerowloop"}
+{"i":12175,"zh":"empty forloop tablerowloop in with as"}
+{"i":12176,"zh":"endif endfor endforeach endswitch endwhile declare enddeclare goto match"}
+{"i":12177,"zh":"环境变量覆盖"}
+{"i":12178,"zh":"environments remote agent host ahp protocol websocket connect reconnect connected available unavailable sandbox mission control probe"}
+{"i":12179,"zh":"error fail inconc none pass"}
+{"i":12180,"zh":"事件循环延迟"}
+{"i":12181,"zh":"每天"}
+{"i":12182,"zh":"每条完整记录"}
+{"i":12183,"zh":"每分钟"}
+{"i":12184,"zh":"每条摘要"}
+{"i":12185,"zh":"精确名称"}
+{"i":12186,"zh":"exit failure success true false null"}
+{"i":12187,"zh":"应为字符串"}
+{"i":12188,"zh":"应为对象"}
+{"i":12189,"zh":"应为属性值"}
+{"i":12190,"zh":"「.」之后应为类名"}
+{"i":12191,"zh":"第一个参数应为对象。"}
+{"i":12192,"zh":"应为引号"}
+{"i":12193,"zh":"experimental labs experiments features beta preview early access"}
+{"i":12194,"zh":"扩展访问权限"}
+{"i":12195,"zh":"扩展访问权限请求"}
+{"i":12196,"zh":"扩展更改"}
+{"i":12197,"zh":"吸管"}
+{"i":12198,"zh":"停止尝试失败"}
+{"i":12199,"zh":"多次停止尝试失败"}
+{"i":12200,"zh":"检出失败"}
+{"i":12201,"zh":"未能完成审查"}
+{"i":12202,"zh":"未能完成工作"}
+{"i":12203,"zh":"false true"}
+{"i":12204,"zh":"false true infinity NaN"}
+{"i":12205,"zh":"false true running present absent file directory undef"}
+{"i":12206,"zh":"快餐"}
+{"i":12207,"zh":"feature highlights campaigns reset home preview"}
+{"i":12208,"zh":"毡头笔"}
+{"i":12209,"zh":"双筒望远镜"}
+{"i":12210,"zh":"提交缺陷"}
+{"i":12211,"zh":"文件更改"}
+{"i":12212,"zh":"文件编辑"}
+{"i":12213,"zh":"文件错误"}
+{"i":12214,"zh":"要追溯的文件或行…"}
+{"i":12215,"zh":"文件选择器"}
+{"i":12216,"zh":"文件读取"}
+{"i":12217,"zh":"文件读取次数"}
+{"i":12218,"zh":"文件写入次数"}
+{"i":12219,"zh":"filevar finfo finv fipname fipnamel fipstate first firstobs floor"}
+{"i":12220,"zh":"fill 250ms ease"}
+{"i":12221,"zh":"find in workspace position search dialog placement"}
+{"i":12222,"zh":"已完成审查"}
+{"i":12223,"zh":"已完成工作"}
+{"i":12224,"zh":"first index index0 last length rindex"}
+{"i":12225,"zh":"修复 CI 失败"}
+{"i":12226,"zh":"fixed top-1/2 left-1/2 -translate-1/2"}
+{"i":12227,"zh":"fixed top-1/2 left-1/2 z-dialog -translate-1/2"}
+{"i":12228,"zh":"fixed top-1/2 left-1/2 z-dialog w-full -translate-1/2 rounded-large flex flex-col overflow-hidden"}
+{"i":12229,"zh":"flex -space-x-1"}
+{"i":12230,"zh":"flex items-center -space-x-1.5"}
+{"i":12231,"zh":"flex items-center justify-end -space-x-1.5"}
+{"i":12232,"zh":"flex min-w-0 flex-1 items-center overflow-x-clip px-0.5 -mx-0.5"}
+{"i":12233,"zh":"float int bool void vec2 vec3 vec4 ivec2 ivec3 ivec4 bvec2 bvec3 bvec4 mat2 mat3 mat4"}
+{"i":12234,"zh":"软盘"}
+{"i":12235,"zh":"聚焦访谈"}
+{"i":12236,"zh":"footnote title libname ods"}
+{"i":12237,"zh":"for foreach while do if else elseif switch try catch finally return throw break continue default case"}
+{"i":12238,"zh":"for if else loop while match continue break return await"}
+{"i":12239,"zh":"for while do if else struct"}
+{"i":12240,"zh":"for while do if else switch try catch finally return throw break continue default case defer"}
+{"i":12241,"zh":"for while if elif else try except finally return raise break continue with pass assert await yield match case"}
+{"i":12242,"zh":"用于你的 GitHub 登录。"}
+{"i":12243,"zh":"算了"}
+{"i":12244,"zh":"Foundry Local 核心已初始化"}
+{"i":12245,"zh":"Foundry Local 不可用："}
+{"i":12246,"zh":"from def class global nonlocal lambda"}
+{"i":12247,"zh":"from pathlib import Path"}
+{"i":12248,"zh":"从侧边栏删除其会话工作树。你机器上的仓库不受影响。"}
+{"i":12249,"zh":"从侧边栏。磁盘上的文件不受影响。"}
+{"i":12250,"zh":"from to selector"}
+{"i":12251,"zh":"from to selector scope MatchFlag"}
+{"i":12252,"zh":"来自你连接的来源。"}
+{"i":12253,"zh":"func interface struct chan map const type var"}
+{"i":12254,"zh":"function fn class trait implements extends const enum global interface use var"}
+{"i":12255,"zh":"function local class"}
+{"i":12256,"zh":"未来更改"}
+{"i":12257,"zh":"general default all lifecycle"}
+{"i":12258,"zh":"常规偏好设置"}
+{"i":12259,"zh":"get set async static"}
+{"i":12260,"zh":"getverdict setverdict"}
+{"i":12261,"zh":"git --no-pager diff --stat"}
+{"i":12262,"zh":"github account repository pull requests api agent tools billing login identity"}
+{"i":12263,"zh":"github desktop notifications alerts assignments mentions review requests comments subscribed team"}
+{"i":12264,"zh":"github enterprise cloud data residency ghe.com sign in authentication account add login"}
+{"i":12265,"zh":"GitHub 仓库"}
+{"i":12266,"zh":"GitHub 沙箱"}
+{"i":12267,"zh":"github.com account add personal enterprise sign in sign out authentication connected default login"}
+{"i":12268,"zh":"全局存储位置"}
+{"i":12269,"zh":"继续"}
+{"i":12270,"zh":"转到文件"}
+{"i":12271,"zh":"go to file open search workspace"}
+{"i":12272,"zh":"转到会话"}
+{"i":12273,"zh":"欢欣"}
+{"i":12274,"zh":"grace period idle minutes delay remote turn"}
+{"i":12275,"zh":"授予此扩展访问权限"}
+{"i":12276,"zh":"group/reference relative -ml-2 flex items-start"}
+{"i":12277,"zh":"group/resize absolute inset-y-0 -right-2 z-10 flex w-4 cursor-col-resize items-center justify-center"}
+{"i":12278,"zh":"group/resize absolute inset-y-0 -right-2 z-20 flex w-4 cursor-col-resize touch-none items-center justify-center"}
+{"i":12279,"zh":"h-7 flex items-center -translate-x-1"}
+{"i":12280,"zh":"h-7 flex items-center -translate-x-1 -translate-y-px"}
+{"i":12281,"zh":"h3 button"}
+{"i":12282,"zh":"半分钟"}
+{"i":12283,"zh":"硬盘"}
+{"i":12284,"zh":"没有可访问的工作目录"}
+{"i":12285,"zh":"标头 CRC 不匹配"}
+{"i":12286,"zh":"运行状况检查。"}
+{"i":12287,"zh":"健康生活"}
+{"i":12288,"zh":"height 250ms ease"}
+{"i":12289,"zh":"height 300ms ease"}
+{"i":12290,"zh":"达到速率限制"}
+{"i":12291,"zh":"保持选区"}
+{"i":12292,"zh":"家庭影院"}
+{"i":12293,"zh":"温馨的家"}
+{"i":12294,"zh":"家庭录像"}
+{"i":12295,"zh":"水平滚动"}
+{"i":12296,"zh":"主机不可用"}
+{"i":12297,"zh":"主机不可达"}
+{"i":12298,"zh":"if elif else endif for endfor call endcall"}
+{"i":12299,"zh":"if else switch for while do case default return break continue goto throw try catch"}
+{"i":12300,"zh":"if elsif else endif unless endunless case endcase for endfor tablerow endtablerow break continue"}
+{"i":12301,"zh":"if elsif else stop require"}
+{"i":12302,"zh":"if unless"}
+{"i":12303,"zh":"import charset namespace keyframes media supports when"}
+{"i":12304,"zh":"import export from"}
+{"i":12305,"zh":"import json"}
+{"i":12306,"zh":"import package"}
+{"i":12307,"zh":"import sys"}
+{"i":12308,"zh":"在会话中"}
+{"i":12309,"zh":"在智能体提示词中"}
+{"i":12310,"zh":"in of await yield void typeof delete instanceof as satisfies"}
+{"i":12311,"zh":"进行中"}
+{"i":12312,"zh":"不到一分钟"}
+{"i":12313,"zh":"不兼容的版本"}
+{"i":12314,"zh":"数据校验错误"}
+{"i":12315,"zh":"标头校验错误"}
+{"i":12316,"zh":"长度校验错误"}
+{"i":12317,"zh":"不确定进度"}
+{"i":12318,"zh":"input device microphone source audioinput mic recording"}
+{"i":12319,"zh":"在发行版内部"}
+{"i":12320,"zh":"install extension gist url github folder import download"}
+{"i":12321,"zh":"已安装的扩展"}
+{"i":12322,"zh":"installed plugins enable disable update uninstall marketplaces catalogs browse add remove refresh sources"}
+{"i":12323,"zh":"内存不足"}
+{"i":12324,"zh":"int long char short double float unsigned signed void bool"}
+{"i":12325,"zh":"interaction hints announce keys atypical keyboard guidance"}
+{"i":12326,"zh":"界面质量"}
+{"i":12327,"zh":"interface struct chan map package go return break continue goto fallthrough else defer range true false nil"}
+{"i":12328,"zh":"无效代码——缺少块结束标记"}
+{"i":12329,"zh":"无效的代码长度集"}
+{"i":12330,"zh":"无效的距离集"}
+{"i":12331,"zh":"无效的字面量/长度集"}
+{"i":12332,"zh":"无效的窗口大小"}
+{"i":12333,"zh":"调用往返"}
+{"i":12334,"zh":"晚于"}
+{"i":12335,"zh":"已归档。请恢复它以便继续处理。"}
+{"i":12336,"zh":"至少为"}
+{"i":12337,"zh":"至多为"}
+{"i":12338,"zh":"早于"}
+{"i":12339,"zh":"已断开连接"}
+{"i":12340,"zh":"恰好为"}
+{"i":12341,"zh":"大于"}
+{"i":12342,"zh":"is keyof unique infer asserts"}
+{"i":12343,"zh":"小于"}
+{"i":12344,"zh":"尚未下载"}
+{"i":12345,"zh":"未安装在你的系统上。"}
+{"i":12346,"zh":"不早于"}
+{"i":12347,"zh":"不晚于"}
+{"i":12348,"zh":"正在重新连接"}
+{"i":12349,"zh":"议题类型"}
+{"i":12350,"zh":"它回应了智能体提示词"}
+{"i":12351,"zh":"它被绘制为危险操作控件"}
+{"i":12352,"zh":"italic 12px \"Monaspace Neon\""}
+{"i":12353,"zh":"由其组件声明"}
+{"i":12354,"zh":"其名称以重量级动词开头"}
+{"i":12355,"zh":"js 时间必须长于渲染时间"}
+{"i":12356,"zh":"跳转标签页"}
+{"i":12357,"zh":"垃圾食品"}
+{"i":12358,"zh":"keep awake sleep prevent mac windows idle minutes grace period"}
+{"i":12359,"zh":"按键保持按下"}
+{"i":12360,"zh":"keyboard shortcuts enable disable toggle respond off on"}
+{"i":12361,"zh":"keyboard shortcuts enable disable toggle respond off on cycle agent modes shift tab interactive plan autopilot"}
+{"i":12362,"zh":"keyboard shortcuts hotkeys remap bindings commands reset defaults conflicts"}
+{"i":12363,"zh":"land worker"}
+{"i":12364,"zh":"最近一次提交"}
+{"i":12365,"zh":"launch at login startup open on boot auto start system"}
+{"i":12366,"zh":"不用管"}
+{"i":12367,"zh":"小于 1 MB"}
+{"i":12368,"zh":"不到一分钟"}
+{"i":12369,"zh":"let var const using function class extends"}
+{"i":12370,"zh":"让你可以直接在 Windows 上运行 Linux 环境，包括 Linux 命令行工具和应用程序。"}
+{"i":12371,"zh":"松开按键"}
+{"i":12372,"zh":"leva panel tuning controls pull request loading preview skeleton"}
+{"i":12373,"zh":"浅色主题"}
+{"i":12374,"zh":"line range tip diff file header reset selection"}
+{"i":12375,"zh":"关联了一个将关闭此议题的拉取请求"}
+{"i":12376,"zh":"链接的议题"}
+{"i":12377,"zh":"链接的拉取请求"}
+{"i":12378,"zh":"存活订阅者"}
+{"i":12379,"zh":"loading screen auth preview"}
+{"i":12380,"zh":"local folder repository"}
+{"i":12381,"zh":"localhost, services.odata.org"}
+{"i":12382,"zh":"锁屏"}
+{"i":12383,"zh":"loop super"}
+{"i":12384,"zh":"机器学习"}
+{"i":12385,"zh":"打造你自己的版本"}
+{"i":12386,"zh":"margin 150ms ease-out"}
+{"i":12387,"zh":"标记为已读"}
+{"i":12388,"zh":"标记为未读"}
+{"i":12389,"zh":"标记已读"}
+{"i":12390,"zh":"标记未读"}
+{"i":12391,"zh":"已标记与未标记"}
+{"i":12392,"zh":"找不到 marketplace agency"}
+{"i":12393,"zh":"可能会在主机上留下内容。仍要删除吗？"}
+{"i":12394,"zh":"表示该信号未被评估，因为较早的信号已作出决定。在任意行上使用「应用」以复现。"}
+{"i":12395,"zh":"媒体附件"}
+{"i":12396,"zh":"记忆更新"}
+{"i":12397,"zh":"记忆更新"}
+{"i":12398,"zh":"提到了此项"}
+{"i":12399,"zh":"合并详情"}
+{"i":12400,"zh":"合并队列"}
+{"i":12401,"zh":"merge rebase base branch update conflicts"}
+{"i":12402,"zh":"方法声明"}
+{"i":12403,"zh":"麦克风访问权限"}
+{"i":12404,"zh":"麦克风权限"}
+{"i":12405,"zh":"microphone privacy permissions system settings windows macos access"}
+{"i":12406,"zh":"Microsoft 365"}
+{"i":12407,"zh":"任务控制中心"}
+{"i":12408,"zh":"ml-0.5 -mr-0.5 shrink-0 justify-center rounded-full"}
+{"i":12409,"zh":"活动房屋"}
+{"i":12410,"zh":"mod use crate"}
+{"i":12411,"zh":"model agent change switch"}
+{"i":12412,"zh":"模型提供方"}
+{"i":12413,"zh":"model providers bring your own model providers openai azure anthropic ollama foundry local provider api endpoint custom model key token bearer"}
+{"i":12414,"zh":"模型推理进度"}
+{"i":12415,"zh":"module package import"}
+{"i":12416,"zh":"mona tuning panel home 3d character"}
+{"i":12417,"zh":"移回"}
+{"i":12418,"zh":"在项目中移动了列"}
+{"i":12419,"zh":"移动到"}
+{"i":12420,"zh":"毫秒处理时间"}
+{"i":12421,"zh":"多个检出"}
+{"i":12422,"zh":"美洲原住民"}
+{"i":12423,"zh":"需要字典"}
+{"i":12424,"zh":"needs input waiting paused blocked audio disable mute none"}
+{"i":12425,"zh":"都不是"}
+{"i":12426,"zh":"没关系"}
+{"i":12427,"zh":"new automation create task run"}
+{"i":12428,"zh":"new from echo print array list as"}
+{"i":12429,"zh":"新名称…"}
+{"i":12430,"zh":"新建项目"}
+{"i":12431,"zh":"new session start new work create worktree collection folder"}
+{"i":12432,"zh":"new super assert open to with void"}
+{"i":12433,"zh":"新建工作区"}
+{"i":12434,"zh":"下一会话"}
+{"i":12435,"zh":"下一个标签页"}
+{"i":12436,"zh":"下一条未读"}
+{"i":12437,"zh":"没有可用的身份验证信息"}
+{"i":12438,"zh":"屏幕上没有名称，也没有命令匹配这些词语"}
+{"i":12439,"zh":"不，不是那个"}
+{"i":12440,"zh":"不，不是那一个"}
+{"i":12441,"zh":"没有项目对话"}
+{"i":12442,"zh":"无额度"}
+{"i":12443,"zh":"无仓库时的通用对话"}
+{"i":12444,"zh":"没有规则作出响应"}
+{"i":12445,"zh":"没有听到任何词语"}
+{"i":12446,"zh":"降噪"}
+{"i":12447,"zh":"none $accent1"}
+{"i":12448,"zh":"none $accent3"}
+{"i":12449,"zh":"它们都不是"}
+{"i":12450,"zh":"这些都不是"}
+{"i":12451,"zh":"那些都不是"}
+{"i":12452,"zh":"noopener noreferrer"}
+{"i":12453,"zh":"未批准"}
+{"i":12454,"zh":"未通过身份验证"}
+{"i":12455,"zh":"当前未连接"}
+{"i":12456,"zh":"未找到"}
+{"i":12457,"zh":"未安装"}
+{"i":12458,"zh":"不是那个"}
+{"i":12459,"zh":"不是那一个"}
+{"i":12460,"zh":"notepad.notes.stationery.sketchbook.moleskine.closure.strap.band.elastic.organizer.organiser.planner.diary.journal.writing.written.writer.reading.high school.university.college.academy.student.study.homework.research"}
+{"i":12461,"zh":"notification sound alert task complete volume enable disable mute silent audio noise"}
+{"i":12462,"zh":"notifications github desktop alerts automatic cleanup mark done grace period"}
+{"i":12463,"zh":"核酸"}
+{"i":12464,"zh":"null NULL omit"}
+{"i":12465,"zh":"null true false"}
+{"i":12466,"zh":"null true false this"}
+{"i":12467,"zh":"object-src 'none'"}
+{"i":12468,"zh":"of loop"}
+{"i":12469,"zh":"偏离主题"}
+{"i":12470,"zh":"on error goto 0"}
+{"i":12471,"zh":"在主机上"}
+{"i":12472,"zh":"onboarding preview first run reset"}
+{"i":12473,"zh":"一个会话："}
+{"i":12474,"zh":"opacity 0.15s ease-in"}
+{"i":12475,"zh":"opacity 0.3s ease-out"}
+{"i":12476,"zh":"opacity 150ms ease-out"}
+{"i":12477,"zh":"opacity 180ms ease, transform 180ms ease"}
+{"i":12478,"zh":"opacity 250ms ease"}
+{"i":12479,"zh":"opacity, transform, filter"}
+{"i":12480,"zh":"打开设置"}
+{"i":12481,"zh":"打开本地文件夹"}
+{"i":12482,"zh":"打开智能体"}
+{"i":12483,"zh":"打开对话"}
+{"i":12484,"zh":"在以下位置打开"}
+{"i":12485,"zh":"open pr pull request"}
+{"i":12486,"zh":"打开审查"}
+{"i":12487,"zh":"打开设置"}
+{"i":12488,"zh":"open up"}
+{"i":12489,"zh":"option explicit"}
+{"i":12490,"zh":"可选命令参数…"}
+{"i":12491,"zh":"outline-2 -outline-offset-2 outline-focus-default"}
+{"i":12492,"zh":"outline-borderColor-rest outline-1 -outline-offset-1"}
+{"i":12493,"zh":"超过 1 年"}
+{"i":12494,"zh":"owner/repo、Git URL 或本地路径"}
+{"i":12495,"zh":"p, div, pre, blockquote, ul, ol, li, h1, h2, h3, h4, h5, h6"}
+{"i":12496,"zh":"面板标签页"}
+{"i":12497,"zh":"纸飞机"}
+{"i":12498,"zh":"纸飞机"}
+{"i":12499,"zh":"消极对抗"}
+{"i":12500,"zh":"模式缺失"}
+{"i":12501,"zh":"pause all sessions suspend quiet idle"}
+{"i":12502,"zh":"个人扩展"}
+{"i":12503,"zh":"personal local copilot claude agents plugins builtin default bundled slash commands enable disable"}
+{"i":12504,"zh":"害虫防治"}
+{"i":12505,"zh":"pgEdge Postgres"}
+{"i":12506,"zh":"固定会话"}
+{"i":12507,"zh":"固定了此议题"}
+{"i":12508,"zh":"计划评论"}
+{"i":12509,"zh":"插件扩展"}
+{"i":12510,"zh":"零花钱"}
+{"i":12511,"zh":"pointer-events-none -mr-2 shrink-0"}
+{"i":12512,"zh":"pointer-events-none absolute -z-10"}
+{"i":12513,"zh":"pointer-events-none absolute bottom-6 left-1/2 z-50 -translate-x-1/2"}
+{"i":12514,"zh":"pointer-events-none absolute inset-x-0 -bottom-5"}
+{"i":12515,"zh":"pointer-events-none absolute inset-x-0 -top-5"}
+{"i":12516,"zh":"pointer-events-none absolute left-2 top-1/2 z-10 flex size-5 -translate-y-1/2 items-center justify-center text-muted"}
+{"i":12517,"zh":"pointer-events-none absolute top-1/2 flex size-6 -translate-y-1/2 items-center justify-center text-muted"}
+{"i":12518,"zh":"pointer-events-none absolute top-1/2 right-1 z-1 -translate-y-1/2 rounded-full border border-control-emphasis"}
+{"i":12519,"zh":"pointer-events-none absolute top-1/2 size-6 -translate-y-1/2"}
+{"i":12520,"zh":"pointer-events-none absolute top-1/2 z-1 w-0.5 -translate-y-1/2 rounded-full bg-light"}
+{"i":12521,"zh":"pointer-events-none h-px -mb-px"}
+{"i":12522,"zh":"pointer-events-none relative z-10 -ml-8 h-full w-14 shrink-0"}
+{"i":12523,"zh":"可能泄漏的引用"}
+{"i":12524,"zh":"可能泄漏的引用"}
+{"i":12525,"zh":"postcss ./src/web/assets/css/styles.tailwind.css -o ./src/web/assets/css/styles.css --watch"}
+{"i":12526,"zh":"pre, code, td, th"}
+{"i":12527,"zh":"precision highp float"}
+{"i":12528,"zh":"premium interactions has quota blocked business enterprise banner"}
+{"i":12529,"zh":"坚持下去"}
+{"i":12530,"zh":"回答是之后按下"}
+{"i":12531,"zh":"previews tuning surfaces overrides developer preview"}
+{"i":12532,"zh":"之前的提示词"}
+{"i":12533,"zh":"上一个会话"}
+{"i":12534,"zh":"上一个标签页"}
+{"i":12535,"zh":"隐私浏览"}
+{"i":12536,"zh":"私密、公开、好友"}
+{"i":12537,"zh":"profiler instance banner demo mona panel loading screen onboarding preview"}
+{"i":12538,"zh":"project repository instructions prompt guidance sessions custom behavior"}
+{"i":12539,"zh":"project repository skills agents instructions enable disable inherited"}
+{"i":12540,"zh":"prompts.chat MCP 服务器"}
+{"i":12541,"zh":"属性列表"}
+{"i":12542,"zh":"providers endpoints openai azure anthropic ollama foundry local custom add edit delete test api key token"}
+{"i":12543,"zh":"pub unsafe async mut extern default move"}
+{"i":12544,"zh":"pulse.action.motion.movement.exercise.fitness.healthcare.heart rate monitor.vital signs.vitals.emergency room.er.intensive care.hospital.defibrillator.earthquake.siesmic.magnitude.richter scale.aftershock.tremor.shockwave.audio.waveform.synthesizer.synthesiser.music"}
+{"i":12545,"zh":"推送 API"}
+{"i":12546,"zh":"按键通话"}
+{"i":12547,"zh":"push to talk toggle on off recording behavior mode"}
+{"i":12548,"zh":"put putc putn"}
+{"i":12549,"zh":"工料测量师"}
+{"i":12550,"zh":"查询缺失"}
+{"i":12551,"zh":"已排队项"}
+{"i":12552,"zh":"快速对话"}
+{"i":12553,"zh":"快速打开"}
+{"i":12554,"zh":"quota alert reference decision matrix banner signals apply preview"}
+{"i":12555,"zh":"quota entitlement plan override real data"}
+{"i":12556,"zh":"quota usage level warning banner percent simulate"}
+{"i":12557,"zh":"回答是之后运行"}
+{"i":12558,"zh":"随机存取"}
+{"i":12559,"zh":"React Scan"}
+{"i":12560,"zh":"react scan renders rerenders performance toolbar reload"}
+{"i":12561,"zh":"从私有字段读取"}
+{"i":12562,"zh":"read running start stop timeout"}
+{"i":12563,"zh":"读取此文件"}
+{"i":12564,"zh":"reading files read view"}
+{"i":12565,"zh":"reading.pages.booklet.magazine.leaflet.pamphlet.library.writing.written.writer.author.story.script.screenplay.fiction.novel.information.knowledge.education.high school.university.college.academy.student.study.learning.homework.research.documentation.revealed.blank.plain"}
+{"i":12566,"zh":"reading.paperback.booklet.magazine.leaflet.pamphlet.tome.library.writing.written.writer.author.story.script.fiction.novel.information.knowledge.education.high school.university.college.academy.student.study.learning.homework.research.documentation"}
+{"i":12567,"zh":"推理思考"}
+{"i":12568,"zh":"recent model history last used reset picker models staff streamer"}
+{"i":12569,"zh":"最近的运行"}
+{"i":12570,"zh":"最近的运行"}
+{"i":12571,"zh":"引用了此议题"}
+{"i":12572,"zh":"拒绝"}
+{"i":12573,"zh":"拒绝该操作"}
+{"i":12574,"zh":"拒绝此操作"}
+{"i":12575,"zh":"relative -ml-0.5"}
+{"i":12576,"zh":"relative -top-px self-baseline leading-5"}
+{"i":12577,"zh":"relative flex min-w-0 flex-1 items-center gap-1 overflow-x-clip px-0.5 -mx-0.5 py-0.5 -my-0.5"}
+{"i":12578,"zh":"relative flex shrink-0 items-center -space-x-1.5"}
+{"i":12579,"zh":"relative z-base -mt-1 ml-1 shrink-0"}
+{"i":12580,"zh":"发布说明"}
+{"i":12581,"zh":"正在重新加载技能"}
+{"i":12582,"zh":"remote control web mobile steering access sessions slash command"}
+{"i":12583,"zh":"remote default export control steering session sharing off none mobile"}
+{"i":12584,"zh":"远程主机"}
+{"i":12585,"zh":"remote host wsl linux"}
+{"i":12586,"zh":"remote session cloud"}
+{"i":12587,"zh":"remote session discovery history recent auto adopt environment days"}
+{"i":12588,"zh":"remove project repository folder collection delete sidebar worktrees"}
+{"i":12589,"zh":"移除了指向拉取请求的链接"}
+{"i":12590,"zh":"移除了指向议题的链接"}
+{"i":12591,"zh":"已从合并队列移除"}
+{"i":12592,"zh":"已从项目移除"}
+{"i":12593,"zh":"将此从以下位置移除 "}
+{"i":12594,"zh":"将此从项目中移除"}
+{"i":12595,"zh":"将此从以下位置移除 "}
+{"i":12596,"zh":"render include"}
+{"i":12597,"zh":"重新打开标签页"}
+{"i":12598,"zh":"重新打开了此项"}
+{"i":12599,"zh":"重新排序了工作表"}
+{"i":12600,"zh":"回复已排队"}
+{"i":12601,"zh":"回复已跳过"}
+{"i":12602,"zh":"仓库规则"}
+{"i":12603,"zh":"repository availability clone environment local remote host device wsl ssh"}
+{"i":12604,"zh":"repository configuration shared settings github app yaml trust revoke create file worktreeinclude"}
+{"i":12605,"zh":"repository repo project customizations plugins hooks mcp servers folder trust consent permissions claude copilot settings"}
+{"i":12606,"zh":"仓库规则"}
+{"i":12607,"zh":"请求更改"}
+{"i":12608,"zh":"required scoped recursive with without context ignore missing"}
+{"i":12609,"zh":"requires exports opens uses provides public private protected static transitive abstract final strictfp synchronized native transient volatile throws"}
+{"i":12610,"zh":"重置所有视图默认值"}
+{"i":12611,"zh":"重置列顺序"}
+{"i":12612,"zh":"重置列可见性"}
+{"i":12613,"zh":"重置列宽"}
+{"i":12614,"zh":"重置视图列布局默认值"}
+{"i":12615,"zh":"重置倒计时"}
+{"i":12616,"zh":"正在重置工具审批"}
+{"i":12617,"zh":"解决冲突"}
+{"i":12618,"zh":"解析器必须是函数"}
+{"i":12619,"zh":"resources/read 需要 `uri`。"}
+{"i":12620,"zh":"resume local session by id chronicle uuid open restore history"}
+{"i":12621,"zh":"resume remote session cloud agent mission control attach steer"}
+{"i":12622,"zh":"return break continue"}
+{"i":12623,"zh":"reusable worktree keep ready spare pool parked clear disk usage cleanup"}
+{"i":12624,"zh":"审查对话框"}
+{"i":12625,"zh":"审查状态不可用"}
+{"i":12626,"zh":"卷帘"}
+{"i":12627,"zh":"运行此工作流"}
+{"i":12628,"zh":"s files aren"}
+{"i":12629,"zh":"会保留其历史记录，并可从「管理会话」中恢复。"}
+{"i":12630,"zh":"s remote connection couldn"}
+{"i":12631,"zh":"sandbox denied blocked folders path access"}
+{"i":12632,"zh":"sandbox folders read only add path"}
+{"i":12633,"zh":"sandbox folders read write modify add path"}
+{"i":12634,"zh":"sandbox git credentials authentication https"}
+{"i":12635,"zh":"sandbox github cli gh credentials authentication"}
+{"i":12636,"zh":"sandbox local network loopback localhost dev server"}
+{"i":12637,"zh":"sandbox new local sessions default enable"}
+{"i":12638,"zh":"sandbox outbound internet network github packages"}
+{"i":12639,"zh":"sandbox policy local isolation new sessions outbound internet local network git credentials github cli credentials folders"}
+{"i":12640,"zh":"已保存项"}
+{"i":12641,"zh":"计划任务"}
+{"i":12642,"zh":"需要脚本。"}
+{"i":12643,"zh":"scripts commands workspace lifecycle setup run teardown environment variables env"}
+{"i":12644,"zh":"滚动处理程序"}
+{"i":12645,"zh":"语义模型"}
+{"i":12646,"zh":"server ready pattern regex run output url vscode detector localhost"}
+{"i":12647,"zh":"servers tools data sources external local http sse mcp"}
+{"i":12648,"zh":"session cleanup archive delete merged inactive retention lifecycle automatic"}
+{"i":12649,"zh":"session complete finished done task audio disable mute none"}
+{"i":12650,"zh":"会话退出订阅者"}
+{"i":12651,"zh":"会话模式"}
+{"i":12652,"zh":"session warmup proactive state identifiers timing debug status"}
+{"i":12653,"zh":"sessions defaults instructions auto approve agent merge remote keep awake delete"}
+{"i":12654,"zh":"由其目录条目设置"}
+{"i":12655,"zh":"设置步骤已排队"}
+{"i":12656,"zh":"share extension gist upload copy"}
+{"i":12657,"zh":"剃须泡沫"}
+{"i":12658,"zh":"shift 需要角度值"}
+{"i":12659,"zh":"发布它"}
+{"i":12660,"zh":"显示地址"}
+{"i":12661,"zh":"显示明细"}
+{"i":12662,"zh":"显示评论"}
+{"i":12663,"zh":"show hide sidebar project sessions visibility"}
+{"i":12664,"zh":"显示于"}
+{"i":12665,"zh":"给我看看"}
+{"i":12666,"zh":"显示消息"}
+{"i":12667,"zh":"登录"}
+{"i":12668,"zh":"签名验证失败"}
+{"i":12669,"zh":"十六分音符"}
+{"i":12670,"zh":"大小、样式"}
+{"i":12671,"zh":"skill can't"}
+{"i":12672,"zh":"skills can't"}
+{"i":12673,"zh":"社交掩饰"}
+{"i":12674,"zh":"溏心蛋"}
+{"i":12675,"zh":"部分已取消"}
+{"i":12676,"zh":"声音处理"}
+{"i":12677,"zh":"声波"}
+{"i":12678,"zh":"听起来像"}
+{"i":12679,"zh":"源代码管理"}
+{"i":12680,"zh":"source2 nosource2 page pageno pagesize"}
+{"i":12681,"zh":"特殊场合"}
+{"i":12682,"zh":"对话气泡"}
+{"i":12683,"zh":"ssh secure shell remote host alias user hostname agent config copilotd linux macos windows"}
+{"i":12684,"zh":"stack pgm view source debug nesting nolist"}
+{"i":12685,"zh":"已清除过期心跳"}
+{"i":12686,"zh":"已开始审查"}
+{"i":12687,"zh":"已开始工作"}
+{"i":12688,"zh":"状态详情"}
+{"i":12689,"zh":"火柴人"}
+{"i":12690,"zh":"sticky -top-6 z-20 -ml-5 pl-5 pt-6 pb-3 bg-overlay backdrop-blur-md"}
+{"i":12691,"zh":"sticky bottom-0 z-20 -mx-2 mt-4 flex items-center justify-end gap-2 bg-default py-2"}
+{"i":12692,"zh":"storage location folder disk directory path repositories repos worktree worktrees"}
+{"i":12693,"zh":"流结束"}
+{"i":12694,"zh":"流错误"}
+{"i":12695,"zh":"streamer mode hide screen share sharing privacy staff developer experiments internal model names usage plan restart"}
+{"i":12696,"zh":"stroke-dasharray 1s ease, transform 1s ease, stroke 0.2s ease"}
+{"i":12697,"zh":"struct enum union"}
+{"i":12698,"zh":"提交评论"}
+{"i":12699,"zh":"suggestion cards home screen prompts reset show hide"}
+{"i":12700,"zh":"供应链"}
+{"i":12701,"zh":"切换标签页"}
+{"i":12702,"zh":"switch while for if else case default do break continue return try catch finally throw"}
+{"i":12703,"zh":"切换工作区"}
+{"i":12704,"zh":"同步状态不可用"}
+{"i":12705,"zh":"system prompt model conversation private context debug render"}
+{"i":12706,"zh":"系统主题"}
+{"i":12707,"zh":"系统托盘"}
+{"i":12708,"zh":"t connected any other services. Don"}
+{"i":12709,"zh":"接受一个要更新的状态变量对象，或一个返回状态变量对象的函数。"}
+{"i":12710,"zh":"暂时被阻止"}
+{"i":12711,"zh":"终端退出监听器"}
+{"i":12712,"zh":"终端在延迟试验期间退出"}
+{"i":12713,"zh":"terminal mode dark light system appearance"}
+{"i":12714,"zh":"terminal renderer webgl dom gpu graphics status badge"}
+{"i":12715,"zh":"terminal webgl gpu acceleration dom renderer linux performance"}
+{"i":12716,"zh":"test microphone mic input level recording playback audio signal"}
+{"i":12717,"zh":"技能"}
+{"i":12718,"zh":"默认检出"}
+{"i":12719,"zh":"默认推理强度"}
+{"i":12720,"zh":"完整记录"}
+{"i":12721,"zh":"已加载的 zip 文件"}
+{"i":12722,"zh":"第二个"}
+{"i":12723,"zh":"摘要"}
+{"i":12724,"zh":"theme color palette customize contrast colorblind dim"}
+{"i":12725,"zh":"theme current palette colors appearance"}
+{"i":12726,"zh":"主题公园"}
+{"i":12727,"zh":"themes color palette mode dark light system"}
+{"i":12728,"zh":"屏幕上和命令中都没有可匹配的内容"}
+{"i":12729,"zh":"这些更改"}
+{"i":12730,"zh":"这些命令"}
+{"i":12731,"zh":"这些路径"}
+{"i":12732,"zh":"此 MCP 工具"}
+{"i":12733,"zh":"此对话"}
+{"i":12734,"zh":"此命令"}
+{"i":12735,"zh":"此环境"}
+{"i":12736,"zh":"此扩展的访问权限"}
+{"i":12737,"zh":"此扩展更改"}
+{"i":12738,"zh":"在这里，我们可以一起规划、构建并交付工作。拖入对话或文件，或直接告诉我你想做什么。"}
+{"i":12739,"zh":"此路径"}
+{"i":12740,"zh":"此拉取请求"}
+{"i":12741,"zh":"此仓库"}
+{"i":12742,"zh":"此仓库"}
+{"i":12743,"zh":"此会话"}
+{"i":12744,"zh":"此会话的分支"}
+{"i":12745,"zh":"此视图"}
+{"i":12746,"zh":"思考过程"}
+{"i":12747,"zh":"tinyint smallint int bigint boolean float double string binary timestamp decimal array map struct uniontype delimited serde sequencefile textfile rcfile inputformat outputformat"}
+{"i":12748,"zh":"以开始使用。"}
+{"i":12749,"zh":"以与应用控件交互。"}
+{"i":12750,"zh":"以恢复此主机或重新应用该设置。"}
+{"i":12751,"zh":"以便在需要视觉上下文时查看应用窗口。"}
+{"i":12752,"zh":"到分支基线，包括已提交和未提交的更改，并暂存任何产生的更改。"}
+{"i":12753,"zh":"以按会话切换。此设置和 /remote 都无法更改在远程环境中运行的会话的远程控制。"}
+{"i":12754,"zh":"toBlob 失败"}
+{"i":12755,"zh":"小烤箱"}
+{"i":12756,"zh":"切换侧边栏"}
+{"i":12757,"zh":"过热"}
+{"i":12758,"zh":"长度或距离符号过多"}
+{"i":12759,"zh":"请求过多"}
+{"i":12760,"zh":"工具调用"}
+{"i":12761,"zh":"tool tools calls"}
+{"i":12762,"zh":"tools/call 需要非空的 `name`。"}
+{"i":12763,"zh":"未观测到已跟踪的根目录"}
+{"i":12764,"zh":"未观测到已跟踪的根目录"}
+{"i":12765,"zh":"由 Copilot 写入提交信息中的尾行。"}
+{"i":12766,"zh":"转移了此议题"}
+{"i":12767,"zh":"transform 135ms ease-out"}
+{"i":12768,"zh":"transform 250ms ease"}
+{"i":12769,"zh":"tray menu bar system tray icon background show"}
+{"i":12770,"zh":"true false"}
+{"i":12771,"zh":"true false NULL nullptr"}
+{"i":12772,"zh":"true false not"}
+{"i":12773,"zh":"true false null larger smaller equal empty finished"}
+{"i":12774,"zh":"true false null this"}
+{"i":12775,"zh":"try catch finally do else for if switch while"}
+{"i":12776,"zh":"tsc --noEmit"}
+{"i":12777,"zh":"滚筒烘干机"}
+{"i":12778,"zh":"回合结束"}
+{"i":12779,"zh":"回合进度"}
+{"i":12780,"zh":"回合开始"}
+{"i":12781,"zh":"以相同的长度说出了两个不同的名称"}
+{"i":12782,"zh":"type enum interface implements namespace module declare"}
+{"i":12783,"zh":"类型语句"}
+{"i":12784,"zh":"ui-monospace, SFMono-Regular, \"SF Mono\", Menlo, Consolas, \"Liberation Mono\", monospace"}
+{"i":12785,"zh":"ui-monospace, SFMono-Regular, Menlo, 'Roboto Mono', monospace"}
+{"i":12786,"zh":"ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace"}
+{"i":12787,"zh":"ui/open-link 需要 `url` 字符串。"}
+{"i":12788,"zh":"ui/request-display-mode 需要 `mode` 字符串。"}
+{"i":12789,"zh":"无法反序列化 "}
+{"i":12790,"zh":"无法序列化 "}
+{"i":12791,"zh":"虚线下划线"}
+{"i":12792,"zh":"点线下划线"}
+{"i":12793,"zh":"双下划线"}
+{"i":12794,"zh":"波浪下划线"}
+{"i":12795,"zh":"设置了未知的标头标志"}
+{"i":12796,"zh":"未知状态"}
+{"i":12797,"zh":"未知工具"}
+{"i":12798,"zh":"解锁私密预览代码"}
+{"i":12799,"zh":"解锁了此对话"}
+{"i":12800,"zh":"解锁了此议题"}
+{"i":12801,"zh":"取消固定会话"}
+{"i":12802,"zh":"取消固定了此议题"}
+{"i":12803,"zh":"不支持的协议版本"}
+{"i":12804,"zh":"未终止的字符串"}
+{"i":12805,"zh":"更新监听器"}
+{"i":12806,"zh":"更新记忆"}
+{"i":12807,"zh":"更新插件"}
+{"i":12808,"zh":"update updates check background version release"}
+{"i":12809,"zh":"升级套餐"}
+{"i":12810,"zh":"upgrade plan signal banner cta manage budget"}
+{"i":12811,"zh":"使用此 MCP 工具"}
+{"i":12812,"zh":"使用你自己的 API 密钥或本地模型"}
+{"i":12813,"zh":"情人节"}
+{"i":12814,"zh":"var byte short int long float double boolean char void Boolean Byte Character Double Float Integer Long Number Object Short String StringBuffer StringBuilder Void"}
+{"i":12815,"zh":"varfmt varinfmt varlabel varlen varname varnum varray varrayx vartype verify vformat vformatd vformatdx vformatn vformatnx vformatw vformatwx vformatx vinarray vinarrayx vinformat vinformatd vinformatdx vinformatn vinformatnx vinformatw vinformatwx vinformatx vlabel vlabelx vlength vlengthx vname vnamex vnferr vtype vtypex weekday"}
+{"i":12816,"zh":"verbosity detail level minimal balanced detailed collapse turn details group tool calls grouping conversation"}
+{"i":12817,"zh":"版本冲突"}
+{"i":12818,"zh":"查看看板布局"}
+{"i":12819,"zh":"查看列表布局"}
+{"i":12820,"zh":"查看 PR"}
+{"i":12821,"zh":"查看发行版"}
+{"i":12822,"zh":"查看表格布局"}
+{"i":12823,"zh":"虚拟机"}
+{"i":12824,"zh":"语音助手"}
+{"i":12825,"zh":"voice control intro card steps readiness pretend model microphone delete"}
+{"i":12826,"zh":"voice dictation transcription microphone mic whisper shortcut audio record"}
+{"i":12827,"zh":"voice dictation unsupported not available platform apple silicon windows linux"}
+{"i":12828,"zh":"void bool num int double dynamic var String Null Never"}
+{"i":12829,"zh":"volume level loudness percent slider"}
+{"i":12830,"zh":"vp lint"}
+{"i":12831,"zh":"vp test"}
+{"i":12832,"zh":"vp test run"}
+{"i":12833,"zh":"w-full rounded-small bg-default px-2 text-center text-body-ui text-default outline-2 -outline-offset-2 outline-focus-default"}
+{"i":12834,"zh":"应创建什么…"}
+{"i":12835,"zh":"应更新什么…"}
+{"i":12836,"zh":"where group having order union intersect except all distinct limit offset fetch for"}
+{"i":12837,"zh":"where.exe git"}
+{"i":12838,"zh":"应移除哪个制品…"}
+{"i":12839,"zh":"宽内容"}
+{"i":12840,"zh":"width 0.1s"}
+{"i":12841,"zh":"将从 GitHub 永久删除。"}
+{"i":12842,"zh":"将启动一个嵌套会话来处理它，并在过程中与该子会话协调。"}
+{"i":12843,"zh":"with as print"}
+{"i":12844,"zh":"使用自动驾驶"}
+{"i":12845,"zh":"with debugger new"}
+{"i":12846,"zh":"使用 Fleet"}
+{"i":12847,"zh":"无快捷键"}
+{"i":12848,"zh":"用于提示词字段的词语"}
+{"i":12849,"zh":"工作流编写"}
+{"i":12850,"zh":"工作流运行"}
+{"i":12851,"zh":"worktree location template storage repository repo name branch sibling next to in-repo inside custom folder path .worktrees"}
+{"i":12852,"zh":"工作树集"}
+{"i":12853,"zh":"worktree sparse checkout directories include exclude git roots partial"}
+{"i":12854,"zh":"将被检出覆盖"}
+{"i":12855,"zh":"写入此文件"}
+{"i":12856,"zh":"写入私有字段"}
+{"i":12857,"zh":"wsInvoke 往返"}
+{"i":12858,"zh":"xmp4 — 为你的技术栈提供语义化代码知识"}
+{"i":12859,"zh":"是的，请"}
+{"i":12860,"zh":"zipfips zipname zipnamel zipstate"}
+{"i":12861,"zh":"放大"}
+{"i":12862,"zh":"© GitHub, Inc. 保留所有权利。"}
+{"i":12863,"zh":"「删除草稿」，然后「是」"}
+{"i":12864,"zh":"「打开设置」"}
+{"i":12865,"zh":"” and remove it from the app."}
+{"i":12866,"zh":"” in an external browser?"}
+{"i":12867,"zh":"✈️ 空气"}
+{"i":12868,"zh":"✖ 错误 "}
+{"i":12869,"zh":"❤️ 喜爱"}
+{"i":12870,"zh":"🎉 万岁"}
+{"i":12871,"zh":"🐙 行走调试"}
+{"i":12872,"zh":"👍 赞"}
+{"i":12873,"zh":"👎 踩"}
+{"i":12874,"zh":"📋 复制数值到剪贴板"}
+{"i":12875,"zh":"😄 大笑"}
+{"i":12876,"zh":"😕 困惑"}
+{"i":12877,"zh":"🦶 地面"}

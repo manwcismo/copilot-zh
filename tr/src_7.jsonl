@@ -1,0 +1,1610 @@
+{"i": 9661, "en": "Select a repository"}
+{"i": 9662, "en": "Select account for WSL"}
+{"i": 9663, "en": "Select all rows"}
+{"i": 9664, "en": "Select all sessions"}
+{"i": 9665, "en": "Select an SSH host first"}
+{"i": 9666, "en": "Select an issue to view details"}
+{"i": 9667, "en": "Select an item to add."}
+{"i": 9668, "en": "Select an item to view details"}
+{"i": 9669, "en": "Select archived"}
+{"i": 9670, "en": "Select at least one repository."}
+{"i": 9671, "en": "Select at least one skill."}
+{"i": 9672, "en": "Select branch update strategy"}
+{"i": 9673, "en": "Select event"}
+{"i": 9674, "en": "Select field"}
+{"i": 9675, "en": "Select folder or repository"}
+{"i": 9676, "en": "Select issue action"}
+{"i": 9677, "en": "Select merged"}
+{"i": 9678, "en": "Select pull request section"}
+{"i": 9679, "en": "Select repository account"}
+{"i": 9680, "en": "Select row"}
+{"i": 9681, "en": "Select the effort levels this model accepts. Leave all unselected if it isn't a reasoning model."}
+{"i": 9682, "en": "Select tools"}
+{"i": 9683, "en": "Select trigger"}
+{"i": 9684, "en": "Select value…"}
+{"i": 9685, "en": "Select where to run this session before creating it."}
+{"i": 9686, "en": "Selected "}
+{"i": 9687, "en": "Selected environment cannot be reconnected."}
+{"i": 9688, "en": "Selected environment is a provisioning template, not an owned host."}
+{"i": 9689, "en": "Selected environment is no longer available. Choose another environment to reference files."}
+{"i": 9690, "en": "Selected environment is no longer available. Open the environment picker to choose another."}
+{"i": 9691, "en": "Selected environment is not an active exact Mission Control target."}
+{"i": 9692, "en": "Selected environment is not available for this chat. Choose another environment."}
+{"i": 9693, "en": "Selected environment unavailable"}
+{"i": 9694, "en": "Selected environment unavailable. Choose another available environment."}
+{"i": 9695, "en": "Selected environment unavailable. No other environments are available."}
+{"i": 9696, "en": "Selected host entry is unavailable"}
+{"i": 9697, "en": "Selected lines"}
+{"i": 9698, "en": "Selected model"}
+{"i": 9699, "en": "Selected response"}
+{"i": 9700, "en": "Selected response added to Side chat"}
+{"i": 9701, "en": "Selected session"}
+{"i": 9702, "en": "Selected value doesn't match Select options"}
+{"i": 9703, "en": "Selecting a project determines where the child session will be spawned."}
+{"i": 9704, "en": "Selection actions"}
+{"i": 9705, "en": "Selection cleared"}
+{"i": 9706, "en": "Selection deleted"}
+{"i": 9707, "en": "Selection is already linked to a Side chat"}
+{"i": 9708, "en": "Selection points outside of document"}
+{"i": 9709, "en": "Selector was not found."}
+{"i": 9710, "en": "Selene Selenized"}
+{"i": 9711, "en": "Self-review prompt"}
+{"i": 9712, "en": "Semantic Scholar MCP Server"}
+{"i": 9713, "en": "Semantic map of a .NET test-automation solution for AI agents — search, impact, endpoints"}
+{"i": 9714, "en": "Semi Punctuation"}
+{"i": 9715, "en": "Semicolon"}
+{"i": 9716, "en": "Send a prompt in this session, then run the command again."}
+{"i": 9717, "en": "Send backward"}
+{"i": 9718, "en": "Send canvas command"}
+{"i": 9719, "en": "Send email, manage domains, DNS, webhooks, templates, and inbound routing on MailKite"}
+{"i": 9720, "en": "Send messages to the agent on your behalf"}
+{"i": 9721, "en": "Send messages, manage channels, and search in Slack."}
+{"i": 9722, "en": "Send message…"}
+{"i": 9723, "en": "Send now"}
+{"i": 9724, "en": "Send plan edits"}
+{"i": 9725, "en": "Send plan edits to agent"}
+{"i": 9726, "en": "Send the file in a separate message after answering."}
+{"i": 9727, "en": "Send to back"}
+{"i": 9728, "en": "Sender"}
+{"i": 9729, "en": "Sending canvas command"}
+{"i": 9730, "en": "Sending message"}
+{"i": 9731, "en": "Sending session creation request..."}
+{"i": 9732, "en": "Sending session request"}
+{"i": 9733, "en": "Sending shell input"}
+{"i": 9734, "en": "Sending the message timed out."}
+{"i": 9735, "en": "Sending your decision..."}
+{"i": 9736, "en": "Sent"}
+{"i": 9737, "en": "Sent canvas command"}
+{"i": 9738, "en": "Sent from"}
+{"i": 9739, "en": "Sent message"}
+{"i": 9740, "en": "Sent only to this SSH connection. Never saved by the app."}
+{"i": 9741, "en": "Sent shell input"}
+{"i": 9742, "en": "Sent to My Copilot"}
+{"i": 9743, "en": "Sent to agent"}
+{"i": 9744, "en": "Sent to model"}
+{"i": 9745, "en": "SentinelX MCP"}
+{"i": 9746, "en": "Sep"}
+{"i": 9747, "en": "Separate Copilot account"}
+{"i": 9748, "en": "Separate arguments with spaces, or enter a JSON array if an argument contains spaces or is empty."}
+{"i": 9749, "en": "Separate directory for each session"}
+{"i": 9750, "en": "Separate multiple values with commas."}
+{"i": 9751, "en": "Separator"}
+{"i": 9752, "en": "Serpapi"}
+{"i": 9753, "en": "Server name"}
+{"i": 9754, "en": "Server type"}
+{"i": 9755, "en": "Servers defined by this repository in .mcp.json or .github/mcp.json. Refresh reloads project MCP servers, not plugins."}
+{"i": 9756, "en": "Services authorized to provide Copilot with context and actions."}
+{"i": 9757, "en": "Session \""}
+{"i": 9758, "en": "Session Channel subscriptions"}
+{"i": 9759, "en": "Session activity announcements"}
+{"i": 9760, "en": "Session appears to be unresponsive."}
+{"i": 9761, "en": "Session appears to have been interrupted."}
+{"i": 9762, "en": "Session automation update timed out"}
+{"i": 9763, "en": "Session channels"}
+{"i": 9764, "en": "Session creation could not be started."}
+{"i": 9765, "en": "Session creation request accepted..."}
+{"i": 9766, "en": "Session creation was canceled."}
+{"i": 9767, "en": "Session creation was not confirmed"}
+{"i": 9768, "en": "Session disposed before resource read completed."}
+{"i": 9769, "en": "Session extensibility"}
+{"i": 9770, "en": "Session extension"}
+{"i": 9771, "en": "Session files"}
+{"i": 9772, "en": "Session files missing"}
+{"i": 9773, "en": "Session history unavailable"}
+{"i": 9774, "en": "Session initialization failed"}
+{"i": 9775, "en": "Session is starting"}
+{"i": 9776, "en": "Session is still starting. Try again after the session is ready."}
+{"i": 9777, "en": "Session limits"}
+{"i": 9778, "en": "Session metadata unavailable"}
+{"i": 9779, "en": "Session move cancelled."}
+{"i": 9780, "en": "Session name"}
+{"i": 9781, "en": "Session not found"}
+{"i": 9782, "en": "Session options"}
+{"i": 9783, "en": "Session panel tabs"}
+{"i": 9784, "en": "Session ready"}
+{"i": 9785, "en": "Session recovery is still unavailable. Open the session to retry."}
+{"i": 9786, "en": "Session resume timed out."}
+{"i": 9787, "en": "Session source does not exist:"}
+{"i": 9788, "en": "Session source is not"}
+{"i": 9789, "en": "Session source path"}
+{"i": 9790, "en": "Session sources unavailable"}
+{"i": 9791, "en": "Session spend"}
+{"i": 9792, "en": "Session spending cap reached"}
+{"i": 9793, "en": "Session target"}
+{"i": 9794, "en": "Session todos request timed out"}
+{"i": 9795, "en": "Session usage and context"}
+{"i": 9796, "en": "Session utilities"}
+{"i": 9797, "en": "Session-specific transport and recorded state."}
+{"i": 9798, "en": "Sessions are a good place to think out loud."}
+{"i": 9799, "en": "Sessions are only available on this device"}
+{"i": 9800, "en": "Sessions are working. Nothing needs you yet."}
+{"i": 9801, "en": "Sessions can work in parallel, and you can follow their status in"}
+{"i": 9802, "en": "Sessions couldn't load"}
+{"i": 9803, "en": "Sessions currently working"}
+{"i": 9804, "en": "Sessions table"}
+{"i": 9805, "en": "Sessions you open will appear here."}
+{"i": 9806, "en": "Set a persistent objective for autopilot to work towards."}
+{"i": 9807, "en": "Set additional budget to cover extra usage."}
+{"i": 9808, "en": "Set autopilot goal"}
+{"i": 9809, "en": "Set key accessibility preferences here, and find the full set in Settings."}
+{"i": 9810, "en": "Set list item layout"}
+{"i": 9811, "en": "Set or show the permission mode."}
+{"i": 9812, "en": "Set or show the session's permission mode."}
+{"i": 9813, "en": "Set remote control"}
+{"i": 9814, "en": "Set thinking effort"}
+{"i": 9815, "en": "Set up a scheduled automation to review this group and propose improvements."}
+{"i": 9816, "en": "Set up automations"}
+{"i": 9817, "en": "Set up groups"}
+{"i": 9818, "en": "Set up repositories to code in"}
+{"i": 9819, "en": "Set up with agent"}
+{"i": 9820, "en": "Set what types of Copilot activity are announced."}
+{"i": 9821, "en": "Set widget chart type"}
+{"i": 9822, "en": "Set your own path, optionally using the variables below. The branch folder is added automatically."}
+{"i": 9823, "en": "Setting `"}
+{"i": 9824, "en": "Setting up cloud container"}
+{"i": 9825, "en": "Setting up cloud container..."}
+{"i": 9826, "en": "Setting up session…"}
+{"i": 9827, "en": "Setting up your WSL connection… The first connection may take a few minutes."}
+{"i": 9828, "en": "Setting up…"}
+{"i": 9829, "en": "Settings can't open here."}
+{"i": 9830, "en": "SettingsDialog"}
+{"i": 9831, "en": "Setup continues if you close Settings. Return here to view progress or respond to SSH prompts."}
+{"i": 9832, "en": "Setup request sent to the group conversation."}
+{"i": 9833, "en": "Setup script output"}
+{"i": 9834, "en": "Setup wasn't completed. Try again to reopen your browser and finish connecting."}
+{"i": 9835, "en": "ShaderMount"}
+{"i": 9836, "en": "Shades of Purple"}
+{"i": 9837, "en": "Shape line color"}
+{"i": 9838, "en": "Shape outline color"}
+{"i": 9839, "en": "Shape styles"}
+{"i": 9840, "en": "Shapes"}
+{"i": 9841, "en": "Share"}
+{"i": 9842, "en": "Share as gist"}
+{"i": 9843, "en": "Share as secret gist…"}
+{"i": 9844, "en": "Share browser tab with agent?"}
+{"i": 9845, "en": "Share extension as gist…"}
+{"i": 9846, "en": "Share failed"}
+{"i": 9847, "en": "Share feedback, Mod + Enter"}
+{"i": 9848, "en": "Share matching browser tab?"}
+{"i": 9849, "en": "Share session as secret gist"}
+{"i": 9850, "en": "Share session as secret gist?"}
+{"i": 9851, "en": "Share the session transcript as a secret GitHub gist and copy the link."}
+{"i": 9852, "en": "Share your thoughts and help us improve the experience."}
+{"i": 9853, "en": "Shared memory for AI agents. One address per fact, one signature you check. No key to read."}
+{"i": 9854, "en": "Shares the chat transcript as a secret GitHub gist and copies the link."}
+{"i": 9855, "en": "Shares the session transcript as a secret GitHub gist and copies the link."}
+{"i": 9856, "en": "Sharing extensions is only available in the desktop app."}
+{"i": 9857, "en": "Sharing extension…"}
+{"i": 9858, "en": "Sheet"}
+{"i": 9859, "en": "Sherweb Platform MCP Server"}
+{"i": 9860, "en": "Shield"}
+{"i": 9861, "en": "ShieldCheck"}
+{"i": 9862, "en": "ShieldLock"}
+{"i": 9863, "en": "Ship"}
+{"i": 9864, "en": "ShipStatic"}
+{"i": 9865, "en": "Shipbook"}
+{"i": 9866, "en": "Short"}
+{"i": 9867, "en": "Shortcut"}
+{"i": 9868, "en": "Shortcut already in use"}
+{"i": 9869, "en": "Shortcut scope"}
+{"i": 9870, "en": "Should never happen"}
+{"i": 9871, "en": "Shovel"}
+{"i": 9872, "en": "Show "}
+{"i": 9873, "en": "Show API key"}
+{"i": 9874, "en": "Show Computer Use status."}
+{"i": 9875, "en": "Show Leva panel"}
+{"i": 9876, "en": "Show Mona panel"}
+{"i": 9877, "en": "Show React Scan toolbar"}
+{"i": 9878, "en": "Show Side chats"}
+{"i": 9879, "en": "Show a banner identifying a development or PR preview instance. Useful for recordings and demos."}
+{"i": 9880, "en": "Show a section of the pull request."}
+{"i": 9881, "en": "Show alert reference"}
+{"i": 9882, "en": "Show all events"}
+{"i": 9883, "en": "Show all hidden files"}
+{"i": 9884, "en": "Show all sessions"}
+{"i": 9885, "en": "Show all settings"}
+{"i": 9886, "en": "Show all shortcuts"}
+{"i": 9887, "en": "Show all skills"}
+{"i": 9888, "en": "Show an additional filter control for this widget."}
+{"i": 9889, "en": "Show artifact files"}
+{"i": 9890, "en": "Show automation details"}
+{"i": 9891, "en": "Show automations"}
+{"i": 9892, "en": "Show background tasks"}
+{"i": 9893, "en": "Show dev instance banner"}
+{"i": 9894, "en": "Show disk space banner"}
+{"i": 9895, "en": "Show every tool call and intermediate message"}
+{"i": 9896, "en": "Show factories"}
+{"i": 9897, "en": "Show factories and their related automations."}
+{"i": 9898, "en": "Show folder view"}
+{"i": 9899, "en": "Show full diff"}
+{"i": 9900, "en": "Show full message"}
+{"i": 9901, "en": "Show gists"}
+{"i": 9902, "en": "Show here"}
+{"i": 9903, "en": "Show hidden folders"}
+{"i": 9904, "en": "Show home tips again"}
+{"i": 9905, "en": "Show how much of the session's context window is in use."}
+{"i": 9906, "en": "Show image previews"}
+{"i": 9907, "en": "Show in Finder"}
+{"i": 9908, "en": "Show individual automations."}
+{"i": 9909, "en": "Show metadata"}
+{"i": 9910, "en": "Show metadata for the selected automation."}
+{"i": 9911, "en": "Show or hide the file tree in the active view."}
+{"i": 9912, "en": "Show or hide the main sidebar."}
+{"i": 9913, "en": "Show or hide the pull request or issue details sidebar."}
+{"i": 9914, "en": "Show or hide the session panel."}
+{"i": 9915, "en": "Show or hide the widget filter controls."}
+{"i": 9916, "en": "Show or toggle Computer Use."}
+{"i": 9917, "en": "Show prompt suggestion cards on the home screen."}
+{"i": 9918, "en": "Show recent and archived sessions and the disk they use."}
+{"i": 9919, "en": "Show runs"}
+{"i": 9920, "en": "Show runs across factories and automations."}
+{"i": 9921, "en": "Show schedule details"}
+{"i": 9922, "en": "Show session warmup status"}
+{"i": 9923, "en": "Show system prompt"}
+{"i": 9924, "en": "Show task list"}
+{"i": 9925, "en": "Show telemetry capture"}
+{"i": 9926, "en": "Show terminal renderer status"}
+{"i": 9927, "en": "Show the GitHub Copilot icon in the "}
+{"i": 9928, "en": "Show the app at its actual size."}
+{"i": 9929, "en": "Show the app's version and license notices."}
+{"i": 9930, "en": "Show the current approval mode."}
+{"i": 9931, "en": "Show the current permission status."}
+{"i": 9932, "en": "Show the dismissed tips on the home page again."}
+{"i": 9933, "en": "Show the home page."}
+{"i": 9934, "en": "Show the people and projects behind the app."}
+{"i": 9935, "en": "Show the pull request overview."}
+{"i": 9936, "en": "Show the pull request's Changes tab."}
+{"i": 9937, "en": "Show the pull request's Overview tab."}
+{"i": 9938, "en": "Show the review changes."}
+{"i": 9939, "en": "Show the session's files in Finder or File Explorer."}
+{"i": 9940, "en": "Show the voice control card again. Reloads the app at Home, where the card appears ahead of any other campaign today."}
+{"i": 9941, "en": "Show this project and its sessions in the sidebar."}
+{"i": 9942, "en": "Show tracked hidden files"}
+{"i": 9943, "en": "Show usage details for the active prompt composer."}
+{"i": 9944, "en": "Show usage popover"}
+{"i": 9945, "en": "Show what voice control does, and set it up."}
+{"i": 9946, "en": "Show widget filters"}
+{"i": 9947, "en": "Show your automations."}
+{"i": 9948, "en": "Show your issues."}
+{"i": 9949, "en": "Show your pull requests."}
+{"i": 9950, "en": "Show, turn on or turn off Computer Use."}
+{"i": 9951, "en": "ShowS"}
+{"i": 9952, "en": "ShowerHead"}
+{"i": 9953, "en": "Showing Platform data that may be out of date."}
+{"i": 9954, "en": "Showing local Platform data while GitHub is offline."}
+{"i": 9955, "en": "Showing saved results"}
+{"i": 9956, "en": "Showing selected commit and "}
+{"i": 9957, "en": "Showing the first "}
+{"i": 9958, "en": "Showing the first 100 checks."}
+{"i": 9959, "en": "Showing the newest "}
+{"i": 9960, "en": "Shown in picker"}
+{"i": 9961, "en": "Side chat is being created."}
+{"i": 9962, "en": "Side chats are not available for cloud sessions."}
+{"i": 9963, "en": "Side chats require an active standalone Session."}
+{"i": 9964, "en": "Side question"}
+{"i": 9965, "en": "Side question answered."}
+{"i": 9966, "en": "Side question error"}
+{"i": 9967, "en": "Sidebar items"}
+{"i": 9968, "en": "SidebarStore"}
+{"i": 9969, "en": "Sieve"}
+{"i": 9970, "en": "Sigma"}
+{"i": 9971, "en": "Sign in required to connect this server"}
+{"i": 9972, "en": "Sign in to GitHub to add Skills from the catalogue."}
+{"i": 9973, "en": "Sign in to GitHub to add servers from the catalogue."}
+{"i": 9974, "en": "Sign in to GitHub to continue. GitHub rejected your current authorization."}
+{"i": 9975, "en": "Sign in to GitHub to continue. The app lost access to GitHub."}
+{"i": 9976, "en": "Sign in to GitHub to continue. Your GitHub authorization expired or is no longer valid."}
+{"i": 9977, "en": "Sign in to GitHub to create gists."}
+{"i": 9978, "en": "Sign in to GitHub to keep using the app."}
+{"i": 9979, "en": "Sign in to GitHub to load repositories."}
+{"i": 9980, "en": "Sign in to OneDrive"}
+{"i": 9981, "en": "Sign in to a Copilot account to manage plugins and marketplaces."}
+{"i": 9982, "en": "Sign in to a github.com account to create gists."}
+{"i": 9983, "en": "Sign in to access this marketplace and load its plugins."}
+{"i": 9984, "en": "Sign in to finish configuring the Curated marketplace."}
+{"i": 9985, "en": "Sign in to finish configuring the Playground marketplace."}
+{"i": 9986, "en": "Sign in to organization SSO"}
+{"i": 9987, "en": "Sign in to organization SSO. Opens in your browser."}
+{"i": 9988, "en": "Sign in to this connector to finish the local connection check."}
+{"i": 9989, "en": "Sign in to your organization"}
+{"i": 9990, "en": "Sign in with Google"}
+{"i": 9991, "en": "Sign in with Google, Docs, Sheets, Slides and Drive"}
+{"i": 9992, "en": "Sign in with Microsoft"}
+{"i": 9993, "en": "Sign in with Microsoft, Work, school or personal account"}
+{"i": 9994, "en": "Sign in with a GitHub EMU account to configure the Agency marketplace."}
+{"i": 9995, "en": "Sign in with a github.com account to choose a Cloud owner."}
+{"i": 9996, "en": "Sign in with a github.com account, then reopen the Sandbox billing picker."}
+{"i": 9997, "en": "Sign out of every account."}
+{"i": 9998, "en": "Sign out?"}
+{"i": 9999, "en": "Sign-in required"}
+{"i": 10000, "en": "Sign-in timed out. Try again."}
+{"i": 10001, "en": "Signed in"}
+{"i": 10002, "en": "Signing in to GitHub…"}
+{"i": 10003, "en": "Simple filter mode"}
+{"i": 10004, "en": "Siren"}
+{"i": 10005, "en": "Size Random"}
+{"i": 10006, "en": "Size calculation complete."}
+{"i": 10007, "en": "Size estimate unavailable."}
+{"i": 10008, "en": "Size must be between 2 and 100"}
+{"i": 10009, "en": "Sketch"}
+{"i": 10010, "en": "Skill and MCP suggestions"}
+{"i": 10011, "en": "Skill folders"}
+{"i": 10012, "en": "Skill folder…"}
+{"i": 10013, "en": "Skill install failed"}
+{"i": 10014, "en": "Skill names can be up to 64 characters of lowercase letters, numbers, and single hyphens, and can't start or end with a hyphen."}
+{"i": 10015, "en": "Skills added from the GitHub catalogue are listed with your other Skills."}
+{"i": 10016, "en": "Skills can come from your projects, installed plugins, or Copilot."}
+{"i": 10017, "en": "Skills couldn't be loaded. Reasons are listed on the page."}
+{"i": 10018, "en": "Skills couldn't be loaded. Use Details to review the reasons."}
+{"i": 10019, "en": "Skills defined in this repository."}
+{"i": 10020, "en": "Skills that expand how Copilot works."}
+{"i": 10021, "en": "Skip to settings content"}
+{"i": 10022, "en": "Skipped index repairs"}
+{"i": 10023, "en": "Slash"}
+{"i": 10024, "en": "Slash command, skill, and MCP suggestions"}
+{"i": 10025, "en": "Slash commands"}
+{"i": 10026, "en": "Sleep prevention is active."}
+{"i": 10027, "en": "Slide "}
+{"i": 10028, "en": "Slide editing"}
+{"i": 10029, "en": "Slide editor"}
+{"i": 10030, "en": "Slide preview"}
+{"i": 10031, "en": "Slider"}
+{"i": 10032, "en": "Sliders cannot be set by voice yet."}
+{"i": 10033, "en": "Slides"}
+{"i": 10034, "en": "Slideshow"}
+{"i": 10035, "en": "Slot"}
+{"i": 10036, "en": "SlotClone"}
+{"i": 10037, "en": "Slow moment"}
+{"i": 10038, "en": "Slow moment marked"}
+{"i": 10039, "en": "Smalltalk"}
+{"i": 10040, "en": "SmartBadge"}
+{"i": 10041, "en": "SmartBear MCP"}
+{"i": 10042, "en": "Smythmyke Govtoolspro"}
+{"i": 10043, "en": "Snapshot sampled"}
+{"i": 10044, "en": "Snyk"}
+{"i": 10045, "en": "Soft Color"}
+{"i": 10046, "en": "Solana MCP by Vybe"}
+{"i": 10047, "en": "Solana MCP for wallets, trades, markets, PnL, transfers, onchain data, signable swaps and API tools."}
+{"i": 10048, "en": "Solid"}
+{"i": 10049, "en": "Solr"}
+{"i": 10050, "en": "Solution"}
+{"i": 10051, "en": "Some agent review items could not be loaded"}
+{"i": 10052, "en": "Some canvas extensions couldn't load. Use Retry to try again."}
+{"i": 10053, "en": "Some canvas extensions may not be available."}
+{"i": 10054, "en": "Some checks could not be loaded"}
+{"i": 10055, "en": "Some checks were cancelled"}
+{"i": 10056, "en": "Some checks were not successful"}
+{"i": 10057, "en": "Some edits could not be saved. Resolve the save conflict before committing."}
+{"i": 10058, "en": "Some extension status details couldn't be checked."}
+{"i": 10059, "en": "Some featured items are hidden by your organization’s plugin policy."}
+{"i": 10060, "en": "Some features like PR operations, issue viewing, and multi-account support require GitHub CLI"}
+{"i": 10061, "en": "Some health checks need attention."}
+{"i": 10062, "en": "Some installation statuses are not available."}
+{"i": 10063, "en": "Some known members are unavailable"}
+{"i": 10064, "en": "Some lines in this file are too long to display and have been truncated."}
+{"i": 10065, "en": "Some marketplaces failed to refresh"}
+{"i": 10066, "en": "Some members are unavailable."}
+{"i": 10067, "en": "Some merge requirements are still loading."}
+{"i": 10068, "en": "Some plugins couldn't be updated"}
+{"i": 10069, "en": "Some required checks are still running."}
+{"i": 10070, "en": "Some required checks haven't passed yet."}
+{"i": 10071, "en": "Some reviewers requested changes"}
+{"i": 10072, "en": "Some skills and canvas extensions couldn't load."}
+{"i": 10073, "en": "Some work still needs attention"}
+{"i": 10074, "en": "Some work still needs attention."}
+{"i": 10075, "en": "Some workflows were approved"}
+{"i": 10076, "en": "Something else…"}
+{"i": 10077, "en": "Something is covering that."}
+{"i": 10078, "en": "Something went wrong creating the project folder. Please try again."}
+{"i": 10079, "en": "Something went wrong in the inspector"}
+{"i": 10080, "en": "Something went wrong loading your automations. Check your connection and try again."}
+{"i": 10081, "en": "Something went wrong loading your sessions."}
+{"i": 10082, "en": "Something went wrong talking to GitHub."}
+{"i": 10083, "en": "Something went wrong."}
+{"i": 10084, "en": "SonarQube MCP Server"}
+{"i": 10085, "en": "Sonatype Dependency Management"}
+{"i": 10086, "en": "Soracom Knowledge"}
+{"i": 10087, "en": "Sort and filter palettes"}
+{"i": 10088, "en": "Sort by"}
+{"i": 10089, "en": "Sort results by field"}
+{"i": 10090, "en": "Sortable"}
+{"i": 10091, "en": "Source branch"}
+{"i": 10092, "en": "Source is no longer available"}
+{"i": 10093, "en": "Source issue number when this workspace was created from an issue."}
+{"i": 10094, "en": "Source issue repository full name when this workspace was created from an issue."}
+{"i": 10095, "en": "Source unavailable"}
+{"i": 10096, "en": "SourceFile"}
+{"i": 10097, "en": "Sourcegraph MCP Server"}
+{"i": 10098, "en": "Sourcegraph code search, semantic search, go-to-definition, find-references, and diff search."}
+{"i": 10099, "en": "Space name"}
+{"i": 10100, "en": "SpaceView"}
+{"i": 10101, "en": "Spar"}
+{"i": 10102, "en": "Spar prompt"}
+{"i": 10103, "en": "Sparse-checkout mode"}
+{"i": 10104, "en": "Spawn"}
+{"i": 10105, "en": "Spawn a child session"}
+{"i": 10106, "en": "Spawn prompt"}
+{"i": 10107, "en": "Speaker notes"}
+{"i": 10108, "en": "Speech model ready"}
+{"i": 10109, "en": "Spin up one nested child session for a focused task — e.g. research or a fix in another repo. Accepts a message after the command."}
+{"i": 10110, "en": "Spins up a single nested child session to carry out a focused task, then steers it."}
+{"i": 10111, "en": "SplinePointer"}
+{"i": 10112, "en": "Split the active tab downward."}
+{"i": 10113, "en": "Split the active tab to the right."}
+{"i": 10114, "en": "Split view"}
+{"i": 10115, "en": "Spoke for"}
+{"i": 10116, "en": "SprayCan"}
+{"i": 10117, "en": "Spread"}
+{"i": 10118, "en": "Spread Factor"}
+{"i": 10119, "en": "Spring Damping"}
+{"i": 10120, "en": "Spring Stiffness"}
+{"i": 10121, "en": "Squash when ready"}
+{"i": 10122, "en": "Squirrel"}
+{"i": 10123, "en": "Stabilize transcript for screen readers"}
+{"i": 10124, "en": "Stable"}
+{"i": 10125, "en": "Stable release needs your confirmation"}
+{"i": 10126, "en": "Stack Overflow MCP Server"}
+{"i": 10127, "en": "Stack dependent PRs"}
+{"i": 10128, "en": "Stack merge is unavailable. Refresh the pull request and try again."}
+{"i": 10129, "en": "Stack prompt"}
+{"i": 10130, "en": "Stack status is unavailable. Refresh the pull request and try again."}
+{"i": 10131, "en": "Stack status unavailable"}
+{"i": 10132, "en": "Stacked bars"}
+{"i": 10133, "en": "Stackhawk"}
+{"i": 10134, "en": "Staff only"}
+{"i": 10135, "en": "Staff picks"}
+{"i": 10136, "en": "Stage finding"}
+{"i": 10137, "en": "Stage finding prompt"}
+{"i": 10138, "en": "Stage findings"}
+{"i": 10139, "en": "Stale hit"}
+{"i": 10140, "en": "Standalone"}
+{"i": 10141, "en": "Standing Height"}
+{"i": 10142, "en": "Standout ways to customize Copilot."}
+{"i": 10143, "en": "Start GitHub sign-in to add an EMU account."}
+{"i": 10144, "en": "Start a conversation or pick a file change to view a diff."}
+{"i": 10145, "en": "Start a conversation to design an automation group."}
+{"i": 10146, "en": "Start a downloaded local model."}
+{"i": 10147, "en": "Start a new issue."}
+{"i": 10148, "en": "Start a new session with no project."}
+{"i": 10149, "en": "Start a recovered session?"}
+{"i": 10150, "en": "Start a run to see its output and conversation history here."}
+{"i": 10151, "en": "Start a session or chat…"}
+{"i": 10152, "en": "Start a session to open gists."}
+{"i": 10153, "en": "Start a session with this canvas."}
+{"i": 10154, "en": "Start an offline registered Codespace."}
+{"i": 10155, "en": "Start automating"}
+{"i": 10156, "en": "Start fixing the issue linked to this session. Read the issue context, inspect the relevant code, and implement the smallest complete fix. Add or update focused tests for the changed behavior, validate the result, and summarize the meaningful change when finished."}
+{"i": 10157, "en": "Start implementing"}
+{"i": 10158, "en": "Start local model"}
+{"i": 10159, "en": "Start new session →"}
+{"i": 10160, "en": "Start new session, Wait for the current canvas action to finish."}
+{"i": 10161, "en": "Start new sessions with this agent automatically. A per-session pick or "}
+{"i": 10162, "en": "Start new sessions with this agent automatically. A per-session pick or /agent still overrides it for that session."}
+{"i": 10163, "en": "Start prompting in this session to browse the folder"}
+{"i": 10164, "en": "Start recovered session"}
+{"i": 10165, "en": "Start the configured run script or stop the active one."}
+{"i": 10166, "en": "Start the repository with an initial README file"}
+{"i": 10167, "en": "Start with an example, or find your own repository on GitHub."}
+{"i": 10168, "en": "Started in background"}
+{"i": 10169, "en": "Started merge into"}
+{"i": 10170, "en": "Started now"}
+{"i": 10171, "en": "Started scheduled task"}
+{"i": 10172, "en": "Started sessions"}
+{"i": 10173, "en": "Starter Offset"}
+{"i": 10174, "en": "Starting SSH…"}
+{"i": 10175, "en": "Starting agent"}
+{"i": 10176, "en": "Starting an investigation session…"}
+{"i": 10177, "en": "Starting cloud session"}
+{"i": 10178, "en": "Starting coding…"}
+{"i": 10179, "en": "Starting issue session"}
+{"i": 10180, "en": "Starting run"}
+{"i": 10181, "en": "Starts a merge of this fork's changes back into its parent session."}
+{"i": 10182, "en": "Starts a remote session"}
+{"i": 10183, "en": "Starts on an error for the direct sample action."}
+{"i": 10184, "en": "Startup index repair"}
+{"i": 10185, "en": "Startup index repair incomplete"}
+{"i": 10186, "en": "State Readout"}
+{"i": 10187, "en": "State changed"}
+{"i": 10188, "en": "State loaded from storage couldn't be migrated since no migrate function was provided"}
+{"i": 10189, "en": "Stateless 2026-07-28 read-only MCP server for aggregate HitKeep analytics and official docs."}
+{"i": 10190, "en": "Statement Comment"}
+{"i": 10191, "en": "Statement MatchArm"}
+{"i": 10192, "en": "Statement Property"}
+{"i": 10193, "en": "Statement Statement"}
+{"i": 10194, "en": "Status unavailable · "}
+{"i": 10195, "en": "Status unavailable. Check repository settings."}
+{"i": 10196, "en": "StatusAvailable"}
+{"i": 10197, "en": "StatusNone"}
+{"i": 10198, "en": "StatusUnavailable"}
+{"i": 10199, "en": "Stay on Prerelease"}
+{"i": 10200, "en": "Std"}
+{"i": 10201, "en": "Steer how Auto balances cost and quality for your task, without switching models manually."}
+{"i": 10202, "en": "Steer this session…"}
+{"i": 10203, "en": "Step Distance"}
+{"i": 10204, "en": "Step Height"}
+{"i": 10205, "en": "Step Speed"}
+{"i": 10206, "en": "Step Time Ahead"}
+{"i": 10207, "en": "Step-by-step collaboration. Accepts a message after the command."}
+{"i": 10208, "en": "Stethoscope"}
+{"i": 10209, "en": "Sticker"}
+{"i": 10210, "en": "Still finishing the last one."}
+{"i": 10211, "en": "Still loading merge requirements."}
+{"i": 10212, "en": "Still loading required checks and review rules."}
+{"i": 10213, "en": "Still loading…"}
+{"i": 10214, "en": "Still preparing tools"}
+{"i": 10215, "en": "Still running"}
+{"i": 10216, "en": "Still verifying whether you can merge."}
+{"i": 10217, "en": "Stop a running model or cancel its pending start."}
+{"i": 10218, "en": "Stop and discard"}
+{"i": 10219, "en": "Stop and discard queued items?"}
+{"i": 10220, "en": "Stop building a widget and remove it from the space."}
+{"i": 10221, "en": "Stop keeping a worktree ready and remove the current spare?"}
+{"i": 10222, "en": "Stop local model"}
+{"i": 10223, "en": "Stop playback"}
+{"i": 10224, "en": "Stop the following props, state and context from changing between renders, and wrap the component in React.memo if not already"}
+{"i": 10225, "en": "Stop the model before deleting it"}
+{"i": 10226, "en": "Stop the model before deleting it."}
+{"i": 10227, "en": "Stop the model to edit these settings."}
+{"i": 10228, "en": "StopProgress"}
+{"i": 10229, "en": "Stopped listening"}
+{"i": 10230, "en": "Stopped shell"}
+{"i": 10231, "en": "Stopping"}
+{"i": 10232, "en": "Stopping now discards any queued items."}
+{"i": 10233, "en": "Stopping shell"}
+{"i": 10234, "en": "Storage is not writable"}
+{"i": 10235, "en": "Store counts are top-level store function calls, including read-only helpers, not only state mutations."}
+{"i": 10236, "en": "Store detail"}
+{"i": 10237, "en": "Store function calls"}
+{"i": 10238, "en": "Store new worktrees in a .worktrees folder inside each repository."}
+{"i": 10239, "en": "Store new worktrees in a sibling folder next to each repository."}
+{"i": 10240, "en": "Store new worktrees under the"}
+{"i": 10241, "en": "Store summary"}
+{"i": 10242, "en": "Store this memory"}
+{"i": 10243, "en": "Stored command output has incompatible routing or fields."}
+{"i": 10244, "en": "Stored command output is unavailable. Reload the conversation and try again."}
+{"i": 10245, "en": "Stored in your OS keychain — never written to the database."}
+{"i": 10246, "en": "Stored output"}
+{"i": 10247, "en": "Stored securely in your OS keychain."}
+{"i": 10248, "en": "Stream parser failed to advance stream."}
+{"i": 10249, "en": "Streamer Mode change cancelled."}
+{"i": 10250, "en": "StrictMode"}
+{"i": 10251, "en": "String contains non-numeric characters"}
+{"i": 10252, "en": "String contains unencodable characters in alphanumeric mode"}
+{"i": 10253, "en": "StringLiteral TextBlock"}
+{"i": 10254, "en": "Strip to essence, remove complexity"}
+{"i": 10255, "en": "Structural code-quality tools for AI coding agents."}
+{"i": 10256, "en": "Stuck with token "}
+{"i": 10257, "en": "Stylus"}
+{"i": 10258, "en": "Sub"}
+{"i": 10259, "en": "Sub-issue options"}
+{"i": 10260, "en": "Subagent models are fixed after they start."}
+{"i": 10261, "en": "Submission timed out. Please try again."}
+{"i": 10262, "en": "Submit"}
+{"i": 10263, "en": "Submit comment"}
+{"i": 10264, "en": "Submit pull request review"}
+{"i": 10265, "en": "Submit review"}
+{"i": 10266, "en": "Submit the active comment composer."}
+{"i": 10267, "en": "Submits a comment-only pull request review."}
+{"i": 10268, "en": "Submitting feedback in the app requires a personal GitHub.com account. You can file an issue directly in github/app instead."}
+{"i": 10269, "en": "Submitting plan decision"}
+{"i": 10270, "en": "Subscribe to GitHub Copilot to run or resume sessions in the cloud."}
+{"i": 10271, "en": "Subscribe to GitHub Copilot to start sessions with remote control."}
+{"i": 10272, "en": "Subscriptions"}
+{"i": 10273, "en": "Subscriptions and workspace view"}
+{"i": 10274, "en": "Subsequent tools in this live session may run outside sandbox protections."}
+{"i": 10275, "en": "Succeeded mutations"}
+{"i": 10276, "en": "Success metrics"}
+{"i": 10277, "en": "Successful"}
+{"i": 10278, "en": "Suggest changes…"}
+{"i": 10279, "en": "Suggest improvements to copilot-instructions.md."}
+{"i": 10280, "en": "Suggest items"}
+{"i": 10281, "en": "Suggested change"}
+{"i": 10282, "en": "Suggested items"}
+{"i": 10283, "en": "Suggested next steps"}
+{"i": 10284, "en": "Suggested next steps require a local session."}
+{"i": 10285, "en": "Suggested widgets"}
+{"i": 10286, "en": "Suggesting items"}
+{"i": 10287, "en": "Suggestion cards"}
+{"i": 10288, "en": "Suggestion cards restored."}
+{"i": 10289, "en": "Suggestions hidden"}
+{"i": 10290, "en": "Summarize older context to reduce token pressure."}
+{"i": 10291, "en": "Summarize this project for someone new to the team."}
+{"i": 10292, "en": "Summarize this project's purpose, architecture, and key components for someone joining the team. Include the tech stack, how modules connect, and where to start reading the code."}
+{"i": 10293, "en": "Summary exists"}
+{"i": 10294, "en": "Summary of uncommitted changes, unpushed commits, and file counts."}
+{"i": 10295, "en": "Sun"}
+{"i": 10296, "en": "Supported tools are not available yet."}
+{"i": 10297, "en": "Suspend every running session to save resources"}
+{"i": 10298, "en": "Suspended"}
+{"i": 10299, "en": "Suspending"}
+{"i": 10300, "en": "Suspense Fallback"}
+{"i": 10301, "en": "Svelte MCP"}
+{"i": 10302, "en": "Swagger MCP"}
+{"i": 10303, "en": "Swap used"}
+{"i": 10304, "en": "SwatchBook"}
+{"i": 10305, "en": "Switch between Line, Bars, and Stacked bars without changing the query."}
+{"i": 10306, "en": "Switch between Plan, Interactive, and Autopilot modes anytime."}
+{"i": 10307, "en": "Switch composer mode"}
+{"i": 10308, "en": "Switch model"}
+{"i": 10309, "en": "Switch the composer to Interactive or Plan mode."}
+{"i": 10310, "en": "Switch the model in the composer to match the task."}
+{"i": 10311, "en": "Switch to Auto"}
+{"i": 10312, "en": "Switch to Interactive mode"}
+{"i": 10313, "en": "Switch to Plan mode"}
+{"i": 10314, "en": "Switch to a local or worktree session to select this promoted model."}
+{"i": 10315, "en": "Switch to dark theme"}
+{"i": 10316, "en": "Switch to light theme"}
+{"i": 10317, "en": "Switch to tab by number"}
+{"i": 10318, "en": "SwitchBlock SelectBlock"}
+{"i": 10319, "en": "SwitchStatement"}
+{"i": 10320, "en": "Switching agents"}
+{"i": 10321, "en": "Switching to "}
+{"i": 10322, "en": "Sylin Ghostlight"}
+{"i": 10323, "en": "Symbol keys cannot be represented in JSON Schema"}
+{"i": 10324, "en": "Sync from Anthropic or add one by ID."}
+{"i": 10325, "en": "Sync from the endpoint or add one by ID."}
+{"i": 10326, "en": "Sync from the runtime or add a tag."}
+{"i": 10327, "en": "Sync from the runtime or add one by ID."}
+{"i": 10328, "en": "Sync scopes"}
+{"i": 10329, "en": "Synchronized"}
+{"i": 10330, "en": "Syncing"}
+{"i": 10331, "en": "Syntax highlighting is unavailable."}
+{"i": 10332, "en": "SyntaxError"}
+{"i": 10333, "en": "Syringe"}
+{"i": 10334, "en": "System health checks and status."}
+{"i": 10335, "en": "System monospace"}
+{"i": 10336, "en": "System processes"}
+{"i": 10337, "en": "System snapshot"}
+{"i": 10338, "en": "System tools"}
+{"i": 10339, "en": "SystemVerilog"}
+{"i": 10340, "en": "TEMPORARY sign-in for OneDrive only"}
+{"i": 10341, "en": "TRUE FALSE ZEROES ZEROS ZERO SPACES SPACE LOW-VALUE LOW-VALUES "}
+{"i": 10342, "en": "TTCN"}
+{"i": 10343, "en": "Tab to chat"}
+{"i": 10344, "en": "TabStore"}
+{"i": 10345, "en": "Table cell actions"}
+{"i": 10346, "en": "Table columns"}
+{"i": 10347, "en": "Table rows"}
+{"i": 10348, "en": "Table rows and columns"}
+{"i": 10349, "en": "TabsNav compound components must be used within TabsNav.Root"}
+{"i": 10350, "en": "TagName raw endraw filter endfilter as trans pluralize endtrans with endwith autoescape endautoescape"}
+{"i": 10351, "en": "Talk to the app"}
+{"i": 10352, "en": "Tallyfy Workflow Automation"}
+{"i": 10353, "en": "Target branch"}
+{"i": 10354, "en": "Target branch for the pull request."}
+{"i": 10355, "en": "Target element is outside the captured browser viewport."}
+{"i": 10356, "en": "TargetMode"}
+{"i": 10357, "en": "Task complete"}
+{"i": 10358, "en": "Task done"}
+{"i": 10359, "en": "Task list position"}
+{"i": 10360, "en": "Task not found"}
+{"i": 10361, "en": "TaskList"}
+{"i": 10362, "en": "Tasks will appear here once a plan is created."}
+{"i": 10363, "en": "Tcl"}
+{"i": 10364, "en": "Teal"}
+{"i": 10365, "en": "Team mentioned"}
+{"i": 10366, "en": "Tech"}
+{"i": 10367, "en": "Technical details"}
+{"i": 10368, "en": "Tell me what you can do"}
+{"i": 10369, "en": "Tell me what you can do."}
+{"i": 10370, "en": "Tell the user in one or two sentences, in your own words."}
+{"i": 10371, "en": "Tell us what's working well for you..."}
+{"i": 10372, "en": "Temp"}
+{"i": 10373, "en": "TempGuru Event Staffing"}
+{"i": 10374, "en": "TemplateString"}
+{"i": 10375, "en": "TemplateString BlockComment"}
+{"i": 10376, "en": "Templates"}
+{"i": 10377, "en": "Tentacle Grav"}
+{"i": 10378, "en": "Tentacles"}
+{"i": 10379, "en": "Terminal freeze traces are available only to staff with developer tools enabled."}
+{"i": 10380, "en": "Terminal freeze traces copied"}
+{"i": 10381, "en": "Terminal is not available for cloud sessions."}
+{"i": 10382, "en": "Terminal is not available for remote sessions."}
+{"i": 10383, "en": "Terminal limit reached"}
+{"i": 10384, "en": "Terminal mode"}
+{"i": 10385, "en": "Terminal sessions are shutting down"}
+{"i": 10386, "en": "Terminal, new tab"}
+{"i": 10387, "en": "Terminals are only available in the desktop app."}
+{"i": 10388, "en": "Terminals aren't available in cloud sessions."}
+{"i": 10389, "en": "TerraVision"}
+{"i": 10390, "en": "Tessellation needs positions"}
+{"i": 10391, "en": "Test again"}
+{"i": 10392, "en": "Test and automate web apps in browsers."}
+{"i": 10393, "en": "Test connection"}
+{"i": 10394, "en": "Test failed"}
+{"i": 10395, "en": "Test in progress"}
+{"i": 10396, "en": "Test mic"}
+{"i": 10397, "en": "Test without saving"}
+{"i": 10398, "en": "TestAtlas"}
+{"i": 10399, "en": "Testing"}
+{"i": 10400, "en": "Testing and verification"}
+{"i": 10401, "en": "Testing is disabled while the "}
+{"i": 10402, "en": "Testing is disabled while the remote host feature flag is off."}
+{"i": 10403, "en": "Text preview"}
+{"i": 10404, "en": "Text style"}
+{"i": 10405, "en": "TextContent Entity"}
+{"i": 10406, "en": "Textile"}
+{"i": 10407, "en": "Thank you for using Copilot"}
+{"i": 10408, "en": "Thank you for your feedback!"}
+{"i": 10409, "en": "Thanks for sharing!"}
+{"i": 10410, "en": "That SSH key is no longer available. Reload keys and choose again."}
+{"i": 10411, "en": "That account is gone."}
+{"i": 10412, "en": "That automation run wasn't found. Open Automations to choose another run."}
+{"i": 10413, "en": "That automation run wasn't found. Showing this automation's available runs instead."}
+{"i": 10414, "en": "That can't be done by voice."}
+{"i": 10415, "en": "That can't run right now."}
+{"i": 10416, "en": "That changed before it could be pressed."}
+{"i": 10417, "en": "That choice isn't available now."}
+{"i": 10418, "en": "That did not go through."}
+{"i": 10419, "en": "That folder is already in this configured policy list."}
+{"i": 10420, "en": "That is unavailable right now."}
+{"i": 10421, "en": "That issue is already added."}
+{"i": 10422, "en": "That link points to a pull request, not an issue."}
+{"i": 10423, "en": "That moved before it could be pressed."}
+{"i": 10424, "en": "That pull request is already linked."}
+{"i": 10425, "en": "That pull request's account isn't signed in."}
+{"i": 10426, "en": "That repository picker is no longer available."}
+{"i": 10427, "en": "That session belongs to an agent. Open it from the agent instead."}
+{"i": 10428, "en": "That session has nothing to copy yet."}
+{"i": 10429, "en": "That session is already archived."}
+{"i": 10430, "en": "That session is already being opened."}
+{"i": 10431, "en": "That session is hidden from navigation."}
+{"i": 10432, "en": "That session isn't archived."}
+{"i": 10433, "en": "That session's files aren't on this computer."}
+{"i": 10434, "en": "That session's working directory no longer exists on this device, so it can't be opened here."}
+{"i": 10435, "en": "That session's worktree isn't missing."}
+{"i": 10436, "en": "The \"Ranked\" tab shows the render times of every component."}
+{"i": 10437, "en": "The \"data\" argument must not be a number"}
+{"i": 10438, "en": "The \"path\" argument must be of type string or an instance of URL. Received `"}
+{"i": 10439, "en": "The Agency CLI was installed successfully."}
+{"i": 10440, "en": "The Azure DevOps experiment could not be enabled."}
+{"i": 10441, "en": "The Cloud account changed. Reopen the environment picker."}
+{"i": 10442, "en": "The Copilot CLI isn't responding. Open the health check for details."}
+{"i": 10443, "en": "The Curated marketplace is already configured."}
+{"i": 10444, "en": "The Curated marketplace is registered but unavailable."}
+{"i": 10445, "en": "The Figma MCP server brings Figma design context directly into your AI workflow."}
+{"i": 10446, "en": "The Git remote could not be reached. Check your connection and try again."}
+{"i": 10447, "en": "The Git remote denied access. Check which account is selected and whether it has repository access."}
+{"i": 10448, "en": "The Git remote rejected the credentials used to prepare this worktree. Check the selected account and update its authorization."}
+{"i": 10449, "en": "The GitHub Enterprise Server address must not include a username or password."}
+{"i": 10450, "en": "The GitHub Enterprise Server address must use HTTPS."}
+{"i": 10451, "en": "The GitHub Sandbox didn't finish connecting in time. Try again in a moment."}
+{"i": 10452, "en": "The GitHub Sandbox stopped before it finished connecting."}
+{"i": 10453, "en": "The GitHub catalogue is unavailable right now. Try again in a moment."}
+{"i": 10454, "en": "The Google Drive item or destination is invalid."}
+{"i": 10455, "en": "The Invertocat model is missing its required rig or Entrance animation."}
+{"i": 10456, "en": "The Library is not available for this Agent."}
+{"i": 10457, "en": "The MCP server for GoReleaser"}
+{"i": 10458, "en": "The PR loading preview is not ready."}
+{"i": 10459, "en": "The Platform store does not completely cover this view yet."}
+{"i": 10460, "en": "The Playground marketplace is already configured."}
+{"i": 10461, "en": "The Playground marketplace is registered but unavailable."}
+{"i": 10462, "en": "The SSH environment reconnected, but this session is still unavailable. Try reconnecting again."}
+{"i": 10463, "en": "The Sandbox account changed. Choose an account and try again."}
+{"i": 10464, "en": "The Skill was not changed. Try again."}
+{"i": 10465, "en": "The Skill wasn't repaired."}
+{"i": 10466, "en": "The Skill wasn't repaired. Try again."}
+{"i": 10467, "en": "The URL must be of scheme file"}
+{"i": 10468, "en": "The Word document couldn't be rendered."}
+{"i": 10469, "en": "The account changed. Send your request again."}
+{"i": 10470, "en": "The account host must not include a path."}
+{"i": 10471, "en": "The agent could not be switched. Choose the next step again."}
+{"i": 10472, "en": "The agent did not confirm the switch. Check the selected agent and try again."}
+{"i": 10473, "en": "The agent switched, but the active session changed. Your draft was kept."}
+{"i": 10474, "en": "The app backend restarted. Open a new canvas from the inspector."}
+{"i": 10475, "en": "The app couldn't open the session."}
+{"i": 10476, "en": "The app did not confirm that the request reached the backend. Try starting the session again."}
+{"i": 10477, "en": "The app is disconnected. Goal details will refresh when it reconnects."}
+{"i": 10478, "en": "The app or CLI likely crashed before the response finished."}
+{"i": 10479, "en": "The approval could not be sent. The temporary sandbox override was cleared."}
+{"i": 10480, "en": "The argument must be a React element, but you passed "}
+{"i": 10481, "en": "The attachment source is unavailable."}
+{"i": 10482, "en": "The attachment's GitHub account is no longer signed in."}
+{"i": 10483, "en": "The automation changed since this improvement was proposed. Request a new improvement before applying."}
+{"i": 10484, "en": "The automation hasn't been confirmed enabled."}
+{"i": 10485, "en": "The automation's project is unavailable."}
+{"i": 10486, "en": "The backend accepted the request, but the app did not confirm that the session was created. Try starting the session again."}
+{"i": 10487, "en": "The backend did not provide presentation policy"}
+{"i": 10488, "en": "The backing file changed outside this editor."}
+{"i": 10489, "en": "The backing file is now too large to display. Your editor content has been preserved."}
+{"i": 10490, "en": "The base branch will be merged into this branch with a merge commit."}
+{"i": 10491, "en": "The base path could not be saved."}
+{"i": 10492, "en": "The bounded search reached its automatic page limit. Load more to continue looking for matches."}
+{"i": 10493, "en": "The branch appears to be behind the base branch."}
+{"i": 10494, "en": "The branch is behind its base branch."}
+{"i": 10495, "en": "The branch is up to date with the base branch."}
+{"i": 10496, "en": "The browser blocked opening the link."}
+{"i": 10497, "en": "The browser changed or was unshared while capturing its preview."}
+{"i": 10498, "en": "The browser is still navigating. Capture the preview after the page is ready."}
+{"i": 10499, "en": "The built-in plugin is reconciling."}
+{"i": 10500, "en": "The canvas close was not confirmed. Reconnect and refresh the inspector before trying again."}
+{"i": 10501, "en": "The canvas close was not confirmed. Refresh the inspector and try again."}
+{"i": 10502, "en": "The captured code reference could not be located."}
+{"i": 10503, "en": "The captured diff has an invalid row range. Refresh the summary."}
+{"i": 10504, "en": "The catalogue did not provide trust metadata."}
+{"i": 10505, "en": "The catalogue marked this trust assessment stale."}
+{"i": 10506, "en": "The catalogue reported that this trust assessment was downgraded."}
+{"i": 10507, "en": "The catalogue reported this trust tier."}
+{"i": 10508, "en": "The catalogue revoked this trust assessment."}
+{"i": 10509, "en": "The catalogue supplied malformed trust metadata."}
+{"i": 10510, "en": "The catalogue supplied trust metadata this runtime does not support."}
+{"i": 10511, "en": "The checks canary request is unconfirmed. Refresh platform data diagnostics before trying again."}
+{"i": 10512, "en": "The cloud automation and local Factory record were removed."}
+{"i": 10513, "en": "The commit could not be confirmed."}
+{"i": 10514, "en": "The commit hash couldn't be copied."}
+{"i": 10515, "en": "The commit link couldn't be copied."}
+{"i": 10516, "en": "The complete current and proposed tool lists are required before applying."}
+{"i": 10517, "en": "The completion state is out of date."}
+{"i": 10518, "en": "The connection dropped before GitHub answered. Check the pull request before submitting again."}
+{"i": 10519, "en": "The connection is unavailable. Please try again."}
+{"i": 10520, "en": "The connection status is unavailable. Refresh before managing this connector."}
+{"i": 10521, "en": "The connector could not start in the local connection check."}
+{"i": 10522, "en": "The connector didn't return a way to finish connecting."}
+{"i": 10523, "en": "The conversation could not be opened. Try again."}
+{"i": 10524, "en": "The conversation for this cloud run is no longer accessible."}
+{"i": 10525, "en": "The conversation for this run is no longer accessible."}
+{"i": 10526, "en": "The conversation has changed. Use the session's Restart command if it still needs recovery."}
+{"i": 10527, "en": "The conversation is no longer available. Restore an archived conversation in Manage sessions, then close and reopen this panel to check its saved link. No replacement conversation was created."}
+{"i": 10528, "en": "The conversation wasn't created. Try opening the panel again."}
+{"i": 10529, "en": "The corresponding Microsoft Office canvas is unavailable."}
+{"i": 10530, "en": "The curated marketplace is the company-wide, managed repository for officially blessed plugins. It is live and in operation, and its plugins are available to all Microsoft employees."}
+{"i": 10531, "en": "The decision is unconfirmed. Inspect the automation's history before taking another action."}
+{"i": 10532, "en": "The decision is unconfirmed. Refresh and inspect the Automation's history before making another decision."}
+{"i": 10533, "en": "The destination changed. Choose the source again."}
+{"i": 10534, "en": "The dialog failed to load. Try again."}
+{"i": 10535, "en": "The discarded draft was not found."}
+{"i": 10536, "en": "The download could not finish."}
+{"i": 10537, "en": "The drafts could not be persisted. Reconnect before committing."}
+{"i": 10538, "en": "The drafts could not be persisted. Reconnect before discarding."}
+{"i": 10539, "en": "The edited widget has incompatible filters. Try rebuilding it."}
+{"i": 10540, "en": "The editing operation timed out. Check the workspace before retrying."}
+{"i": 10541, "en": "The environment's connection status is not available yet. Try again in a moment."}
+{"i": 10542, "en": "The extension canvas did not finish loading. Try again."}
+{"i": 10543, "en": "The extension did not accept the requested completion owner."}
+{"i": 10544, "en": "The extension did not confirm this draft. Try again or cancel."}
+{"i": 10545, "en": "The extension did not return valid app canvases."}
+{"i": 10546, "en": "The extension response did not match the repository picker."}
+{"i": 10547, "en": "The extension response did not match the requested canvas."}
+{"i": 10548, "en": "The extension response did not match the requested provider."}
+{"i": 10549, "en": "The extension returned an app canvas URL that is not allowed."}
+{"i": 10550, "en": "The extension returned an invalid Create from source."}
+{"i": 10551, "en": "The extension returned an invalid branch selection."}
+{"i": 10552, "en": "The extension returned an invalid pull request selection."}
+{"i": 10553, "en": "The extension returned an invalid repository picker handle."}
+{"i": 10554, "en": "The extension returned an invalid transient canvas handle."}
+{"i": 10555, "en": "The extension returned invalid completion state."}
+{"i": 10556, "en": "The file is unavailable."}
+{"i": 10557, "en": "The file tab could not be opened."}
+{"i": 10558, "en": "The folder could not be loaded."}
+{"i": 10559, "en": "The folder may have been moved or deleted."}
+{"i": 10560, "en": "The folder picker failed."}
+{"i": 10561, "en": "The following block isolates syntax highlighting and code-block rendering."}
+{"i": 10562, "en": "The following permissions are needed for Computer Use."}
+{"i": 10563, "en": "The gist link is on your clipboard."}
+{"i": 10564, "en": "The group link is incomplete."}
+{"i": 10565, "en": "The group response is invalid. Cancel and refresh groups before trying again."}
+{"i": 10566, "en": "The image could not be saved. Please try again."}
+{"i": 10567, "en": "The inbox is unavailable."}
+{"i": 10568, "en": "The inline review source revision is unavailable. Refresh Changes and stage the inline comments again before submitting. Your draft has been kept."}
+{"i": 10569, "en": "The language \""}
+{"i": 10570, "en": "The latest "}
+{"i": 10571, "en": "The latest available version is installed."}
+{"i": 10572, "en": "The latest available versions are installed."}
+{"i": 10573, "en": "The link does not identify a file."}
+{"i": 10574, "en": "The link has an invalid path or points outside this document's file root."}
+{"i": 10575, "en": "The linked pull request is already closed or merged."}
+{"i": 10576, "en": "The local branch has diverged from the remote."}
+{"i": 10577, "en": "The local change is still pending."}
+{"i": 10578, "en": "The local connection check is in progress."}
+{"i": 10579, "en": "The media could not be saved. Please try again."}
+{"i": 10580, "en": "The media picker could not be opened."}
+{"i": 10581, "en": "The message could not be queued."}
+{"i": 10582, "en": "The microphone could not be opened."}
+{"i": 10583, "en": "The model can't be changed here."}
+{"i": 10584, "en": "The model change could not recover:"}
+{"i": 10585, "en": "The model change failed before applying:"}
+{"i": 10586, "en": "The model change was cancelled. Choose another model or agent and try again."}
+{"i": 10587, "en": "The model did not answer, so only exact names work."}
+{"i": 10588, "en": "The model is already active."}
+{"i": 10589, "en": "The model is already downloaded."}
+{"i": 10590, "en": "The model is already stopped."}
+{"i": 10591, "en": "The model is not downloaded."}
+{"i": 10592, "en": "The model is not downloading."}
+{"i": 10593, "en": "The model is not in the catalog."}
+{"i": 10594, "en": "The most common culprit for high JS time is expensive hooks, like expensive callbacks inside of "}
+{"i": 10595, "en": "The native extension canvas is no longer available."}
+{"i": 10596, "en": "The next paint probe timed out."}
+{"i": 10597, "en": "The next-step prompt is ready. Review it before sending."}
+{"i": 10598, "en": "The official Svelte MCP server providing docs and autofixing tools for Svelte development"}
+{"i": 10599, "en": "The opened document tab could not be targeted."}
+{"i": 10600, "en": "The original configuration is unavailable. Request a new improvement before applying."}
+{"i": 10601, "en": "The original conversation and runtime state are unavailable and cannot be resumed. The retained local branch will be used for a new session, and the agent will retrieve the context Chronicle kept before continuing."}
+{"i": 10602, "en": "The page you're looking for doesn't exist."}
+{"i": 10603, "en": "The panel is available once this session is ready."}
+{"i": 10604, "en": "The parent session is no longer available."}
+{"i": 10605, "en": "The path no longer exists or is not a directory. Check the path and try again."}
+{"i": 10606, "en": "The permission request is no longer pending. The temporary sandbox override was cleared."}
+{"i": 10607, "en": "The playground is the recommended starting point for contributing and experimenting with plugins. It is an open-contribution space where Microsoft employees can submit plugins with minimal gating."}
+{"i": 10608, "en": "The prefilled issue will be posted publicly to github/app. Review it before submitting."}
+{"i": 10609, "en": "The preview belongs to another conversation."}
+{"i": 10610, "en": "The previous conversation could not be loaded. You can retry or start a new chat."}
+{"i": 10611, "en": "The previous conversation could not be loaded. You can retry or start a new session."}
+{"i": 10612, "en": "The project and its sessions are being removed."}
+{"i": 10613, "en": "The project and its sessions were removed."}
+{"i": 10614, "en": "The project is unavailable."}
+{"i": 10615, "en": "The project was not found. Refresh the environment and try again."}
+{"i": 10616, "en": "The project wasn't removed."}
+{"i": 10617, "en": "The proposal changed or became unavailable. Refresh and review again."}
+{"i": 10618, "en": "The proposal response did not match this review."}
+{"i": 10619, "en": "The proposed trigger configuration is unsupported."}
+{"i": 10620, "en": "The props, state, and context changes within your component will be reported here"}
+{"i": 10621, "en": "The provider pull request is unavailable. Try again."}
+{"i": 10622, "en": "The provider swap failed. The session is still on the previous model."}
+{"i": 10623, "en": "The pull request can't be merged yet."}
+{"i": 10624, "en": "The pull request context changed. Close this drawer and try again."}
+{"i": 10625, "en": "The pull request could not be removed from the merge queue."}
+{"i": 10626, "en": "The pull request has merge conflicts."}
+{"i": 10627, "en": "The pull request has unresolved review comments."}
+{"i": 10628, "en": "The pull request is closed."}
+{"i": 10629, "en": "The pull request isn't known."}
+{"i": 10630, "en": "The pull request isn't open."}
+{"i": 10631, "en": "The pull request needs more approvals."}
+{"i": 10632, "en": "The pull request's head isn't known."}
+{"i": 10633, "en": "The pull request's merge status couldn't be loaded."}
+{"i": 10634, "en": "The pull request's state isn't known yet."}
+{"i": 10635, "en": "The remote Host reported an unknown effective mode, so permissions fail closed to Always ask."}
+{"i": 10636, "en": "The remote environment could not reconnect. Make it available, then retry."}
+{"i": 10637, "en": "The remote host could not reconnect. Try again to resume this session."}
+{"i": 10638, "en": "The remote host is reconnecting. Sending will be available when the session is ready."}
+{"i": 10639, "en": "The remote host is recovering. Sending will be available when the session is ready."}
+{"i": 10640, "en": "The remote host no longer has this session. The session has been kept so you can review or delete it."}
+{"i": 10641, "en": "The remote host requires authentication before this session can reconnect."}
+{"i": 10642, "en": "The remote session is not ready yet. Try again to check its connection."}
+{"i": 10643, "en": "The remote session isn't ready. Your message is back in the composer. Check the environment and try again."}
+{"i": 10644, "en": "The render times of the same components are grouped together into one bar."}
+{"i": 10645, "en": "The renderer just crashed."}
+{"i": 10646, "en": "The repaired widget returned invalid data."}
+{"i": 10647, "en": "The reply was not understood, so what was waiting still stands"}
+{"i": 10648, "en": "The repository changed while this review was open. Review the changes again before trusting it."}
+{"i": 10649, "en": "The repository host is not available yet. Wait for the linked account to load or choose another environment."}
+{"i": 10650, "en": "The repository or its extension access changed. Close this dialog and try again."}
+{"i": 10651, "en": "The repository origin is not a credential-free HTTPS URL."}
+{"i": 10652, "en": "The repository picker inventory is not current."}
+{"i": 10653, "en": "The repository picker is no longer available."}
+{"i": 10654, "en": "The repository will not be removed from your system."}
+{"i": 10655, "en": "The request listed no choices."}
+{"i": 10656, "en": "The request was not kept for this command."}
+{"i": 10657, "en": "The request was not sent. Check the session connection before trying again."}
+{"i": 10658, "en": "The requested list is no longer available."}
+{"i": 10659, "en": "The requested view is invalid. Try again."}
+{"i": 10660, "en": "The required approval was received."}
+{"i": 10661, "en": "The required check passed."}
+{"i": 10662, "en": "The required permissions are granted."}
+{"i": 10663, "en": "The reset did not complete. Try again."}
+{"i": 10664, "en": "The response does not match a retained original operation."}
+{"i": 10665, "en": "The retained project is not available in this app."}
+{"i": 10666, "en": "The review changed. Cancel and request a new review."}
+{"i": 10667, "en": "The runtime did not open a supported catalogue context."}
+{"i": 10668, "en": "The runtime returned an invalid trust snapshot. Its assessment cannot be displayed."}
+{"i": 10669, "en": "The sandbox is shutting down. Your conversation is kept."}
+{"i": 10670, "en": "The sandbox state could not be confirmed."}
+{"i": 10671, "en": "The save dialog could not be opened."}
+{"i": 10672, "en": "The saved best score has an invalid value or checksum."}
+{"i": 10673, "en": "The saved checkout folder exists, but it is not a Git repository."}
+{"i": 10674, "en": "The saved checkout folder is missing."}
+{"i": 10675, "en": "The saved checkout has corrupted Git metadata."}
+{"i": 10676, "en": "The screenshot could not be exported."}
+{"i": 10677, "en": "The selected Cloud owner is unavailable. Choose an owner under Cloud again."}
+{"i": 10678, "en": "The selected Google Drive file cannot be downloaded."}
+{"i": 10679, "en": "The selected Google Drive file no longer exists."}
+{"i": 10680, "en": "The selected Sandbox account is unavailable. Sign in again or choose another account."}
+{"i": 10681, "en": "The selected Sandbox changed while connecting. Try again."}
+{"i": 10682, "en": "The selected Sandbox changed while preparing the project. Try again."}
+{"i": 10683, "en": "The selected account is unavailable. Choose another github.com account, or sign in and reopen this picker."}
+{"i": 10684, "en": "The selected billing owner is unavailable. Retry to choose again."}
+{"i": 10685, "en": "The selected browser region could not be resized."}
+{"i": 10686, "en": "The selected environment changed while connecting."}
+{"i": 10687, "en": "The selected environment is unavailable. Reconnect it in Settings → Environments, then try opening"}
+{"i": 10688, "en": "The selected file couldn't be launched as an application."}
+{"i": 10689, "en": "The selected microphone could not be tested."}
+{"i": 10690, "en": "The selected pull request and its downstack are merged."}
+{"i": 10691, "en": "The selected stack is being processed."}
+{"i": 10692, "en": "The server returned an unexpected response."}
+{"i": 10693, "en": "The session could not be created on the selected environment."}
+{"i": 10694, "en": "The session could not be created. Reconnect and try again."}
+{"i": 10695, "en": "The session couldn't resume."}
+{"i": 10696, "en": "The session for this run was deleted, so its conversation is no longer accessible."}
+{"i": 10697, "en": "The session is already starting. You can select a different model instead."}
+{"i": 10698, "en": "The session is no longer available."}
+{"i": 10699, "en": "The session stopped after an error."}
+{"i": 10700, "en": "The session stopped responding before the response finished."}
+{"i": 10701, "en": "The session was paused before the response finished."}
+{"i": 10702, "en": "The session was shut down before the response finished."}
+{"i": 10703, "en": "The session wasn't archived."}
+{"i": 10704, "en": "The session wasn't shared."}
+{"i": 10705, "en": "The slowest components for this time period were:"}
+{"i": 10706, "en": "The source browser is no longer open."}
+{"i": 10707, "en": "The source preview is closed or unavailable. Ask the agent for a fresh preview."}
+{"i": 10708, "en": "The source preview is closed, unavailable, or showing another page. Ask the agent for a fresh preview."}
+{"i": 10709, "en": "The structured memory layer your AI is missing. Requires the free Wuniq desktop app."}
+{"i": 10710, "en": "The summary described a different comparison. Generate it again."}
+{"i": 10711, "en": "The target composer is no longer available."}
+{"i": 10712, "en": "The temporary sandbox override was cleared."}
+{"i": 10713, "en": "The terminal is available once this session is ready."}
+{"i": 10714, "en": "The text comparison took too long. Try again."}
+{"i": 10715, "en": "The thinking effort can't be changed here."}
+{"i": 10716, "en": "The timestamp was added to the active performance profile."}
+{"i": 10717, "en": "The tool has run. Approve its result before Copilot continues."}
+{"i": 10718, "en": "The updated preview could not be loaded. The previous preview is still displayed."}
+{"i": 10719, "en": "The user ran "}
+{"i": 10720, "en": "The voice model could not be downloaded. Try again."}
+{"i": 10721, "en": "The voice model is not downloaded."}
+{"i": 10722, "en": "The widget or account changed. Send your request again."}
+{"i": 10723, "en": "The work performed as a result of the renders may have forced the browser to spend a lot of time to draw the next frame."}
+{"i": 10724, "en": "The workflow can now start."}
+{"i": 10725, "en": "The workspace is disconnected. Reconnect and try again."}
+{"i": 10726, "en": "The worktree for this run is missing, so its conversation cannot be resumed."}
+{"i": 10727, "en": "The worktree is being recreated."}
+{"i": 10728, "en": "Their local files are preserved."}
+{"i": 10729, "en": "Theme has no dark or light variant"}
+{"i": 10730, "en": "ThemeStore"}
+{"i": 10731, "en": "Then restart the app and try again."}
+{"i": 10732, "en": "There are no changes to reset"}
+{"i": 10733, "en": "There are no chat messages to export yet."}
+{"i": 10734, "en": "There are no messages to export yet."}
+{"i": 10735, "en": "There aren't enough reviewable text changes to make a useful tour. Assets, logs, generated output, and changes outside safety or size limits are skipped."}
+{"i": 10736, "en": "There is 1 pull request ahead in the merge queue."}
+{"i": 10737, "en": "There is no earlier page."}
+{"i": 10738, "en": "There is no later page."}
+{"i": 10739, "en": "There is no other account to switch to."}
+{"i": 10740, "en": "There is no other unread session."}
+{"i": 10741, "en": "There is no recent model history to reset."}
+{"i": 10742, "en": "There isn't an active model promotion to select right now."}
+{"i": 10743, "en": "There were "}
+{"i": 10744, "en": "There were no renders during this period"}
+{"i": 10745, "en": "There were no renders, which means nothing related to React caused this slowdown. The most likely cause of the slowdown is a slow JavaScript event handler, or code related to a Web API"}
+{"i": 10746, "en": "There were only "}
+{"i": 10747, "en": "Thermometer"}
+{"i": 10748, "en": "ThermometerSnowflake"}
+{"i": 10749, "en": "These changes aren't included in this pull request. Commit and push them before merging."}
+{"i": 10750, "en": "These extension packages can execute local code when approved repository content is loaded."}
+{"i": 10751, "en": "These files are discovered by the Copilot runtime and applied when enabled. Edit the source file to change them."}
+{"i": 10752, "en": "These hook files can run local commands during agent activity."}
+{"i": 10753, "en": "These read-only details come from the Copilot app's environment inventory."}
+{"i": 10754, "en": "These warnings do not prove incompatibility. These checks do not perform repairs. Include these details when reporting a problem."}
+{"i": 10755, "en": "Thinking effort"}
+{"i": 10756, "en": "Thinking, cancel AI filters"}
+{"i": 10757, "en": "Thinking. Creating filters with AI."}
+{"i": 10758, "en": "This"}
+{"i": 10759, "en": "This "}
+{"i": 10760, "en": "This Agent is no longer available."}
+{"i": 10761, "en": "This Agent will no longer run these instructions automatically."}
+{"i": 10762, "en": "This Agent’s conversation isn’t available here. Open the Agent from Overview to steer it."}
+{"i": 10763, "en": "This Codespace is already starting."}
+{"i": 10764, "en": "This Codespace is not available to start."}
+{"i": 10765, "en": "This Connector is no longer available in the GitHub catalogue."}
+{"i": 10766, "en": "This GitHub reference is no longer supported."}
+{"i": 10767, "en": "This MCP app view is open in the side panel."}
+{"i": 10768, "en": "This PR couldn't be summarized within the time limit."}
+{"i": 10769, "en": "This SSH environment could not reconnect. Reconnect the environment to resume this session."}
+{"i": 10770, "en": "This SSH environment is reconnecting. You can restart the connection manually."}
+{"i": 10771, "en": "This Skill is no longer installed from the catalogue."}
+{"i": 10772, "en": "This Skill is too large to show in full, so it can't be added here."}
+{"i": 10773, "en": "This Skill isn't available to add right now. Search again later."}
+{"i": 10774, "en": "This Skill isn't listed as added from the catalogue any more."}
+{"i": 10775, "en": "This WSL environment is unavailable. Open Environments to reconnect it. Your session has been kept."}
+{"i": 10776, "en": "This action is not declared by the canvas."}
+{"i": 10777, "en": "This action result is no longer current. Open the canvas and try again."}
+{"i": 10778, "en": "This agent was interrupted."}
+{"i": 10779, "en": "This agent's conversation. Uses the existing conversation context."}
+{"i": 10780, "en": "This app can't change Remote control for sessions running in a remote environment."}
+{"i": 10781, "en": "This app canvas is not available with the current access settings."}
+{"i": 10782, "en": "This app canvas is not open. Open a canvas from Debug tools."}
+{"i": 10783, "en": "This app does not support the returned trust snapshot. Its assessment cannot be displayed."}
+{"i": 10784, "en": "This app wants to"}
+{"i": 10785, "en": "This application was removed."}
+{"i": 10786, "en": "This archives the priority, not its linked sessions. Any unsaved changes will be discarded."}
+{"i": 10787, "en": "This attachment can't be opened here."}
+{"i": 10788, "en": "This attachment has no file path."}
+{"i": 10789, "en": "This automation already belongs to a group. Remove its existing membership before adding it to this group."}
+{"i": 10790, "en": "This automation can only be triggered manually."}
+{"i": 10791, "en": "This automation couldn't be found or isn't available right now."}
+{"i": 10792, "en": "This automation hasn't run yet"}
+{"i": 10793, "en": "This automation run isn't in the loaded history. Open Automations to choose another run."}
+{"i": 10794, "en": "This automation was added to another group. Refresh automations to choose another."}
+{"i": 10795, "en": "This block intentionally resembles the large internal prompt metadata that appeared in the exported user conversation. It should be stripped from display, but it still exercises historical message processing and copy/export paths."}
+{"i": 10796, "en": "This block returned unexpected data."}
+{"i": 10797, "en": "This branch will be rebased on top of the latest changes and then force pushed."}
+{"i": 10798, "en": "This canvas does not support selection completion."}
+{"i": 10799, "en": "This canvas is no longer registered by its extension. Refresh the Canvas tab and try again."}
+{"i": 10800, "en": "This canvas is opening in a new window."}
+{"i": 10801, "en": "This canvas is reloading."}
+{"i": 10802, "en": "This canvas is unavailable. Open it again to recover."}
+{"i": 10803, "en": "This canvas was not opened without a session."}
+{"i": 10804, "en": "This catalogue result cannot be added as a Skill."}
+{"i": 10805, "en": "This chapter reference is no longer available."}
+{"i": 10806, "en": "This checkout is no longer available. Open the folder menu again."}
+{"i": 10807, "en": "This client is too old to enforce your organization's enterprise policy. Update GitHub Copilot before starting more work. You can still read conversations and open Settings. If no compatible update is available, ask your administrator for a compatible app release."}
+{"i": 10808, "en": "This cloud automation hasn't run yet"}
+{"i": 10809, "en": "This cloud automation may have been deleted or may not be available from one of your GitHub repository projects."}
+{"i": 10810, "en": "This command can't run here."}
+{"i": 10811, "en": "This command output has no available source."}
+{"i": 10812, "en": "This commit has no file changes."}
+{"i": 10813, "en": "This component has been auto-memoized by the React Compiler."}
+{"i": 10814, "en": "This component would not have rendered if it was memoized"}
+{"i": 10815, "en": "This composer's mode can't change now."}
+{"i": 10816, "en": "This computer"}
+{"i": 10817, "en": "This connector could not be added to the local connection check."}
+{"i": 10818, "en": "This conversation is no longer available."}
+{"i": 10819, "en": "This deletes the artifact file and closes the editor."}
+{"i": 10820, "en": "This device"}
+{"i": 10821, "en": "This document changed outside the editor, so your edit wasn't saved. The latest version has been reloaded — please redo your change."}
+{"i": 10822, "en": "This draft changed in another window. Reopen the editor to continue."}
+{"i": 10823, "en": "This draft was saved in another window while you had newer local input. Reopen the editor to continue."}
+{"i": 10824, "en": "This entry is read-only and comes from GitHub's environment inventory, not a local configuration file. Its details are managed by the environment provider. Environments updates automatically every 15 seconds while this view is open."}
+{"i": 10825, "en": "This entry is read-only and comes from the WSL distributions installed on this computer. Manage this distribution in Windows. Environments updates automatically every 15 seconds while this view is open."}
+{"i": 10826, "en": "This environment can't host interactive sessions."}
+{"i": 10827, "en": "This extension canvas URL is not allowed."}
+{"i": 10828, "en": "This extension is no longer available."}
+{"i": 10829, "en": "This extension's canvas is not available with the current access settings."}
+{"i": 10830, "en": "This file can't be previewed"}
+{"i": 10831, "en": "This file has been truncated."}
+{"i": 10832, "en": "This file is not yet available on disk."}
+{"i": 10833, "en": "This file is too large to edit here, so it's read-only."}
+{"i": 10834, "en": "This filter has no values compatible with the widget."}
+{"i": 10835, "en": "This folder is not a git repository"}
+{"i": 10836, "en": "This folder is not available locally. Select its WSL environment before creating a session."}
+{"i": 10837, "en": "This folder is read-only."}
+{"i": 10838, "en": "This folder isn't available in the workspace."}
+{"i": 10839, "en": "This folder will be set up as a git repository and published to GitHub."}
+{"i": 10840, "en": "This gist changed on GitHub while you were editing. Autosave is paused."}
+{"i": 10841, "en": "This group changed since you opened it. Your changes are preserved here. Cancel and reopen Edit to review the latest group before saving."}
+{"i": 10842, "en": "This group changed. Close this dialog and review the refreshed group before deleting it."}
+{"i": 10843, "en": "This group has no visible automations."}
+{"i": 10844, "en": "This group is unavailable. Check account access and whether grouping is enabled."}
+{"i": 10845, "en": "This image could not be previewed."}
+{"i": 10846, "en": "This improvement changed. Retry to review the latest version."}
+{"i": 10847, "en": "This improvement contains no changes."}
+{"i": 10848, "en": "This improvement is no longer pending."}
+{"i": 10849, "en": "This installation was not found. Refresh and try again."}
+{"i": 10850, "en": "This is exactly what gets attached to your feedback issue."}
+{"i": 10851, "en": "This is the time it took React to run components, and internal logic to handle the output of your component."}
+{"i": 10852, "en": "This is the time it took to draw the entire frame that was presented to the user. To be at 60FPS, this number needs to be "}
+{"i": 10853, "en": "This is the time it took to run everything other than React renders. This can be hooks like "}
+{"i": 10854, "en": "This legacy inbox presentation is no longer available."}
+{"i": 10855, "en": "This marketplace is unavailable."}
+{"i": 10856, "en": "This media could not be previewed."}
+{"i": 10857, "en": "This node type doesn't define a deserialize function"}
+{"i": 10858, "en": "This one-time task has"}
+{"i": 10859, "en": "This package can't be set up here yet."}
+{"i": 10860, "en": "This page is no longer available."}
+{"i": 10861, "en": "This permanently discards all uncommitted changes to"}
+{"i": 10862, "en": "This plugin is not currently installed."}
+{"i": 10863, "en": "This presentation has no slides."}
+{"i": 10864, "en": "This presentation is a read-only preview."}
+{"i": 10865, "en": "This preview is read-only. Installation is not available here."}
+{"i": 10866, "en": "This priority changed elsewhere. Your draft is preserved. Reset to latest to review the new version before saving."}
+{"i": 10867, "en": "This priority is no longer available"}
+{"i": 10868, "en": "This priority is no longer available. Its last known details are shown below."}
+{"i": 10869, "en": "This project already uses a different repository path on this WSL host. Remove the existing host registration before adding another path."}
+{"i": 10870, "en": "This project has no copy on your machine and no connected host that advertises it. Connect a host in Settings → Environments, then try opening"}
+{"i": 10871, "en": "This project is already linked to an existing pull request."}
+{"i": 10872, "en": "This project is not a Git repository. Choose a Git repository from the sidebar."}
+{"i": 10873, "en": "This project is not available on this environment."}
+{"i": 10874, "en": "This project is not connected to a GitHub repository."}
+{"i": 10875, "en": "This project will use its GitHub account for Copilot again. Sessions that are running may restart to apply the change."}
+{"i": 10876, "en": "This prompt was sent automatically by a session automation, not typed by you."}
+{"i": 10877, "en": "This provider does not support review submission for this pull request."}
+{"i": 10878, "en": "This pull request already has an active checks canary request."}
+{"i": 10879, "en": "This pull request can't be merged with that method."}
+{"i": 10880, "en": "This pull request canvas is not open. Open the pull request again."}
+{"i": 10881, "en": "This pull request changed"}
+{"i": 10882, "en": "This pull request has no file changes."}
+{"i": 10883, "en": "This pull request is in the merge queue."}
+{"i": 10884, "en": "This pull request is next in the merge queue."}
+{"i": 10885, "en": "This pull request is ready to merge"}
+{"i": 10886, "en": "This pull request merges through a merge queue."}
+{"i": 10887, "en": "This remote environment is unavailable or could not be found. The session has been kept so you can review or delete it."}
+{"i": 10888, "en": "This repo uses the legacy filename"}
+{"i": 10889, "en": "This repository has an MCP config file, but no servers were loaded from it. If you expected servers here, check that .mcp.json or .github/mcp.json is valid and declares servers in a supported format, then refresh."}
+{"i": 10890, "en": "This repository has no `origin` remote. Remote sessions will work, but GitHub features are unavailable."}
+{"i": 10891, "en": "This repository is not hosted on GitHub. Remote sessions will work, but GitHub features are unavailable."}
+{"i": 10892, "en": "This repository picker is no longer available."}
+{"i": 10893, "en": "This repository project is no longer available."}
+{"i": 10894, "en": "This repository project is no longer available. Choose another repository from the sidebar."}
+{"i": 10895, "en": "This repository project is no longer available. Choose another repository or a new chat."}
+{"i": 10896, "en": "This repository uses Git LFS, but"}
+{"i": 10897, "en": "This repository's remote is not supported for enabling reusable worktrees."}
+{"i": 10898, "en": "This request would run without local sandbox protections."}
+{"i": 10899, "en": "This response and everything after it will be discarded. This can't be undone."}
+{"i": 10900, "en": "This response, everything after it, and any file changes since will be discarded. This can't be undone."}
+{"i": 10901, "en": "This restores "}
+{"i": 10902, "en": "This review cannot be dismissed. Refresh the pull request and try again."}
+{"i": 10903, "en": "This review has expired. Cancel and request a new review."}
+{"i": 10904, "en": "This review is not for the installation you chose. Check it before deciding."}
+{"i": 10905, "en": "This run does not have an associated chat session."}
+{"i": 10906, "en": "This run is too old to re-run"}
+{"i": 10907, "en": "This schema contains multiple valid literal values. Use `.values` instead."}
+{"i": 10908, "en": "This section changed outside the editor. Edit the full source to apply your change."}
+{"i": 10909, "en": "This section changed outside the editor. Your edit was not applied."}
+{"i": 10910, "en": "This selection can't be added to a review."}
+{"i": 10911, "en": "This server can't be added from here yet."}
+{"i": 10912, "en": "This server couldn't be checked. Check your connection and try again."}
+{"i": 10913, "en": "This server enables natural language interactions for developer-focused operations like managing Dev Boxes, configurations, and pools."}
+{"i": 10914, "en": "This server revision has no snapshot. Its instructions are unavailable."}
+{"i": 10915, "en": "This session already has work in progress. Open it to check progress."}
+{"i": 10916, "en": "This session creation cannot be retried."}
+{"i": 10917, "en": "This session does not support assisted permission approvals."}
+{"i": 10918, "en": "This session failed to initialize, so the command can't run."}
+{"i": 10919, "en": "This session has more than one pull request."}
+{"i": 10920, "en": "This session has no conversation yet."}
+{"i": 10921, "en": "This session has no pull request to review."}
+{"i": 10922, "en": "This session has no pull request."}
+{"i": 10923, "en": "This session has no worktree to retry."}
+{"i": 10924, "en": "This session is archived."}
+{"i": 10925, "en": "This session is no longer available. Use Resume on its replacement, if available."}
+{"i": 10926, "en": "This session is no longer eligible for this recovery."}
+{"i": 10927, "en": "This session is not ready yet. Try again to reconnect."}
+{"i": 10928, "en": "This session is offline. Resume to reconnect."}
+{"i": 10929, "en": "This session is your scratch pad. Try things here."}
+{"i": 10930, "en": "This session isn't connected yet. Resume to check its connection."}
+{"i": 10931, "en": "This session runs on a remote environment, where the local sandbox does not apply."}
+{"i": 10932, "en": "This session was removed or is still loading."}
+{"i": 10933, "en": "This session will no longer run automatically."}
+{"i": 10934, "en": "This session will run on a remote environment, where the local sandbox does not apply."}
+{"i": 10935, "en": "This shell can't be stopped yet"}
+{"i": 10936, "en": "This skill is no longer available in the remote session. Choose a skill from the current suggestions."}
+{"i": 10937, "en": "This skill is not available in the remote session."}
+{"i": 10938, "en": "This skill is not currently available. It may be provided by a project configuration or a plugin that isn't installed."}
+{"i": 10939, "en": "This skill is provided by the"}
+{"i": 10940, "en": "This source is no longer connected. Go back and connect a source."}
+{"i": 10941, "en": "This space is not available."}
+{"i": 10942, "en": "This synthetic response intentionally includes markdown, lists, and code so each row has realistic rendering cost."}
+{"i": 10943, "en": "This tab can't be closed."}
+{"i": 10944, "en": "This text comparison expired. Try again."}
+{"i": 10945, "en": "This title changed after you started editing. Refresh it before re-applying your edit."}
+{"i": 10946, "en": "This took too long and expired. Nothing was changed. Try again."}
+{"i": 10947, "en": "This tour covers "}
+{"i": 10948, "en": "This update could not be restored. Ask the agent to publish it again."}
+{"i": 10949, "en": "This version of Copilot can't connect to this endpoint."}
+{"i": 10950, "en": "This version of Copilot can't run this package's transport."}
+{"i": 10951, "en": "This version of Copilot can't run this package."}
+{"i": 10952, "en": "This version of Copilot can't run this server."}
+{"i": 10953, "en": "This widget fills one column."}
+{"i": 10954, "en": "This widget was deleted."}
+{"i": 10955, "en": "This will be posted as a public GitHub issue."}
+{"i": 10956, "en": "This will remove the MCP server configuration. You can add it back later."}
+{"i": 10957, "en": "This will remove the widget from your space. Your issues, pull requests, and saved views will not be deleted."}
+{"i": 10958, "en": "This will uninstall the plugin and remove its contributed skills and MCP servers."}
+{"i": 10959, "en": "This will uninstall “"}
+{"i": 10960, "en": "This workspace has no supported provider pull request."}
+{"i": 10961, "en": "Thread reply prompt"}
+{"i": 10962, "en": "Three diagrams in a row exercise the session conversation scroll path where Mermaid previews lazy-render near the viewport."}
+{"i": 10963, "en": "Thu"}
+{"i": 10964, "en": "Thumbs down"}
+{"i": 10965, "en": "Thumbs up"}
+{"i": 10966, "en": "TiddlyWiki"}
+{"i": 10967, "en": "Tiki wiki"}
+{"i": 10968, "en": "Tilde"}
+{"i": 10969, "en": "Time range"}
+{"i": 10970, "en": "Timed out loading file."}
+{"i": 10971, "en": "Timed out looking up that session."}
+{"i": 10972, "en": "Timed out opening that session. Try again."}
+{"i": 10973, "en": "Timed out resolving GitHub reference kind."}
+{"i": 10974, "en": "Timeline comment"}
+{"i": 10975, "en": "Timer"}
+{"i": 10976, "en": "Timer samples"}
+{"i": 10977, "en": "Tip"}
+{"i": 10978, "en": "Tip Damping"}
+{"i": 10979, "en": "Tip Fan Force"}
+{"i": 10980, "en": "Tip Gravity"}
+{"i": 10981, "en": "Tip Scale"}
+{"i": 10982, "en": "Title / checkpoint"}
+{"i": 10983, "en": "To debug the issue, check the \"Ranked\" tab to see if there are significant component renders"}
+{"i": 10984, "en": "To get a better picture of what happened, profile your app using the"}
+{"i": 10985, "en": "To understand precisely what caused the slowdown while in production, use the "}
+{"i": 10986, "en": "To understand precisely what caused the slowdown, use the"}
+{"i": 10987, "en": "To view the render times of all your components, and what caused them to render, go to the \"Ranked\" tab"}
+{"i": 10988, "en": "Todoist"}
+{"i": 10989, "en": "Toggle"}
+{"i": 10990, "en": "Toggle Agency mode"}
+{"i": 10991, "en": "Toggle Git-ignored files in repository file trees."}
+{"i": 10992, "en": "Toggle a column…"}
+{"i": 10993, "en": "Toggle agent merge"}
+{"i": 10994, "en": "Toggle automatic plugin updates"}
+{"i": 10995, "en": "Toggle conversation"}
+{"i": 10996, "en": "Toggle detail panel"}
+{"i": 10997, "en": "Toggle developer controls for the active canvas."}
+{"i": 10998, "en": "Toggle file edits panel"}
+{"i": 10999, "en": "Toggle file tree"}
+{"i": 11000, "en": "Toggle group conversation panel"}
+{"i": 11001, "en": "Toggle the conversation panel beside this Automation group, creating a conversation if needed."}
+{"i": 11002, "en": "Toilet"}
+{"i": 11003, "en": "Token end out of bounds"}
+{"i": 11004, "en": "Tokens of prompt and reply held in memory, within the memory budget."}
+{"i": 11005, "en": "Tokens of prompt and reply held in memory. 0 uses the model's full trained window."}
+{"i": 11006, "en": "Tokyo Night"}
+{"i": 11007, "en": "Tomorrow Night Eighties"}
+{"i": 11008, "en": "Tone down aggressive or overstimulating designs"}
+{"i": 11009, "en": "Too many files"}
+{"i": 11010, "en": "Tool approvals reset"}
+{"i": 11011, "en": "Tool arguments"}
+{"i": 11012, "en": "Tool call"}
+{"i": 11013, "en": "Tool permissions unavailable"}
+{"i": 11014, "en": "Tool, path, and URL requests will be automatically approved."}
+{"i": 11015, "en": "Toolbox"}
+{"i": 11016, "en": "Toolbox in Foundry"}
+{"i": 11017, "en": "Tools for planning work, testing experiences, and shipping with confidence."}
+{"i": 11018, "en": "Tools unavailable"}
+{"i": 11019, "en": "TooltipArrow"}
+{"i": 11020, "en": "TooltipPortal"}
+{"i": 11021, "en": "Top received messages"}
+{"i": 11022, "en": "Top sent messages"}
+{"i": 11023, "en": "Top store function calls"}
+{"i": 11024, "en": "Top-level directories to exclude, e.g. assets, vendor"}
+{"i": 11025, "en": "Top-level directories to include, e.g. src, packages"}
+{"i": 11026, "en": "Topic required"}
+{"i": 11027, "en": "Topos"}
+{"i": 11028, "en": "Total Processing Time"}
+{"i": 11029, "en": "Total agents"}
+{"i": 11030, "en": "Total comments"}
+{"i": 11031, "en": "Total database size"}
+{"i": 11032, "en": "Total subagents"}
+{"i": 11033, "en": "Tour chapters"}
+{"i": 11034, "en": "Tour overview"}
+{"i": 11035, "en": "Tour unavailable"}
+{"i": 11036, "en": "TrackAfter"}
+{"i": 11037, "en": "TrackBefore"}
+{"i": 11038, "en": "TrackDel"}
+{"i": 11039, "en": "Tracked CLI"}
+{"i": 11040, "en": "Tracked CLI processes"}
+{"i": 11041, "en": "Trail Count"}
+{"i": 11042, "en": "Trail Duration"}
+{"i": 11043, "en": "Trail Helix Offset"}
+{"i": 11044, "en": "Trail Life"}
+{"i": 11045, "en": "Trail Life Rand"}
+{"i": 11046, "en": "Trail Size"}
+{"i": 11047, "en": "Trail Size Rand"}
+{"i": 11048, "en": "Trail Spread"}
+{"i": 11049, "en": "Trail Vel Rand"}
+{"i": 11050, "en": "Trail Velocity"}
+{"i": 11051, "en": "Transcribing audio"}
+{"i": 11052, "en": "Transcription stopped unexpectedly."}
+{"i": 11053, "en": "Transforms cannot be represented in JSON Schema"}
+{"i": 11054, "en": "Transport"}
+{"i": 11055, "en": "TrashEmpty"}
+{"i": 11056, "en": "TrashFull"}
+{"i": 11057, "en": "Travel"}
+{"i": 11058, "en": "TreeOrder"}
+{"i": 11059, "en": "Triage issues, track errors, and debug with Sentry."}
+{"i": 11060, "en": "Triage live Sentry issues and hand them off to Copilot for tracking or a fix."}
+{"i": 11061, "en": "Triangle"}
+{"i": 11062, "en": "Tried to render before program or gl was initialized"}
+{"i": 11063, "en": "Trigger details unavailable."}
+{"i": 11064, "en": "Triggers and schedule"}
+{"i": 11065, "en": "Troff"}
+{"i": 11066, "en": "Trouble loading this run — still retrying automatically."}
+{"i": 11067, "en": "Troubleshoot access"}
+{"i": 11068, "en": "Troubleshoot repository access"}
+{"i": 11069, "en": "Trust"}
+{"i": 11070, "en": "Trust and catalogue exposure are not installation approval. The checked time is when the catalogue was read, not an evaluation or verification time."}
+{"i": 11071, "en": "Trust changes to this repository?"}
+{"i": 11072, "en": "Trust checked"}
+{"i": 11073, "en": "Trust host"}
+{"i": 11074, "en": "Trust is saved in this Copilot configuration for this folder, subfolders, and future changes. It may also apply to linked worktrees of the same repository."}
+{"i": 11075, "en": "Trust metadata unavailable"}
+{"i": 11076, "en": "Trust source"}
+{"i": 11077, "en": "Trust status"}
+{"i": 11078, "en": "Trust the repository and the content the trust prompt shows."}
+{"i": 11079, "en": "Trust this repository?"}
+{"i": 11080, "en": "Trust tier"}
+{"i": 11081, "en": "Trusted"}
+{"i": 11082, "en": "Trusting all future changes allows configuration, hooks, and extensions to run code across all environments of this project without another review. Remove this approval with Revoke all trust in project settings."}
+{"i": 11083, "en": "Try "}
+{"i": 11084, "en": "Try Open again, or use Open in new session if the canvas needs chat or an agent."}
+{"i": 11085, "en": "Try a different search term"}
+{"i": 11086, "en": "Try a different search."}
+{"i": 11087, "en": "Try again after reconnecting."}
+{"i": 11088, "en": "Try again in a moment."}
+{"i": 11089, "en": "Try again loading Computer Use status"}
+{"i": 11090, "en": "Try again or return to Debug tools."}
+{"i": 11091, "en": "Try again or use another command."}
+{"i": 11092, "en": "Try again, or explore your request in a session."}
+{"i": 11093, "en": "Try again, reload sessions"}
+{"i": 11094, "en": "Try again. Check the repository remote and linked account if the problem continues."}
+{"i": 11095, "en": "Try continuing again."}
+{"i": 11096, "en": "Try it"}
+{"i": 11097, "en": "Try it."}
+{"i": 11098, "en": "Try loading canvases again."}
+{"i": 11099, "en": "Try opening the session again."}
+{"i": 11100, "en": "Try rephrasing, or explore your request in a session."}
+{"i": 11101, "en": "Try selecting the diagnostics and copying manually."}
+{"i": 11102, "en": "Try selecting the text in Raw view."}
+{"i": 11103, "en": "Try this model"}
+{"i": 11104, "en": "Trying to update state with a transaction that doesn't start from the previous state."}
+{"i": 11105, "en": "Trying your signed-in EMU account."}
+{"i": 11106, "en": "Tue"}
+{"i": 11107, "en": "TupleExpression ComprehensionExpression ParamList ArgList ParenthesizedExpression"}
+{"i": 11108, "en": "Turn Agency mode on or off."}
+{"i": 11109, "en": "Turn Power BI data into insights and guided decisions."}
+{"i": 11110, "en": "Turn an existing agent skill into an automation."}
+{"i": 11111, "en": "Turn automatic approval of every tool on or off, or show it."}
+{"i": 11112, "en": "Turn automatic updates for all installed plugins on or off."}
+{"i": 11113, "en": "Turn documents into structured, AI-ready data by parsing, enriching, chunking, and embedding."}
+{"i": 11114, "en": "Turn finished, unread response"}
+{"i": 11115, "en": "Turn off auto-approve and clear session-scoped tool approvals so the permission dialog returns."}
+{"i": 11116, "en": "Turn off auto-approve and clear the session's tool approvals so the permission dialog returns."}
+{"i": 11117, "en": "Turn remote control of this session on or off."}
+{"i": 11118, "en": "Turn rough notes into a clear, structured write-up."}
+{"i": 11119, "en": "Turn this on if your screen reader jumps to new content while a response streams. It keeps earlier messages stable and can use more memory in long conversations."}
+{"i": 11120, "en": "Turn usage printed"}
+{"i": 11121, "en": "Turned off by your organization"}
+{"i": 11122, "en": "Turquoise"}
+{"i": 11123, "en": "Turtle"}
+{"i": 11124, "en": "Two dialogs are open, so voice cannot tell which one you mean."}
+{"i": 11125, "en": "TypeDefinition"}
+{"i": 11126, "en": "TypeError"}
+{"i": 11127, "en": "TypeScript check completed successfully."}
+{"i": 11128, "en": "TypeSize PrimitiveType"}
+{"i": 11129, "en": "TypeSpec"}
+{"i": 11130, "en": "Typed in "}
+{"i": 11131, "en": "Typed in component location"}
+{"i": 11132, "en": "UA memory API"}
+{"i": 11133, "en": "UI state"}
+{"i": 11134, "en": "UI5 Webcomponents"}
+{"i": 11135, "en": "ULID"}
+{"i": 11136, "en": "URL Autolink"}
+{"i": 11137, "en": "UX design review with heuristic scoring"}
+{"i": 11138, "en": "Uizze"}
+{"i": 11139, "en": "Unable to cancel session creation"}
+{"i": 11140, "en": "Unable to check tool permissions"}
+{"i": 11141, "en": "Unable to determine Copilot CLI version"}
+{"i": 11142, "en": "Unable to encode submission body"}
+{"i": 11143, "en": "Unable to load plan. Check your connection and try again."}
+{"i": 11144, "en": "Unable to observe long tasks."}
+{"i": 11145, "en": "Unable to open a terminal"}
+{"i": 11146, "en": "Unable to open browser preview."}
+{"i": 11147, "en": "Unable to open pull request"}
+{"i": 11148, "en": "Unable to post reply."}
+{"i": 11149, "en": "Unable to post reply. Please try again."}
+{"i": 11150, "en": "Unable to queue plan update. Check your connection and try again."}
+{"i": 11151, "en": "Unable to quit"}
+{"i": 11152, "en": "Unable to reply to this thread right now."}
+{"i": 11153, "en": "Unable to run diagnostics. Check again to retry."}
+{"i": 11154, "en": "Unable to send the pull request creation prompt."}
+{"i": 11155, "en": "Unable to start authorization. Check your connection and try again."}
+{"i": 11156, "en": "Unable to start provider PR inventory observation"}
+{"i": 11157, "en": "Unable to update tool permissions"}
+{"i": 11158, "en": "Unassigned"}
+{"i": 11159, "en": "Unavailable during voice dictation"}
+{"i": 11160, "en": "Unavailable on this device"}
+{"i": 11161, "en": "Unavailable — connection failed"}
+{"i": 11162, "en": "Unavailable — environment not found"}
+{"i": 11163, "en": "Unavailable — reconnecting"}
+{"i": 11164, "en": "Unavailable — recovering environment"}
+{"i": 11165, "en": "Unavailable — session not found on environment"}
+{"i": 11166, "en": "Unavailable — sign in required"}
+{"i": 11167, "en": "Unavailable. Refresh the catalog to retry, or sign in if authentication is requested."}
+{"i": 11168, "en": "Uncached input"}
+{"i": 11169, "en": "Uncategorized"}
+{"i": 11170, "en": "Unclosed query group"}
+{"i": 11171, "en": "Uncommitted"}
+{"i": 11172, "en": "Uncommitted changes are backed up to a recovery branch before deletion."}
+{"i": 11173, "en": "Uncommitted changes present."}
+{"i": 11174, "en": "Undefined state "}
+{"i": 11175, "en": "Understand and inspect your Vite or Nuxt application."}
+{"i": 11176, "en": "Undo and redo"}
+{"i": 11177, "en": "Undo widget filter changes"}
+{"i": 11178, "en": "Unexpected CDATA section in HTML"}
+{"i": 11179, "en": "Unexpected NULL character"}
+{"i": 11180, "en": "Unexpected NULL character referenced by character reference"}
+{"i": 11181, "en": "Unexpected abruptly closed empty comment"}
+{"i": 11182, "en": "Unexpected abruptly closed public identifier"}
+{"i": 11183, "en": "Unexpected abruptly closed system identifier"}
+{"i": 11184, "en": "Unexpected attribute on closing tag"}
+{"i": 11185, "en": "Unexpected character in attribute name"}
+{"i": 11186, "en": "Unexpected character in unquoted attribute value"}
+{"i": 11187, "en": "Unexpected character reference. Expected known named character references"}
+{"i": 11188, "en": "Unexpected closing tag with open child elements"}
+{"i": 11189, "en": "Unexpected code point. Do not use NULL characters in HTML"}
+{"i": 11190, "en": "Unexpected code point. Do not use lone surrogate characters in HTML"}
+{"i": 11191, "en": "Unexpected code point. Do not use noncharacters in HTML"}
+{"i": 11192, "en": "Unexpected control character"}
+{"i": 11193, "en": "Unexpected control character reference"}
+{"i": 11194, "en": "Unexpected doctype. Expected doctype before head"}
+{"i": 11195, "en": "Unexpected duplicate attribute"}
+{"i": 11196, "en": "Unexpected end of file in CDATA"}
+{"i": 11197, "en": "Unexpected end of file in comment"}
+{"i": 11198, "en": "Unexpected end of file in comment inside script"}
+{"i": 11199, "en": "Unexpected end of file in doctype"}
+{"i": 11200, "en": "Unexpected end of file in element that can only contain text"}
+{"i": 11201, "en": "Unexpected end of file in tag"}
+{"i": 11202, "en": "Unexpected end of file. Expected closing tag instead"}
+{"i": 11203, "en": "Unexpected end of file. Expected tag name instead"}
+{"i": 11204, "en": "Unexpected end of file. Expected text or a closing tag"}
+{"i": 11205, "en": "Unexpected end tag. Expected no end tag or another end tag"}
+{"i": 11206, "en": "Unexpected equals sign before attribute name"}
+{"i": 11207, "en": "Unexpected metadata element after head"}
+{"i": 11208, "en": "Unexpected nested comment"}
+{"i": 11209, "en": "Unexpected non-conforming doctype declaration"}
+{"i": 11210, "en": "Unexpected non-digit at start of numeric character reference"}
+{"i": 11211, "en": "Unexpected noncharacter character"}
+{"i": 11212, "en": "Unexpected noncharacter code point referenced by character reference"}
+{"i": 11213, "en": "Unexpected question mark instead of tag name"}
+{"i": 11214, "en": "Unexpected slash at end of closing tag"}
+{"i": 11215, "en": "Unexpected slash in tag"}
+{"i": 11216, "en": "Unexpected surrogate character"}
+{"i": 11217, "en": "Unexpected surrogate character referenced by character reference"}
+{"i": 11218, "en": "Unexpected too big numeric character reference"}
+{"i": 11219, "en": "Unexpected trailing slash on start tag of non-void element"}
+{"i": 11220, "en": "Unexpected unknown named character reference"}
+{"i": 11221, "en": "Unexpected unopened end tag"}
+{"i": 11222, "en": "Unexpectedly closing tag. Expected other tags to be closed first"}
+{"i": 11223, "en": "Unexpectedly control character in reference. Expected a non-control code point, 0x00, or ASCII whitespace"}
+{"i": 11224, "en": "Unexpectedly double attribute. Expected attributes to occur only once"}
+{"i": 11225, "en": "Unfinished"}
+{"i": 11226, "en": "Unforgeable"}
+{"i": 11227, "en": "Unhandled block context "}
+{"i": 11228, "en": "Unhandled fetcher revalidation redirect"}
+{"i": 11229, "en": "Unhide comment failed"}
+{"i": 11230, "en": "UniFi Gateway"}
+{"i": 11231, "en": "Unified MCP server for Ignite UI — documentation, API, and CLI scaffolding"}
+{"i": 11232, "en": "Unified view"}
+{"i": 11233, "en": "Uninitialized"}
+{"i": 11234, "en": "Uninstalling"}
+{"i": 11235, "en": "Uninstrumented"}
+{"i": 11236, "en": "Unique port allocated for this project."}
+{"i": 11237, "en": "UniversalSelector NestingSelector IndentedMixin IndentedInclude"}
+{"i": 11238, "en": "Universe"}
+{"i": 11239, "en": "Universe only"}
+{"i": 11240, "en": "Unknown Component"}
+{"i": 11241, "en": "Unknown Server Error"}
+{"i": 11242, "en": "Unknown Voice dictation error"}
+{"i": 11243, "en": "Unknown date"}
+{"i": 11244, "en": "Unknown license"}
+{"i": 11245, "en": "Unknown provider"}
+{"i": 11246, "en": "Unknown sandbox option"}
+{"i": 11247, "en": "Unknown session"}
+{"i": 11248, "en": "Unknown source"}
+{"i": 11249, "en": "Unknown widget \""}
+{"i": 11250, "en": "Unknown worker error"}
+{"i": 11251, "en": "UnlessDirective ForDirective TablerowDirective CaptureDirective"}
+{"i": 11252, "en": "UnlessDirective ForDirective TablerowDirective CaptureDirective IfDirective CaseDirective RawDirective Comment"}
+{"i": 11253, "en": "Unlock private preview"}
+{"i": 11254, "en": "Unmerged"}
+{"i": 11255, "en": "Unmodified lines"}
+{"i": 11256, "en": "Unnamed session"}
+{"i": 11257, "en": "UnnamedContext"}
+{"i": 11258, "en": "Unpin"}
+{"i": 11259, "en": "Unpinned"}
+{"i": 11260, "en": "Unpushed commits present."}
+{"i": 11261, "en": "Unreachable"}
+{"i": 11262, "en": "Unread activity"}
+{"i": 11263, "en": "Unread responses"}
+{"i": 11264, "en": "Unregistering renderer freeze failed"}
+{"i": 11265, "en": "Unresolve"}
+{"i": 11266, "en": "Unresolved"}
+{"i": 11267, "en": "Unresolved comments only block merging when resolution data is complete."}
+{"i": 11268, "en": "Unresolved mutation details"}
+{"i": 11269, "en": "Unresolved mutations"}
+{"i": 11270, "en": "Unresolved platform mutations"}

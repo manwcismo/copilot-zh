@@ -1,0 +1,16 @@
+# 解包与构建产物（体积大，可由 pipeline.py 重新生成）
+assets/
+backup/
+github.zh.exe
+github.test.exe
+strings_all.json
+cand.json
+cand.txt
+candidates.txt
+native_cands.json
+_ptr_hits.json
+_keys_raw.json
+
+# Python
+__pycache__/
+*.pyc

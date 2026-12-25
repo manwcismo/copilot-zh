@@ -1,0 +1,805 @@
+{"i": 4026, "en": "Cardinality and text-size proxies sampled directly from zustand stores."}
+{"i": 4027, "en": "Cassandra"}
+{"i": 4028, "en": "Catalog layout"}
+{"i": 4029, "en": "Catalog load failed"}
+{"i": 4030, "en": "Catalog loaded."}
+{"i": 4031, "en": "Catalog not loaded"}
+{"i": 4032, "en": "Catalog refreshed."}
+{"i": 4033, "en": "Catalog unavailable"}
+{"i": 4034, "en": "Catalogue"}
+{"i": 4035, "en": "Catalogue authority"}
+{"i": 4036, "en": "Catalogue checked"}
+{"i": 4037, "en": "Catalogue exposure"}
+{"i": 4038, "en": "Catalogue search can be retried now."}
+{"i": 4039, "en": "Catalogue search is rate limited. Wait for the countdown to finish before retrying."}
+{"i": 4040, "en": "Catalogue view retirement could not reach the original connection."}
+{"i": 4041, "en": "Catch me up on my latest emails, messages, and meetings"}
+{"i": 4042, "en": "Category"}
+{"i": 4043, "en": "Catppuccin Macchiato"}
+{"i": 4044, "en": "Catppuccin Mocha"}
+{"i": 4045, "en": "Ceiling Offset"}
+{"i": 4046, "en": "CelebrationStore"}
+{"i": 4047, "en": "Cell not found at cords."}
+{"i": 4048, "en": "Cell not found in table."}
+{"i": 4049, "en": "Center Clearance"}
+{"i": 4050, "en": "Chainstack"}
+{"i": 4051, "en": "Change conflicts with GitHub. Review or discard the local change."}
+{"i": 4052, "en": "Change could not be synced. Retry or discard it in the detail view."}
+{"i": 4053, "en": "Change location…"}
+{"i": 4054, "en": "Change saved locally. It will sync with GitHub."}
+{"i": 4055, "en": "Change skill source"}
+{"i": 4056, "en": "Change source"}
+{"i": 4057, "en": "Change state"}
+{"i": 4058, "en": "Change synced with GitHub."}
+{"i": 4059, "en": "Change the Copilot account for this project?"}
+{"i": 4060, "en": "Change the label or URL before saving."}
+{"i": 4061, "en": "Change the model the session on screen uses."}
+{"i": 4062, "en": "Change the thinking effort of the model on screen."}
+{"i": 4063, "en": "Change theme"}
+{"i": 4064, "en": "Change theme mode"}
+{"i": 4065, "en": "Change view"}
+{"i": 4066, "en": "Change whether the selected automation can run."}
+{"i": 4067, "en": "Change which fields each list widget row shows, where, and how they look."}
+{"i": 4068, "en": "Changed Files"}
+{"i": 4069, "en": "Changed files tree"}
+{"i": 4070, "en": "Changed on disk"}
+{"i": 4071, "en": "Changes apply after current work finishes."}
+{"i": 4072, "en": "Changes have been requested."}
+{"i": 4073, "en": "Changes suggested"}
+{"i": 4074, "en": "Changing remote control"}
+{"i": 4075, "en": "Channel acks"}
+{"i": 4076, "en": "Channels"}
+{"i": 4077, "en": "Char"}
+{"i": 4078, "en": "Character"}
+{"i": 4079, "en": "Charming"}
+{"i": 4080, "en": "ChartArea"}
+{"i": 4081, "en": "ChartBar"}
+{"i": 4082, "en": "ChartColumn"}
+{"i": 4083, "en": "ChartLine"}
+{"i": 4084, "en": "ChartPie"}
+{"i": 4085, "en": "ChartScatter"}
+{"i": 4086, "en": "ChartSpline"}
+{"i": 4087, "en": "Chat Completions"}
+{"i": 4088, "en": "Chat canvas tabs"}
+{"i": 4089, "en": "Chat files"}
+{"i": 4090, "en": "Chat messages"}
+{"i": 4091, "en": "Check Agency availability again."}
+{"i": 4092, "en": "Check Agency marketplaces again."}
+{"i": 4093, "en": "Check again after the connection is restored"}
+{"i": 4094, "en": "Check and attach the automation already created for this group."}
+{"i": 4095, "en": "Check contrast in dark mode"}
+{"i": 4096, "en": "Check failed"}
+{"i": 4097, "en": "Check for an app update, or install one that is ready."}
+{"i": 4098, "en": "Check for new versions in the background. When off, you can still check manually at any time."}
+{"i": 4099, "en": "Check for outdated dependencies, upgrade them, and fix any breaking changes. Run the tests to make sure everything still works."}
+{"i": 4100, "en": "Check for updates to see if a newer version is available"}
+{"i": 4101, "en": "Check microphone input and play back a short recording."}
+{"i": 4102, "en": "Check out everything except the listed directories."}
+{"i": 4103, "en": "Check out only the listed directories."}
+{"i": 4104, "en": "Check session status"}
+{"i": 4105, "en": "Check skill availability"}
+{"i": 4106, "en": "Check status"}
+{"i": 4107, "en": "Check that Git is installed and available on PATH, and that the destination folder is writable and has enough disk space."}
+{"i": 4108, "en": "Check that the repository URL is correct and that the repository still exists."}
+{"i": 4109, "en": "Check the app's connection and setup."}
+{"i": 4110, "en": "Check the connection, then try again."}
+{"i": 4111, "en": "Check the destination again and install one failed skill without replacing existing files."}
+{"i": 4112, "en": "Check the session connection and try again."}
+{"i": 4113, "en": "Check the session status below for next steps."}
+{"i": 4114, "en": "Check what this Skill adds, then add it."}
+{"i": 4115, "en": "Check whether a group automation can propose improvements."}
+{"i": 4116, "en": "Check your Azure CLI sign-in and endpoint, then reopen this form to try again."}
+{"i": 4117, "en": "Check your account and connection."}
+{"i": 4118, "en": "Check your connection and retry before starting more work. This doesn't confirm that enterprise policy is current. Your conversations and Settings remain available."}
+{"i": 4119, "en": "Check your network connection and try again."}
+{"i": 4120, "en": "Checkbox"}
+{"i": 4121, "en": "CheckboxGroup"}
+{"i": 4122, "en": "Checked session status"}
+{"i": 4123, "en": "Checkerboard"}
+{"i": 4124, "en": "Checking Agency availability…"}
+{"i": 4125, "en": "Checking Agent merge support."}
+{"i": 4126, "en": "Checking Computer Use"}
+{"i": 4127, "en": "Checking Computer Use permissions."}
+{"i": 4128, "en": "Checking Computer Use status"}
+{"i": 4129, "en": "Checking Computer Use status."}
+{"i": 4130, "en": "Checking GitHub account availability."}
+{"i": 4131, "en": "Checking MCP servers"}
+{"i": 4132, "en": "Checking Playground marketplace"}
+{"i": 4133, "en": "Checking authorization…"}
+{"i": 4134, "en": "Checking available connectors…"}
+{"i": 4135, "en": "Checking canvas extensions"}
+{"i": 4136, "en": "Checking connector…"}
+{"i": 4137, "en": "Checking contributed MCP servers"}
+{"i": 4138, "en": "Checking destination…"}
+{"i": 4139, "en": "Checking folder…"}
+{"i": 4140, "en": "Checking for Updates…"}
+{"i": 4141, "en": "Checking for changes."}
+{"i": 4142, "en": "Checking for changes..."}
+{"i": 4143, "en": "Checking for skill changes…"}
+{"i": 4144, "en": "Checking installed MCP servers"}
+{"i": 4145, "en": "Checking marketplace availability"}
+{"i": 4146, "en": "Checking marketplaces"}
+{"i": 4147, "en": "Checking model availability…"}
+{"i": 4148, "en": "Checking repository access"}
+{"i": 4149, "en": "Checking repository access…"}
+{"i": 4150, "en": "Checking repository trust and MCP servers"}
+{"i": 4151, "en": "Checking required checks."}
+{"i": 4152, "en": "Checking retry status…"}
+{"i": 4153, "en": "Checking review comment requirements."}
+{"i": 4154, "en": "Checking review comments"}
+{"i": 4155, "en": "Checking session status"}
+{"i": 4156, "en": "Checking setup"}
+{"i": 4157, "en": "Checking setup."}
+{"i": 4158, "en": "Checking the Azure CLI account for this endpoint. Saving is available when the check finishes."}
+{"i": 4159, "en": "Checking this project’s available environments."}
+{"i": 4160, "en": "Checking this server…"}
+{"i": 4161, "en": "Checking your organization’s MCP server policy…"}
+{"i": 4162, "en": "Checking your organization’s policy…"}
+{"i": 4163, "en": "Checkout blocked by local changes"}
+{"i": 4164, "en": "Checkout branch"}
+{"i": 4165, "en": "Checks Shadow"}
+{"i": 4166, "en": "Checks Shadow must be active with Shadow authority."}
+{"i": 4167, "en": "Checks are awaiting status"}
+{"i": 4168, "en": "Checks are starting"}
+{"i": 4169, "en": "Checks are still loading."}
+{"i": 4170, "en": "Checks canary arming is unavailable in this diagnostics host."}
+{"i": 4171, "en": "Checks canary rollout is disabled."}
+{"i": 4172, "en": "Checks could not be fully loaded."}
+{"i": 4173, "en": "Checks could not be loaded"}
+{"i": 4174, "en": "Checks failed"}
+{"i": 4175, "en": "Checks failing"}
+{"i": 4176, "en": "Checks loading"}
+{"i": 4177, "en": "Checks passed"}
+{"i": 4178, "en": "Checks regularly and keeps installed plugins up to date."}
+{"i": 4179, "en": "Checks unavailable"}
+{"i": 4180, "en": "Checks version, platform, and runtime information."}
+{"i": 4181, "en": "Checks whether the saved GitHub authentication is still usable."}
+{"i": 4182, "en": "Choice"}
+{"i": 4183, "en": "Choices sent to the model"}
+{"i": 4184, "en": "Choose a Copilot account"}
+{"i": 4185, "en": "Choose a Git repository already available in this environment."}
+{"i": 4186, "en": "Choose a Git repository or folder already available in this environment."}
+{"i": 4187, "en": "Choose a Sandbox owner first."}
+{"i": 4188, "en": "Choose a ZIP archive to review before installing."}
+{"i": 4189, "en": "Choose a data source before adding this widget."}
+{"i": 4190, "en": "Choose a destination and wait for its review."}
+{"i": 4191, "en": "Choose a destination without an existing skill."}
+{"i": 4192, "en": "Choose a destination without existing skills."}
+{"i": 4193, "en": "Choose a folder..."}
+{"i": 4194, "en": "Choose a gist from the list, or start a new one."}
+{"i": 4195, "en": "Choose a key"}
+{"i": 4196, "en": "Choose a light or dark appearance and a color variant."}
+{"i": 4197, "en": "Choose a local folder containing SKILL.md and supporting files."}
+{"i": 4198, "en": "Choose a local name for this canvas."}
+{"i": 4199, "en": "Choose a repository focus scenario…"}
+{"i": 4200, "en": "Choose a repository from an extension's repository picker."}
+{"i": 4201, "en": "Choose a repository from the sidebar to view and edit its settings."}
+{"i": 4202, "en": "Choose a sample project..."}
+{"i": 4203, "en": "Choose a sandbox option"}
+{"i": 4204, "en": "Choose a skill ZIP"}
+{"i": 4205, "en": "Choose a skill folder"}
+{"i": 4206, "en": "Choose a source or enter a URL."}
+{"i": 4207, "en": "Choose a supported effort in the model picker and try again."}
+{"i": 4208, "en": "Choose a tier"}
+{"i": 4209, "en": "Choose a valid checkout for this repository, or remove the project."}
+{"i": 4210, "en": "Choose a valid date and time."}
+{"i": 4211, "en": "Choose a valid day of week."}
+{"i": 4212, "en": "Choose a valid time of day."}
+{"i": 4213, "en": "Choose an SSH key or turn off key setup."}
+{"i": 4214, "en": "Choose an account or organization"}
+{"i": 4215, "en": "Choose an account with Copilot access"}
+{"i": 4216, "en": "Choose an artifact from this session."}
+{"i": 4217, "en": "Choose an automation from this group's repository."}
+{"i": 4218, "en": "Choose an environment"}
+{"i": 4219, "en": "Choose an existing repository or folder in this environment."}
+{"i": 4220, "en": "Choose an owner from the Cloud submenu before sending your message."}
+{"i": 4221, "en": "Choose another environment below."}
+{"i": 4222, "en": "Choose another source from the Files menu."}
+{"i": 4223, "en": "Choose application"}
+{"i": 4224, "en": "Choose data details"}
+{"i": 4225, "en": "Choose day"}
+{"i": 4226, "en": "Choose environment"}
+{"i": 4227, "en": "Choose how recently a session must have been updated to be automatically added from a connected environment."}
+{"i": 4228, "en": "Choose how session branches incorporate incoming changes. Used for subsequent branch updates."}
+{"i": 4229, "en": "Choose needs input sound"}
+{"i": 4230, "en": "Choose notification sound"}
+{"i": 4231, "en": "Choose one folder at a time."}
+{"i": 4232, "en": "Choose one of the options."}
+{"i": 4233, "en": "Choose one skill folder or ZIP at a time."}
+{"i": 4234, "en": "Choose or type a value"}
+{"i": 4235, "en": "Choose project folder"}
+{"i": 4236, "en": "Choose provider"}
+{"i": 4237, "en": "Choose skill ZIP…"}
+{"i": 4238, "en": "Choose skill folder…"}
+{"i": 4239, "en": "Choose storage location"}
+{"i": 4240, "en": "Choose the account to associate with this project."}
+{"i": 4241, "en": "Choose the account whose organizations you want to use."}
+{"i": 4242, "en": "Choose the folder's environment"}
+{"i": 4243, "en": "Choose the previous field first"}
+{"i": 4244, "en": "Choose the project's account in Account settings and select Update authorization from its actions menu. Then return here to check access again."}
+{"i": 4245, "en": "Choose the table size to insert."}
+{"i": 4246, "en": "Choose time"}
+{"i": 4247, "en": "Choose when new local sessions ask before running tools."}
+{"i": 4248, "en": "Choose when new local sessions ask before running tools. Use"}
+{"i": 4249, "en": "Choose where new worktrees are stored."}
+{"i": 4250, "en": "Choose where to clone GitHub repositories"}
+{"i": 4251, "en": "Choose which GitHub notifications show a desktop notification"}
+{"i": 4252, "en": "Choose which microphone Voice dictation should use when recording."}
+{"i": 4253, "en": "Chrome DevTools"}
+{"i": 4254, "en": "Chrome DevTools MCP"}
+{"i": 4255, "en": "Chronicle"}
+{"i": 4256, "en": "Chronicle cost tips"}
+{"i": 4257, "en": "Chronicle improve"}
+{"i": 4258, "en": "Chronicle reindex"}
+{"i": 4259, "en": "Chronicle search"}
+{"i": 4260, "en": "Chronicle standup"}
+{"i": 4261, "en": "Chronicle tips"}
+{"i": 4262, "en": "Claimed"}
+{"i": 4263, "en": "Clamp"}
+{"i": 4264, "en": "Clarity"}
+{"i": 4265, "en": "ClassDefinition"}
+{"i": 4266, "en": "ClassItem"}
+{"i": 4267, "en": "ClassName Suffix"}
+{"i": 4268, "en": "Claude FAF"}
+{"i": 4269, "en": "Cleaning checkout"}
+{"i": 4270, "en": "Cleaning previous project..."}
+{"i": 4271, "en": "Cleaning previous workspace..."}
+{"i": 4272, "en": "Clear Sessions filters, optionally including the search."}
+{"i": 4273, "en": "Clear all filters"}
+{"i": 4274, "en": "Clear already queued"}
+{"i": 4275, "en": "Clear branch search"}
+{"i": 4276, "en": "Clear cache"}
+{"i": 4277, "en": "Clear completed"}
+{"i": 4278, "en": "Clear completed campaigns and return Home so the highest-priority eligible feature highlight appears."}
+{"i": 4279, "en": "Clear event filters"}
+{"i": 4280, "en": "Clear failed to queue"}
+{"i": 4281, "en": "Clear filter"}
+{"i": 4282, "en": "Clear finished"}
+{"i": 4283, "en": "Clear is not available for cloud sessions yet."}
+{"i": 4284, "en": "Clear model search"}
+{"i": 4285, "en": "Clear owner search"}
+{"i": 4286, "en": "Clear preview"}
+{"i": 4287, "en": "Clear recent diagnostics"}
+{"i": 4288, "en": "Clear reusable worktree"}
+{"i": 4289, "en": "Clear schedule"}
+{"i": 4290, "en": "Clear selection"}
+{"i": 4291, "en": "Clear session filters"}
+{"i": 4292, "en": "Clear the transcript and start fresh in this session."}
+{"i": 4293, "en": "Clear widget"}
+{"i": 4294, "en": "Clearing 1 completed background activity item"}
+{"i": 4295, "en": "Clearing reusable worktree."}
+{"i": 4296, "en": "Clearing reusable worktree…"}
+{"i": 4297, "en": "Clearing schedule"}
+{"i": 4298, "en": "Clearing session"}
+{"i": 4299, "en": "Clearing… completed background activity"}
+{"i": 4300, "en": "Clears the current transcript and starts fresh in this session."}
+{"i": 4301, "en": "Cli"}
+{"i": 4302, "en": "Click"}
+{"i": 4303, "en": "Click Authorize to get a device code, then enter it on GitHub.com."}
+{"i": 4304, "en": "Click on an item in the"}
+{"i": 4305, "en": "Click to disable React Scan and reload"}
+{"i": 4306, "en": "Click to enable React Scan and reload"}
+{"i": 4307, "en": "Click to enable React Scan and reload."}
+{"i": 4308, "en": "Click to learn more"}
+{"i": 4309, "en": "Click to toggle between rerenders and total renders"}
+{"i": 4310, "en": "ClickHouse"}
+{"i": 4311, "en": "Clicked "}
+{"i": 4312, "en": "Clicked component location"}
+{"i": 4313, "en": "Clicking the component will show you what props, state, or context caused the component to re-render."}
+{"i": 4314, "en": "Client version blocked by enterprise policy"}
+{"i": 4315, "en": "Clipboard access was denied."}
+{"i": 4316, "en": "Clipboard image read aborted"}
+{"i": 4317, "en": "Clock"}
+{"i": 4318, "en": "Clojure"}
+{"i": 4319, "en": "ClojureScript"}
+{"i": 4320, "en": "Clone"}
+{"i": 4321, "en": "Clone locally."}
+{"i": 4322, "en": "Clone location"}
+{"i": 4323, "en": "Clone new or select already cloned repositories."}
+{"i": 4324, "en": "Clone on"}
+{"i": 4325, "en": "Clone repository to create session?"}
+{"i": 4326, "en": "Cloned"}
+{"i": 4327, "en": "Cloning on host"}
+{"i": 4328, "en": "Cloning repo"}
+{"i": 4329, "en": "Close Parallax"}
+{"i": 4330, "en": "Close QR code"}
+{"i": 4331, "en": "Close a terminal first. The limit is 50 open terminals."}
+{"i": 4332, "en": "Close an existing terminal and try again."}
+{"i": 4333, "en": "Close and reopen this drawer before acting."}
+{"i": 4334, "en": "Close app"}
+{"i": 4335, "en": "Close as duplicate"}
+{"i": 4336, "en": "Close banner"}
+{"i": 4337, "en": "Close browser Find and return to the page."}
+{"i": 4338, "en": "Close canvas"}
+{"i": 4339, "en": "Close conversation between agents"}
+{"i": 4340, "en": "Close credits"}
+{"i": 4341, "en": "Close dialog"}
+{"i": 4342, "en": "Close editor"}
+{"i": 4343, "en": "Close find and replace"}
+{"i": 4344, "en": "Close group conversation panel"}
+{"i": 4345, "en": "Close header and footer"}
+{"i": 4346, "en": "Close hyperlink editor"}
+{"i": 4347, "en": "Close inbox"}
+{"i": 4348, "en": "Close insert table"}
+{"i": 4349, "en": "Close other tabs"}
+{"i": 4350, "en": "Close proposed improvements"}
+{"i": 4351, "en": "Close pull request"}
+{"i": 4352, "en": "Close settings and open the intro at a step."}
+{"i": 4353, "en": "Close skill installation"}
+{"i": 4354, "en": "Close table rows and columns"}
+{"i": 4355, "en": "Close tabs to the right"}
+{"i": 4356, "en": "Close the active tab."}
+{"i": 4357, "en": "Close the app while agents are still working?"}
+{"i": 4358, "en": "Close the app while an agent is still working?"}
+{"i": 4359, "en": "Close the app?"}
+{"i": 4360, "en": "Close the improvement review dialog."}
+{"i": 4361, "en": "Close the panel without discarding its conversation."}
+{"i": 4362, "en": "Close the skill installation dialog."}
+{"i": 4363, "en": "Close this canvas."}
+{"i": 4364, "en": "Close this dialog and try again."}
+{"i": 4365, "en": "Close this view and try opening the image again."}
+{"i": 4366, "en": "Close voice inspector"}
+{"i": 4367, "en": "Close workflow run"}
+{"i": 4368, "en": "Closed / Merged"}
+{"i": 4369, "en": "Closes"}
+{"i": 4370, "en": "Closing Settings cancels this connection attempt."}
+{"i": 4371, "en": "Closing canvas…"}
+{"i": 4372, "en": "Closing issue references are not enabled."}
+{"i": 4373, "en": "Cloud Count"}
+{"i": 4374, "en": "Cloud End Row"}
+{"i": 4375, "en": "Cloud Size Random"}
+{"i": 4376, "en": "Cloud Start Row"}
+{"i": 4377, "en": "Cloud World Size"}
+{"i": 4378, "en": "Cloud architecture diagrams generated from terraform plan, with official AWS, Azure, GCP icons"}
+{"i": 4379, "en": "Cloud automation not found"}
+{"i": 4380, "en": "Cloud automation run timeline"}
+{"i": 4381, "en": "Cloud automations"}
+{"i": 4382, "en": "Cloud automations refreshed. "}
+{"i": 4383, "en": "Cloud canvas was detached before its assets loaded"}
+{"i": 4384, "en": "Cloud is no longer available for this project."}
+{"i": 4385, "en": "Cloud layer has not been created"}
+{"i": 4386, "en": "Cloud run"}
+{"i": 4387, "en": "Cloud runner"}
+{"i": 4388, "en": "Cloud session connected"}
+{"i": 4389, "en": "Cloud session creation blocked"}
+{"i": 4390, "en": "Cloud session creation failed"}
+{"i": 4391, "en": "Cloud sessions can't be archived."}
+{"i": 4392, "en": "Cloud sessions disabled"}
+{"i": 4393, "en": "Cloud sessions do not expose local files"}
+{"i": 4394, "en": "Cloud sessions do not expose local workspace files"}
+{"i": 4395, "en": "Cloud sessions don't open in an app."}
+{"i": 4396, "en": "Cloud sessions require Copilot"}
+{"i": 4397, "en": "Cloud, Creating"}
+{"i": 4398, "en": "Cloudflare"}
+{"i": 4399, "en": "Clouds"}
+{"i": 4400, "en": "Cobol"}
+{"i": 4401, "en": "Codacy"}
+{"i": 4402, "en": "Code block"}
+{"i": 4403, "en": "Code completions"}
+{"i": 4404, "en": "Code copied to clipboard"}
+{"i": 4405, "en": "Code match"}
+{"i": 4406, "en": "Code tour map"}
+{"i": 4407, "en": "CodeInfo"}
+{"i": 4408, "en": "CodeInfo LinkLabel"}
+{"i": 4409, "en": "CodeMark"}
+{"i": 4410, "en": "CodeText"}
+{"i": 4411, "en": "CodeXml"}
+{"i": 4412, "en": "Codespace is not online."}
+{"i": 4413, "en": "CoffeeScript"}
+{"i": 4414, "en": "Cog"}
+{"i": 4415, "en": "Collapse all"}
+{"i": 4416, "en": "Collapse all diff files"}
+{"i": 4417, "en": "Collapse all files"}
+{"i": 4418, "en": "Collapse completed turn details behind a summary panel"}
+{"i": 4419, "en": "Collapse error details"}
+{"i": 4420, "en": "Collapse file edits"}
+{"i": 4421, "en": "Collapse nested sessions"}
+{"i": 4422, "en": "Collapse or expand all changed files in the Changes tab."}
+{"i": 4423, "en": "Collapse or expand assistant reasoning."}
+{"i": 4424, "en": "Collapse or expand thinking"}
+{"i": 4425, "en": "Collapse tables"}
+{"i": 4426, "en": "Collapse thinking"}
+{"i": 4427, "en": "Collapse to changes"}
+{"i": 4428, "en": "Collapsible"}
+{"i": 4429, "en": "Collect Debug Logs Usage:"}
+{"i": 4430, "en": "Collect debug logs in progress"}
+{"i": 4431, "en": "Collect debug logs is only available in the desktop app."}
+{"i": 4432, "en": "Collecting debug logs…"}
+{"i": 4433, "en": "Collecting logs…"}
+{"i": 4434, "en": "Color blind"}
+{"i": 4435, "en": "Color mode reset to Default."}
+{"i": 4436, "en": "Color palette dark variant."}
+{"i": 4437, "en": "Color palette light variant."}
+{"i": 4438, "en": "ColorPanel"}
+{"i": 4439, "en": "Column alignment"}
+{"i": 4440, "en": "ColumnView"}
+{"i": 4441, "en": "Combine all commits into one commit on the base branch."}
+{"i": 4442, "en": "CometChat Docs"}
+{"i": 4443, "en": "Comma"}
+{"i": 4444, "en": "Command output must be loaded completely before export."}
+{"i": 4445, "en": "Command result"}
+{"i": 4446, "en": "Commands"}
+{"i": 4447, "en": "Commands listed"}
+{"i": 4448, "en": "Commands that run during workspace lifecycle events."}
+{"i": 4449, "en": "Comment CommentBlock"}
+{"i": 4450, "en": "Comment LineComment"}
+{"i": 4451, "en": "Comment confirmation pending"}
+{"i": 4452, "en": "Comment failed"}
+{"i": 4453, "en": "Comment hidden."}
+{"i": 4454, "en": "Comment on plan selection"}
+{"i": 4455, "en": "Comment on this"}
+{"i": 4456, "en": "Comment on this part of the plan"}
+{"i": 4457, "en": "Comment on this part of the plan…"}
+{"i": 4458, "en": "Comment shown."}
+{"i": 4459, "en": "Commented"}
+{"i": 4460, "en": "Commented on a file"}
+{"i": 4461, "en": "Comments and activity"}
+{"i": 4462, "en": "Commit"}
+{"i": 4463, "en": "Commit "}
+{"i": 4464, "en": "Commit SHA"}
+{"i": 4465, "en": "Commit actions"}
+{"i": 4466, "en": "Commit changes"}
+{"i": 4467, "en": "Commit changes prompt"}
+{"i": 4468, "en": "Commits all uncommitted changes in this workspace with an appropriate message, without pushing."}
+{"i": 4469, "en": "Commits, loading"}
+{"i": 4470, "en": "Committed Connector dismissal is invalid"}
+{"i": 4471, "en": "Committed to this repo and shared with the team."}
+{"i": 4472, "en": "Common"}
+{"i": 4473, "en": "Common Agent Merge instructions"}
+{"i": 4474, "en": "Common Lisp"}
+{"i": 4475, "en": "Compact conversation"}
+{"i": 4476, "en": "Compacted conversation"}
+{"i": 4477, "en": "Compacting conversation…"}
+{"i": 4478, "en": "Compare against mainline or reset when needed."}
+{"i": 4479, "en": "Compare monorepo and multi-repo approaches for organizing codebases. Cover developer experience, CI complexity, dependency management, and team coordination. Give recommendations based on team size and project relationships."}
+{"i": 4480, "en": "Compare monorepo vs multi-repo and when to use each."}
+{"i": 4481, "en": "Compatibility"}
+{"i": 4482, "en": "Complete"}
+{"i": 4483, "en": "Complete Google sign in in your browser. This window will update automatically."}
+{"i": 4484, "en": "Complete SSO on GitHub before updating this app."}
+{"i": 4485, "en": "Complete command output could not be loaded. Reload the conversation and try again."}
+{"i": 4486, "en": "Complete command output loaded."}
+{"i": 4487, "en": "Complete command output returned an invalid response."}
+{"i": 4488, "en": "Complete diagnostic output."}
+{"i": 4489, "en": "Complete file list"}
+{"i": 4490, "en": "Complete notification details."}
+{"i": 4491, "en": "Complete output could not be loaded. Try again."}
+{"i": 4492, "en": "Complete sign in in the Windows dialog. This window will update automatically."}
+{"i": 4493, "en": "Complete sign in in your browser. This window will update automatically."}
+{"i": 4494, "en": "Complete sign-in in your browser, then return here."}
+{"i": 4495, "en": "Completed sessions"}
+{"i": 4496, "en": "Completed successfully."}
+{"i": 4497, "en": "Completed with issues."}
+{"i": 4498, "en": "Component"}
+{"i": 4499, "en": "Component Name:"}
+{"i": 4500, "en": "Component that can suspend while content is loading"}
+{"i": 4501, "en": "Component that measures rendering performance"}
+{"i": 4502, "en": "Composio"}
+{"i": 4503, "en": "Computer"}
+{"i": 4504, "en": "Computer Use is no longer restricted by your organization."}
+{"i": 4505, "en": "Computer Use is not available for this account."}
+{"i": 4506, "en": "Computer Use lets Copilot interact with desktop apps by clicking controls, entering text, and using visual context."}
+{"i": 4507, "en": "Computer Use permissions"}
+{"i": 4508, "en": "Computer Use permissions require the desktop app."}
+{"i": 4509, "en": "Computer Use status is taking longer than expected. Try again."}
+{"i": 4510, "en": "Computer Use status unavailable"}
+{"i": 4511, "en": "Computer Use update in progress"}
+{"i": 4512, "en": "Concurrent subagents"}
+{"i": 4513, "en": "Cone"}
+{"i": 4514, "en": "Config file present"}
+{"i": 4515, "en": "Config merge conflict for field "}
+{"i": 4516, "en": "Config synced"}
+{"i": 4517, "en": "Configuration"}
+{"i": 4518, "en": "Configuration file"}
+{"i": 4519, "en": "Configuration is managed by"}
+{"i": 4520, "en": "Configuration may be different across environments"}
+{"i": 4521, "en": "Configure a "}
+{"i": 4522, "en": "Configure agent actions"}
+{"i": 4523, "en": "Configure automatic sessions"}
+{"i": 4524, "en": "Configure in settings"}
+{"i": 4525, "en": "Configure project-level automation defaults."}
+{"i": 4526, "en": "Configure scripts"}
+{"i": 4527, "en": "Configure sessions"}
+{"i": 4528, "en": "Configure the default location and projects for this SSH host."}
+{"i": 4529, "en": "Configured"}
+{"i": 4530, "en": "Configured as the default location for new clones on this host."}
+{"i": 4531, "en": "Configured as the workspace location instead of Home."}
+{"i": 4532, "en": "Configured policy summary"}
+{"i": 4533, "en": "Configured providers"}
+{"i": 4534, "en": "Configured servers"}
+{"i": 4535, "en": "Configuring"}
+{"i": 4536, "en": "Configuring Agency Playground marketplace."}
+{"i": 4537, "en": "Configuring Agency marketplace."}
+{"i": 4538, "en": "Confine shell commands to the working directory."}
+{"i": 4539, "en": "Confirm deletion of a space and its widgets."}
+{"i": 4540, "en": "Confirm group deletion"}
+{"i": 4541, "en": "Confirm link"}
+{"i": 4542, "en": "ConfirmationStore"}
+{"i": 4543, "en": "Confirmed by GitHub."}
+{"i": 4544, "en": "Confirming selection."}
+{"i": 4545, "en": "Confirming session creation"}
+{"i": 4546, "en": "Confirming session creation..."}
+{"i": 4547, "en": "Conflict resolution instructions"}
+{"i": 4548, "en": "Confused"}
+{"i": 4549, "en": "Conn"}
+{"i": 4550, "en": "Connect AI agents to 1000+ apps with managed authentication and tool-calling."}
+{"i": 4551, "en": "Connect AI agents to Azure cloud services and resources."}
+{"i": 4552, "en": "Connect AI assistants to GitHub - manage repos, issues, PRs, and workflows through natural language."}
+{"i": 4553, "en": "Connect AI coding agents to Anima Playground, Figma, and your design system."}
+{"i": 4554, "en": "Connect Copilot to external tools, APIs, and data with MCP servers."}
+{"i": 4555, "en": "Connect Easyship to compare rates, create shipments, buy labels, and track packages globally."}
+{"i": 4556, "en": "Connect Google Drive, then try again."}
+{"i": 4557, "en": "Connect a host to continue"}
+{"i": 4558, "en": "Connect a repository to search issues and pull requests"}
+{"i": 4559, "en": "Connect a source"}
+{"i": 4560, "en": "Connect and manage environments for agent sessions."}
+{"i": 4561, "en": "Connect and manage environments where Copilot can run agent sessions."}
+{"i": 4562, "en": "Connect apps"}
+{"i": 4563, "en": "Connect services like Microsoft 365, Slack, or Atlassian below, and I can pull answers from your email, meetings, chats, and files."}
+{"i": 4564, "en": "Connect to Atlassian Jira, Confluence, and Compass to search, create, and manage your work."}
+{"i": 4565, "en": "Connect to GitHub"}
+{"i": 4566, "en": "Connect to GitHub to load current results."}
+{"i": 4567, "en": "Connect to an existing Agent Host Protocol WebSocket endpoint."}
+{"i": 4568, "en": "Connect to load the text comparison."}
+{"i": 4569, "en": "Connect to load this view."}
+{"i": 4570, "en": "Connect to the internet to load this detail."}
+{"i": 4571, "en": "Connect to use this environment for agent sessions."}
+{"i": 4572, "en": "Connect to your data expert in Microsoft Fabric."}
+{"i": 4573, "en": "Connect your "}
+{"i": 4574, "en": "Connect your enterprise account to access repositories on ghe.com."}
+{"i": 4575, "en": "Connect your first environment to run agent sessions on a remote machine."}
+{"i": 4576, "en": "Connect your self-hosted server to access repositories and issues. Copilot requires a GitHub.com or Enterprise Cloud account."}
+{"i": 4577, "en": "Connect your work"}
+{"i": 4578, "en": "ConnectMachine"}
+{"i": 4579, "en": "Connected accounts"}
+{"i": 4580, "en": "Connected to "}
+{"i": 4581, "en": "Connected to your GitHub account"}
+{"i": 4582, "en": "Connected to your GitHub account."}
+{"i": 4583, "en": "Connecting to environment"}
+{"i": 4584, "en": "Connecting to the remote session in the cloud..."}
+{"i": 4585, "en": "Connection Lost"}
+{"i": 4586, "en": "Connection error"}
+{"i": 4587, "en": "Connection in progress"}
+{"i": 4588, "en": "Connection log"}
+{"i": 4589, "en": "Connection lost. Check the account list after reconnecting."}
+{"i": 4590, "en": "Connection lost. Reconnect before opening this canvas."}
+{"i": 4591, "en": "Connection lost. The proposal decision is unconfirmed. Refresh and inspect history."}
+{"i": 4592, "en": "Connection needs attention"}
+{"i": 4593, "en": "Connection restored."}
+{"i": 4594, "en": "Connection settings are already being saved."}
+{"i": 4595, "en": "Connection testing is unavailable."}
+{"i": 4596, "en": "Connection unavailable. No decision was sent. Reconnect and refresh."}
+{"i": 4597, "en": "Connection unavailable. Reconnect and refresh history."}
+{"i": 4598, "en": "Connection unavailable. Reconnect and refresh proposals."}
+{"i": 4599, "en": "Connection unavailable. Reconnect and refresh the factory."}
+{"i": 4600, "en": "Connection unavailable. Reconnect and refresh the proposal."}
+{"i": 4601, "en": "Connection unavailable. Reconnect and refresh."}
+{"i": 4602, "en": "Connection unavailable. Reconnect to load group runs."}
+{"i": 4603, "en": "Connection unavailable. Refresh to reconcile saved changes before retrying."}
+{"i": 4604, "en": "ConnectionStore"}
+{"i": 4605, "en": "Connector configuration wasn’t found"}
+{"i": 4606, "en": "Connector setup is taking longer than expected. Try again to reopen your browser and finish connecting."}
+{"i": 4607, "en": "ConnectorsStore"}
+{"i": 4608, "en": "Connects"}
+{"i": 4609, "en": "Connects AI agents with CrowdStrike Falcon for security analysis and automation."}
+{"i": 4610, "en": "Cons"}
+{"i": 4611, "en": "Considered safe"}
+{"i": 4612, "en": "Consolas"}
+{"i": 4613, "en": "ConstSpec"}
+{"i": 4614, "en": "Construction"}
+{"i": 4615, "en": "Constructor"}
+{"i": 4616, "en": "Consumed"}
+{"i": 4617, "en": "Consumer"}
+{"i": 4618, "en": "Contact your admin to increase your limits."}
+{"i": 4619, "en": "Container"}
+{"i": 4620, "en": "Containerfile"}
+{"i": 4621, "en": "Content chars"}
+{"i": 4622, "en": "Content filter"}
+{"i": 4623, "en": "Content permissions couldn't be verified, so this tour isn't available."}
+{"i": 4624, "en": "Content size is capped to the first 1,000 messages per snapshot."}
+{"i": 4625, "en": "Context URL"}
+{"i": 4626, "en": "Context size in tokens"}
+{"i": 4627, "en": "Context usage breakdown"}
+{"i": 4628, "en": "Context usage not available yet."}
+{"i": 4629, "en": "Context uses normalized counters."}
+{"i": 4630, "en": "Context window"}
+{"i": 4631, "en": "ContextStream MCP Server"}
+{"i": 4632, "en": "ContextStream MCP server for code context, memory, search, and AI tools."}
+{"i": 4633, "en": "Continuation"}
+{"i": 4634, "en": "Continue a session that was interrupted or failed."}
+{"i": 4635, "en": "Continue anyway"}
+{"i": 4636, "en": "Continue in a session"}
+{"i": 4637, "en": "Continue without git"}
+{"i": 4638, "en": "Control Plane"}
+{"i": 4639, "en": "Control sessions from another device"}
+{"i": 4640, "en": "Control the Unity Editor from MCP clients via a Unity bridge + local Python server."}
+{"i": 4641, "en": "Control the Unity Editor through the local Unity bridge."}
+{"i": 4642, "en": "Control the app by voice"}
+{"i": 4643, "en": "Control the app with your voice."}
+{"i": 4644, "en": "Control what content is announced by a screen reader."}
+{"i": 4645, "en": "Control whether the app responds to keyboard shortcuts."}
+{"i": 4646, "en": "Control which notifications appear and how long they are displayed."}
+{"i": 4647, "en": "Controlled by the built-in Computer Use plugin."}
+{"i": 4648, "en": "Controls"}
+{"i": 4649, "en": "Controls on the screen"}
+{"i": 4650, "en": "Conversation"}
+{"i": 4651, "en": "Conversation compacted"}
+{"i": 4652, "en": "Conversation in a dedicated child"}
+{"i": 4653, "en": "Conversation is archived"}
+{"i": 4654, "en": "Conversation model"}
+{"i": 4655, "en": "Conversation not loaded"}
+{"i": 4656, "en": "Conversation sessions"}
+{"i": 4657, "en": "Conversation timeline"}
+{"i": 4658, "en": "ConversationStore"}
+{"i": 4659, "en": "Convert PDF, Word, Excel, images, and audio to Markdown."}
+{"i": 4660, "en": "Convert this distribution to WSL 2."}
+{"i": 4661, "en": "Convert to draft"}
+{"i": 4662, "en": "Convert to group"}
+{"i": 4663, "en": "ConvertWorker to "}
+{"i": 4664, "en": "CookingPot"}
+{"i": 4665, "en": "Coordinate work across sessions and repos — multi-repo changes, cross-repo research, stacked PRs, or parallel workstreams. Accepts a message after the command."}
+{"i": 4666, "en": "Coordinates the work across multiple sessions and repositories by spawning and steering child sessions."}
+{"i": 4667, "en": "Copied WebView diagnostics to clipboard."}
+{"i": 4668, "en": "Copied commit hash to clipboard"}
+{"i": 4669, "en": "Copied commit link to clipboard"}
+{"i": 4670, "en": "Copied gist URL to clipboard."}
+{"i": 4671, "en": "Copied platform data diagnostics to clipboard"}
+{"i": 4672, "en": "Copied process diagnostics to clipboard."}
+{"i": 4673, "en": "Copied source for "}
+{"i": 4674, "en": "Copied the archive path"}
+{"i": 4675, "en": "Copied the branch name to your clipboard."}
+{"i": 4676, "en": "Copied the gist URL"}
+{"i": 4677, "en": "Copied the pull request URL to your clipboard."}
+{"i": 4678, "en": "Copied the session debug log to your clipboard."}
+{"i": 4679, "en": "Copied the session path to your clipboard."}
+{"i": 4680, "en": "Copied this session's prompt handoff diagnostics to your clipboard."}
+{"i": 4681, "en": "Copied to your clipboard."}
+{"i": 4682, "en": "Copies the current session debug log JSON to your clipboard."}
+{"i": 4683, "en": "Copilot CLI didn't return a version. Sessions won't start until this is fixed."}
+{"i": 4684, "en": "Copilot CLI failed to start"}
+{"i": 4685, "en": "Copilot CLI is missing or not reachable, so sessions can't start."}
+{"i": 4686, "en": "Copilot CLI is not ready. Open the health check for troubleshooting details."}
+{"i": 4687, "en": "Copilot CLI not found"}
+{"i": 4688, "en": "Copilot CLI was not found"}
+{"i": 4689, "en": "Copilot Computer Use"}
+{"i": 4690, "en": "Copilot Connectors will appear here once they're available for your account."}
+{"i": 4691, "en": "Copilot account"}
+{"i": 4692, "en": "Copilot app"}
+{"i": 4693, "en": "Copilot app access needs to be enabled"}
+{"i": 4694, "en": "Copilot asks before running tools in this repository until you trust it."}
+{"i": 4695, "en": "Copilot can choose it when a task matches the description."}
+{"i": 4696, "en": "Copilot couldn't confirm the exact version of this Skill, so nothing was changed. Try again."}
+{"i": 4697, "en": "Copilot couldn't load file-backed instructions. "}
+{"i": 4698, "en": "Copilot couldn't respond because MCP servers, tools, and instructions are using too much context. Run /context to review context usage and disable anything you don't need."}
+{"i": 4699, "en": "Copilot couldn't respond because the response was blocked by content filtering. Try rephrasing your request and sending it again."}
+{"i": 4700, "en": "Copilot couldn't show this Skill's SKILL.md, so nothing was changed. Try again."}
+{"i": 4701, "en": "Copilot debug commands are available on window.copilotDebug:"}
+{"i": 4702, "en": "Copilot denied the request, so only exact names work."}
+{"i": 4703, "en": "Copilot didn't add this Skill. Nothing was changed."}
+{"i": 4704, "en": "Copilot didn't remove this Skill. It's unchanged."}
+{"i": 4705, "en": "Copilot didn't say whether this finished. Check Installed before trying again."}
+{"i": 4706, "en": "Copilot is creating the issue session and loading issue context."}
+{"i": 4707, "en": "Copilot models are available again."}
+{"i": 4708, "en": "Copilot models couldn't be loaded. Try again."}
+{"i": 4709, "en": "Copilot returned an invalid widget. Try again."}
+{"i": 4710, "en": "Copilot returned filters that could not be safely applied. Try rephrasing."}
+{"i": 4711, "en": "Copilot session started"}
+{"i": 4712, "en": "Copilot sessions are unavailable. Open the health check and retry."}
+{"i": 4713, "en": "Copilot usage is limited, so only exact names work."}
+{"i": 4714, "en": "Copilot usage unavailable"}
+{"i": 4715, "en": "CopilotProjects"}
+{"i": 4716, "en": "Copy "}
+{"i": 4717, "en": "Copy Markdown"}
+{"i": 4718, "en": "Copy PR description scroll logs"}
+{"i": 4719, "en": "Copy all"}
+{"i": 4720, "en": "Copy all config values as JSON"}
+{"i": 4721, "en": "Copy all records"}
+{"i": 4722, "en": "Copy all summaries"}
+{"i": 4723, "en": "Copy assistant message"}
+{"i": 4724, "en": "Copy base URL"}
+{"i": 4725, "en": "Copy branch"}
+{"i": 4726, "en": "Copy code"}
+{"i": 4727, "en": "Copy commit hash"}
+{"i": 4728, "en": "Copy details"}
+{"i": 4729, "en": "Copy file path"}
+{"i": 4730, "en": "Copy from session"}
+{"i": 4731, "en": "Copy full record"}
+{"i": 4732, "en": "Copy local probes for PR description editing, media uploads, and scroll jumps."}
+{"i": 4733, "en": "Copy local terminal, WebGL, and app responsiveness probes as JSON."}
+{"i": 4734, "en": "Copy markdown contents"}
+{"i": 4735, "en": "Copy option"}
+{"i": 4736, "en": "Copy page URL"}
+{"i": 4737, "en": "Copy path for archive"}
+{"i": 4738, "en": "Copy path, Copilot CLI"}
+{"i": 4739, "en": "Copy path, Git"}
+{"i": 4740, "en": "Copy path, GitHub CLI"}
+{"i": 4741, "en": "Copy path, database file"}
+{"i": 4742, "en": "Copy path, executable"}
+{"i": 4743, "en": "Copy path, log file"}
+{"i": 4744, "en": "Copy path, pre-repair recovery backup"}
+{"i": 4745, "en": "Copy path, repos root"}
+{"i": 4746, "en": "Copy path, runtime log"}
+{"i": 4747, "en": "Copy paths"}
+{"i": 4748, "en": "Copy prompt handoff diagnostics"}
+{"i": 4749, "en": "Copy relative path"}
+{"i": 4750, "en": "Copy response"}
+{"i": 4751, "en": "Copy run ID"}
+{"i": 4752, "en": "Copy selection"}
+{"i": 4753, "en": "Copy session health error"}
+{"i": 4754, "en": "Copy session link"}
+{"i": 4755, "en": "Copy skill path"}
+{"i": 4756, "en": "Copy source"}
+{"i": 4757, "en": "Copy step timings for recent Spaces widget builds as JSON."}
+{"i": 4758, "en": "Copy summary"}
+{"i": 4759, "en": "Copy task completion error"}
+{"i": 4760, "en": "Copy task completion summary"}
+{"i": 4761, "en": "Copy terminal freeze traces"}
+{"i": 4762, "en": "Copy the full saved debug log archive path."}
+{"i": 4763, "en": "Copy the reviewed files to the selected destination without replacing existing files."}
+{"i": 4764, "en": "Copy the reviewed or installed location."}
+{"i": 4765, "en": "Copy the selected transcript text to the clipboard."}
+{"i": 4766, "en": "Copy the session's branch, pull request URL or ID."}
+{"i": 4767, "en": "Copy the session's debug log JSON to your clipboard."}
+{"i": 4768, "en": "Copy this session's composer and transcript handoff trace without prompt text."}
+{"i": 4769, "en": "Copy user message"}
+{"i": 4770, "en": "Copy version, AHP client protocol"}
+{"i": 4771, "en": "Copy version, copilotd"}
+{"i": 4772, "en": "Copy virtualization traces"}
+{"i": 4773, "en": "Copy widget creation logs"}
+{"i": 4774, "en": "Copying"}
+{"i": 4775, "en": "Copying code to clipboard..."}
+{"i": 4776, "en": "Copying code to clipboard…"}
+{"i": 4777, "en": "Corner Radius"}
+{"i": 4778, "en": "Cost"}
+{"i": 4779, "en": "Could not acknowledge renderer crash notification"}
+{"i": 4780, "en": "Could not attach images or videos"}
+{"i": 4781, "en": "Could not build this widget. Try again."}
+{"i": 4782, "en": "Could not cancel widget authoring:"}
+{"i": 4783, "en": "Could not check Computer Use permissions."}
+{"i": 4784, "en": "Could not check authorization"}
+{"i": 4785, "en": "Could not check pull request contribution"}
+{"i": 4786, "en": "Could not check renderer recovery"}
+{"i": 4787, "en": "Could not clear reusable worktree"}
+{"i": 4788, "en": "Could not confirm required-plugin retry"}
+{"i": 4789, "en": "Could not confirm the repository configuration change. Check your connection and review the configuration before trying again."}
+{"i": 4790, "en": "Could not copy"}
+{"i": 4791, "en": "Could not copy WebView diagnostics to clipboard."}
+{"i": 4792, "en": "Could not copy error to clipboard."}
+{"i": 4793, "en": "Could not copy path"}
+{"i": 4794, "en": "Could not copy process diagnostics to clipboard."}
+{"i": 4795, "en": "Could not copy source for "}
+{"i": 4796, "en": "Could not copy the location. Select and copy the path instead."}
+{"i": 4797, "en": "Could not create a 2D context for a dot texture"}
+{"i": 4798, "en": "Could not create a 2D context for a star texture"}
+{"i": 4799, "en": "Could not create a 2D context for an icon texture"}
+{"i": 4800, "en": "Could not create project"}
+{"i": 4801, "en": "Could not create repository configuration"}
+{"i": 4802, "en": "Could not create the annotated screenshot."}
+{"i": 4803, "en": "Could not delete the voice model"}
+{"i": 4804, "en": "Could not determine home directory"}
+{"i": 4805, "en": "Could not disable reusable worktree"}
+{"i": 4806, "en": "Could not discard local change"}
+{"i": 4807, "en": "Could not dismiss the renderer crash"}
+{"i": 4808, "en": "Could not edit these filters. Try again."}
+{"i": 4809, "en": "Could not enable reusable worktree"}
+{"i": 4810, "en": "Could not load agent inbox source"}
+{"i": 4811, "en": "Could not load branches"}
+{"i": 4812, "en": "Could not load choices. Type a value instead."}
+{"i": 4813, "en": "Could not load published outputs"}
+{"i": 4814, "en": "Could not load reusable worktree settings."}
+{"i": 4815, "en": "Could not load this preview. Clear the preview and try again."}
+{"i": 4816, "en": "Could not load this widget. Try again later."}
+{"i": 4817, "en": "Could not load widget options. Try again."}
+{"i": 4818, "en": "Could not manage plugins"}
+{"i": 4819, "en": "Could not move keyboard focus to the canvas."}
+{"i": 4820, "en": "Could not open a terminal to run the command."}
+{"i": 4821, "en": "Could not open in browser"}
+{"i": 4822, "en": "Could not open preferences"}
+{"i": 4823, "en": "Could not open repository"}
+{"i": 4824, "en": "Could not open terminal"}
+{"i": 4825, "en": "Could not open the artifact in Files."}
+{"i": 4826, "en": "Could not open the file picker."}
+{"i": 4827, "en": "Could not open the folder picker."}
+{"i": 4828, "en": "Could not parse "}
+{"i": 4829, "en": "Could not queue project creation"}
+{"i": 4830, "en": "Could not reach Copilot, so only exact names work."}

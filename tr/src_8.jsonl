@@ -1,0 +1,1607 @@
+{"i": 11271, "en": "Unresponsive"}
+{"i": 11272, "en": "Unsafe URL"}
+{"i": 11273, "en": "Unscopeable"}
+{"i": 11274, "en": "Unshared browser tab"}
+{"i": 11275, "en": "Unstructured Transform"}
+{"i": 11276, "en": "Unsupported protocol. Only HTTPS is supported when authenticating with GitHub Enterprise Cloud."}
+{"i": 11277, "en": "Untitled action"}
+{"i": 11278, "en": "Untitled commit"}
+{"i": 11279, "en": "Untitled document"}
+{"i": 11280, "en": "Untitled note"}
+{"i": 11281, "en": "Untitled presentation"}
+{"i": 11282, "en": "Untitled spreadsheet"}
+{"i": 11283, "en": "Untracked app-owned roots"}
+{"i": 11284, "en": "Untracked roots"}
+{"i": 11285, "en": "Unverified"}
+{"i": 11286, "en": "Up and Down"}
+{"i": 11287, "en": "Up-to-date code docs for any prompt"}
+{"i": 11288, "en": "Update all"}
+{"i": 11289, "en": "Update an artifact previously attached to the linked issue."}
+{"i": 11290, "en": "Update app authorization"}
+{"i": 11291, "en": "Update assignees"}
+{"i": 11292, "en": "Update authorization for the GitHub account that can access this repository."}
+{"i": 11293, "en": "Update authorization to use connectors"}
+{"i": 11294, "en": "Update authorization, Not yet supported"}
+{"i": 11295, "en": "Update body"}
+{"i": 11296, "en": "Update deferred until a compatible release is available. Your data has not been changed."}
+{"i": 11297, "en": "Update in progress."}
+{"i": 11298, "en": "Update issue artifact prompt"}
+{"i": 11299, "en": "Update labels"}
+{"i": 11300, "en": "Update message"}
+{"i": 11301, "en": "Update or generate documentation from the source."}
+{"i": 11302, "en": "Update plugin"}
+{"i": 11303, "en": "Update postponed"}
+{"i": 11304, "en": "Update priority"}
+{"i": 11305, "en": "Update queued message"}
+{"i": 11306, "en": "Update required by enterprise policy"}
+{"i": 11307, "en": "Update slides"}
+{"i": 11308, "en": "Update spreadsheet"}
+{"i": 11309, "en": "Update still in progress"}
+{"i": 11310, "en": "Update the changelog"}
+{"i": 11311, "en": "Update with merge commit"}
+{"i": 11312, "en": "Update with rebase"}
+{"i": 11313, "en": "Updated "}
+{"i": 11314, "en": "Updated in the last month"}
+{"i": 11315, "en": "Updated memory for"}
+{"i": 11316, "en": "Updated scheduled task"}
+{"i": 11317, "en": "Updated todo list"}
+{"i": 11318, "en": "Updates an artifact previously attached to the linked GitHub issue."}
+{"i": 11319, "en": "Updates this session's branch against its base — rebasing or merging as needed."}
+{"i": 11320, "en": "Updating all…"}
+{"i": 11321, "en": "Updating filters..."}
+{"i": 11322, "en": "Updating priority... Please wait."}
+{"i": 11323, "en": "Updating priority… Please wait."}
+{"i": 11324, "en": "Updating priority… Session selection is unavailable."}
+{"i": 11325, "en": "Updating required plugins"}
+{"i": 11326, "en": "Updating scheduled task"}
+{"i": 11327, "en": "Updating the launch-at-login setting."}
+{"i": 11328, "en": "Updating todo list"}
+{"i": 11329, "en": "Updating widget"}
+{"i": 11330, "en": "Updating your widget..."}
+{"i": 11331, "en": "Upgrade Copilot"}
+{"i": 11332, "en": "Upgrade outdated dependencies and fix breaking changes."}
+{"i": 11333, "en": "Upgrade plan"}
+{"i": 11334, "en": "Upgrade to continue past the limit."}
+{"i": 11335, "en": "Upgrade to keep going."}
+{"i": 11336, "en": "Upgrade wins over every other approaching case."}
+{"i": 11337, "en": "Upgrade wins when no additional budget is covering usage."}
+{"i": 11338, "en": "Upgrade your Copilot plan for higher usage limits, premium models, AI reviews and more."}
+{"i": 11339, "en": "Upload file"}
+{"i": 11340, "en": "Upload the conversation from "}
+{"i": 11341, "en": "Upload the debug log archive as a secret gist."}
+{"i": 11342, "en": "Uploading debug logs…"}
+{"i": 11343, "en": "Uploading the file as an artifact failed."}
+{"i": 11344, "en": "Upstack"}
+{"i": 11345, "en": "Upstream tracking branch if set, or \"none\" when no upstream exists."}
+{"i": 11346, "en": "Usage and plan"}
+{"i": 11347, "en": "Usage and plan data require GitHub Copilot access. Subscribe to Copilot or connect a model provider to continue with your own models."}
+{"i": 11348, "en": "Usage and plan details are hidden while you share your screen."}
+{"i": 11349, "en": "Use "}
+{"i": 11350, "en": "Use \"/sandbox on\" or \"/sandbox off\"."}
+{"i": 11351, "en": "Use /remote off to disable."}
+{"i": 11352, "en": "Use 2,000 characters or fewer."}
+{"i": 11353, "en": "Use 200 characters or fewer."}
+{"i": 11354, "en": "Use Approve all"}
+{"i": 11355, "en": "Use Assisted"}
+{"i": 11356, "en": "Use GPU acceleration or the DOM renderer for terminals."}
+{"i": 11357, "en": "Use a custom branch prefix for this project."}
+{"i": 11358, "en": "Use a different account"}
+{"i": 11359, "en": "Use a fully-qualified GitHub Enterprise Server HTTPS hostname on port 443, with no path, query, or fragment."}
+{"i": 11360, "en": "Use a name without slashes."}
+{"i": 11361, "en": "Use admin bypass to merge without completing every required step."}
+{"i": 11362, "en": "Use an exact model name or ID, or run /model to pick one."}
+{"i": 11363, "en": "Use another signed-in GitHub account."}
+{"i": 11364, "en": "Use arrow keys to move this pencil annotation."}
+{"i": 11365, "en": "Use for cloud sessions without cloning locally."}
+{"i": 11366, "en": "Use manual, assisted, allow-all, or show."}
+{"i": 11367, "en": "Use on, off, or show."}
+{"i": 11368, "en": "Use or clone the repository on this host."}
+{"i": 11369, "en": "Use the agency harness and features."}
+{"i": 11370, "en": "Use the answers I chose in the form."}
+{"i": 11371, "en": "Use the default agent"}
+{"i": 11372, "en": "Use the exact model ID, or run /model to pick one."}
+{"i": 11373, "en": "Use the files I attached for this task."}
+{"i": 11374, "en": "Use the light or dark theme, or match the system."}
+{"i": 11375, "en": "Use the pull request's link instead."}
+{"i": 11376, "en": "Use the same key anywhere in the app."}
+{"i": 11377, "en": "Use the variant that matches your shell."}
+{"i": 11378, "en": "Use this MCP tool"}
+{"i": 11379, "en": "Use this folder"}
+{"i": 11380, "en": "Use this for non-GitHub repositories or private repos without app access."}
+{"i": 11381, "en": "Use your graphics card to draw the terminal. Turn it off if you see display problems."}
+{"i": 11382, "en": "Used"}
+{"i": 11383, "en": "Used "}
+{"i": 11384, "en": "Used by default on projects and sessions"}
+{"i": 11385, "en": "Used for interacting with GitHub."}
+{"i": 11386, "en": "Used for repository operations and worktree management."}
+{"i": 11387, "en": "User agent"}
+{"i": 11388, "en": "User config"}
+{"i": 11389, "en": "User extension"}
+{"i": 11390, "en": "User input"}
+{"i": 11391, "en": "User message"}
+{"i": 11392, "en": "User profile and settings"}
+{"i": 11393, "en": "User skipped:"}
+{"i": 11394, "en": "UserAccounts"}
+{"i": 11395, "en": "UserGroup"}
+{"i": 11396, "en": "UserGuest"}
+{"i": 11397, "en": "Using "}
+{"i": 11398, "en": "Using system binary"}
+{"i": 11399, "en": "Using the default agent"}
+{"i": 11400, "en": "Utility"}
+{"i": 11401, "en": "VHDL"}
+{"i": 11402, "en": "VOID IMPORT RETURNS DEFINE LOAD FILTER FOREACH ORDER CUBE DISTINCT COGROUP JOIN CROSS UNION SPLIT INTO IF OTHERWISE ALL AS BY USING INNER OUTER ONSCHEMA PARALLEL PARTITION GROUP AND OR NOT GENERATE FLATTEN ASC DESC IS STREAM THROUGH STORE MAPREDUCE SHIP CACHE INPUT OUTPUT STDERROR STDIN STDOUT LIMIT SAMPLE LEFT RIGHT FULL EQ GT LT GTE LTE NEQ MATCHES TRUE FALSE DUMP"}
+{"i": 11403, "en": "VOX"}
+{"i": 11404, "en": "Vaaya"}
+{"i": 11405, "en": "Vagrantfile"}
+{"i": 11406, "en": "Value out of range"}
+{"i": 11407, "en": "Values you enter here, including tokens, are saved in your MCP configuration file, like other MCP servers."}
+{"i": 11408, "en": "Vaporizer Turquoise"}
+{"i": 11409, "en": "VarSpec"}
+{"i": 11410, "en": "Vault"}
+{"i": 11411, "en": "Velocity Random"}
+{"i": 11412, "en": "Venomseven Nslookup"}
+{"i": 11413, "en": "Vercel Next Dev Tools"}
+{"i": 11414, "en": "Verify SSH host"}
+{"i": 11415, "en": "Verify this fingerprint with the host administrator before trusting it. Cancel the connection if it doesn't match."}
+{"i": 11416, "en": "Verilog"}
+{"i": 11417, "en": "Version error"}
+{"i": 11418, "en": "Version number out of range"}
+{"i": 11419, "en": "Version unavailable"}
+{"i": 11420, "en": "Version value out of range"}
+{"i": 11421, "en": "Versions used to connect to remote environments."}
+{"i": 11422, "en": "Very dissatisfied"}
+{"i": 11423, "en": "Very satisfied"}
+{"i": 11424, "en": "View PR"}
+{"i": 11425, "en": "View a plugin in your organization's catalog."}
+{"i": 11426, "en": "View all"}
+{"i": 11427, "en": "View all commits on GitHub"}
+{"i": 11428, "en": "View as platform"}
+{"i": 11429, "en": "View as role"}
+{"i": 11430, "en": "View documentation"}
+{"i": 11431, "en": "View documentation. Opens in a new browser tab."}
+{"i": 11432, "en": "View in Customize"}
+{"i": 11433, "en": "View in Issues"}
+{"i": 11434, "en": "View in Pull requests"}
+{"i": 11435, "en": "View issue"}
+{"i": 11436, "en": "View issue on GitHub"}
+{"i": 11437, "en": "View keyboard shortcuts"}
+{"i": 11438, "en": "View limit reached"}
+{"i": 11439, "en": "View mode"}
+{"i": 11440, "en": "View on GitHub..."}
+{"i": 11441, "en": "View only — the rendered document is out of sync with the editor model."}
+{"i": 11442, "en": "View open pull request details"}
+{"i": 11443, "en": "View options"}
+{"i": 11444, "en": "View plugin details"}
+{"i": 11445, "en": "View policy instructions"}
+{"i": 11446, "en": "View policy instructions. Opens in a new browser tab."}
+{"i": 11447, "en": "View result JSON"}
+{"i": 11448, "en": "View run"}
+{"i": 11449, "en": "View session activity from another device"}
+{"i": 11450, "en": "View session history and activity chronicle."}
+{"i": 11451, "en": "View technical details"}
+{"i": 11452, "en": "View the latest release to download and install the update"}
+{"i": 11453, "en": "View usage and plan…"}
+{"i": 11454, "en": "Viewport"}
+{"i": 11455, "en": "Viewport failed to stabilize"}
+{"i": 11456, "en": "Views"}
+{"i": 11457, "en": "Virtual memory"}
+{"i": 11458, "en": "Virtualization traces copied"}
+{"i": 11459, "en": "Visibility abstract final static"}
+{"i": 11460, "en": "Visible automations"}
+{"i": 11461, "en": "Visible local browser automation in signed-in Chromium, with optional policy and audit."}
+{"i": 11462, "en": "Visible rows"}
+{"i": 11463, "en": "Visible to"}
+{"i": 11464, "en": "VisuallyHidden"}
+{"i": 11465, "en": "Voice asks before risky actions like merge or delete. Send waits 1.5 seconds. Press Esc to cancel."}
+{"i": 11466, "en": "Voice can only allow once."}
+{"i": 11467, "en": "Voice cannot press this kind of control."}
+{"i": 11468, "en": "Voice commands, newest first"}
+{"i": 11469, "en": "Voice control"}
+{"i": 11470, "en": "Voice control intro"}
+{"i": 11471, "en": "Voice control is not turned on."}
+{"i": 11472, "en": "Voice control needs a speech model."}
+{"i": 11473, "en": "Voice control needs a speech model. Download it to try."}
+{"i": 11474, "en": "Voice control needs a speech model. It runs on this computer."}
+{"i": 11475, "en": "Voice control needs setup. Close this to set it up."}
+{"i": 11476, "en": "Voice control needs the desktop app window."}
+{"i": 11477, "en": "Voice control readiness"}
+{"i": 11478, "en": "Voice could not finish that."}
+{"i": 11479, "en": "Voice dictation could not initialize the microphone."}
+{"i": 11480, "en": "Voice dictation could not open the selected microphone. Try System default instead."}
+{"i": 11481, "en": "Voice dictation could not process the live audio stream."}
+{"i": 11482, "en": "Voice dictation couldn't access the transcription model catalog. If you're using a managed work computer, your organization's network or security settings may restrict this connection. Contact your internal IT or security team, then try again."}
+{"i": 11483, "en": "Voice dictation couldn't access transcription models"}
+{"i": 11484, "en": "Voice dictation couldn't be loaded"}
+{"i": 11485, "en": "Voice dictation is listening"}
+{"i": 11486, "en": "Voice dictation is starting"}
+{"i": 11487, "en": "Voice dictation isn't supported on this platform. It runs on Apple silicon Macs, Windows, and Linux."}
+{"i": 11488, "en": "Voice dictation needs microphone access in the desktop app window."}
+{"i": 11489, "en": "Voice dictation will use the system default microphone."}
+{"i": 11490, "en": "Voice isn't available in this build."}
+{"i": 11491, "en": "Voice mode could not initialize the microphone."}
+{"i": 11492, "en": "Voice mode could not process the live audio stream."}
+{"i": 11493, "en": "Voice mode could not start"}
+{"i": 11494, "en": "Voice mode is busy"}
+{"i": 11495, "en": "Voice mode needs a local transcription model. Download one in Settings → Voice mode, then try again."}
+{"i": 11496, "en": "Voice mode needs microphone access in the desktop app window."}
+{"i": 11497, "en": "Voice model"}
+{"i": 11498, "en": "Voice model deletion failed."}
+{"i": 11499, "en": "Voice model download failed"}
+{"i": 11500, "en": "Voice model downloads are temporarily rate limited."}
+{"i": 11501, "en": "Voice models are temporarily unavailable"}
+{"i": 11502, "en": "Voice models are temporarily unavailable. Restart GitHub App and try again."}
+{"i": 11503, "en": "Vote on this memory"}
+{"i": 11504, "en": "Vue"}
+{"i": 11505, "en": "WS Receive"}
+{"i": 11506, "en": "WS Send"}
+{"i": 11507, "en": "WSL 1 not supported"}
+{"i": 11508, "en": "WSL Git authentication required"}
+{"i": 11509, "en": "WSL connection cancelled."}
+{"i": 11510, "en": "WSL isn't installed. Install WSL to make distributions available here."}
+{"i": 11511, "en": "WSL version"}
+{"i": 11512, "en": "WScript"}
+{"i": 11513, "en": "Wait"}
+{"i": 11514, "en": "Wait for Computer Use status to finish loading before using these controls."}
+{"i": 11515, "en": "Wait for Computer Use to finish disabling before using these controls."}
+{"i": 11516, "en": "Wait for Computer Use to finish enabling before using these controls."}
+{"i": 11517, "en": "Wait for Copilot to finish editing."}
+{"i": 11518, "en": "Wait for Copilot to finish."}
+{"i": 11519, "en": "Wait for GitHub Copilot to reconnect, then try again."}
+{"i": 11520, "en": "Wait for WebView diagnostics to load"}
+{"i": 11521, "en": "Wait for attachments to finish processing"}
+{"i": 11522, "en": "Wait for host registration to finish before testing."}
+{"i": 11523, "en": "Wait for installation to finish."}
+{"i": 11524, "en": "Wait for models to finish loading, then try again."}
+{"i": 11525, "en": "Wait for platform data diagnostics to load."}
+{"i": 11526, "en": "Wait for plugin changes to finish before opening this canvas."}
+{"i": 11527, "en": "Wait for plugin changes to finish."}
+{"i": 11528, "en": "Wait for plugins to load."}
+{"i": 11529, "en": "Wait for project setup to finish, then try again."}
+{"i": 11530, "en": "Wait for the app to reconnect before opening this canvas."}
+{"i": 11531, "en": "Wait for the app to reconnect, then refresh the canvas inspector."}
+{"i": 11532, "en": "Wait for the canvas to finish opening."}
+{"i": 11533, "en": "Wait for the canvas to finish reloading."}
+{"i": 11534, "en": "Wait for the check to finish"}
+{"i": 11535, "en": "Wait for the connection test to finish before saving."}
+{"i": 11536, "en": "Wait for the current action to finish"}
+{"i": 11537, "en": "Wait for the current automation update to finish."}
+{"i": 11538, "en": "Wait for the current connection to finish"}
+{"i": 11539, "en": "Wait for the current extension request to finish."}
+{"i": 11540, "en": "Wait for the current removal to finish"}
+{"i": 11541, "en": "Wait for the current request to finish before creating another pull request."}
+{"i": 11542, "en": "Wait for the current response to finish"}
+{"i": 11543, "en": "Wait for the current response to finish."}
+{"i": 11544, "en": "Wait for the current run to finish before deploying Fleet."}
+{"i": 11545, "en": "Wait for the current side question to finish."}
+{"i": 11546, "en": "Wait for the destination check to finish."}
+{"i": 11547, "en": "Wait for the dismissal to finish."}
+{"i": 11548, "en": "Wait for the folder to load"}
+{"i": 11549, "en": "Wait for the marketplace list to load."}
+{"i": 11550, "en": "Wait for the search to finish."}
+{"i": 11551, "en": "Wait for the session execution location to finish loading before using /compact."}
+{"i": 11552, "en": "Wait for the session to finish starting, then try again."}
+{"i": 11553, "en": "Wait for the session to report its model."}
+{"i": 11554, "en": "Wait until the composer is available to remove this attachment"}
+{"i": 11555, "en": "Waited"}
+{"i": 11556, "en": "Waiting for "}
+{"i": 11557, "en": "Waiting for SSH authentication…"}
+{"i": 11558, "en": "Waiting for activity…"}
+{"i": 11559, "en": "Waiting for approval before checks can run."}
+{"i": 11560, "en": "Waiting for attachments to finish processing before sending the message."}
+{"i": 11561, "en": "Waiting for authorization…"}
+{"i": 11562, "en": "Waiting for connection"}
+{"i": 11563, "en": "Waiting for grouping access. Your changes are preserved."}
+{"i": 11564, "en": "Waiting for local registration. Check Mission Control in Settings."}
+{"i": 11565, "en": "Waiting for output…"}
+{"i": 11566, "en": "Waiting for run events"}
+{"i": 11567, "en": "Waiting for shell output…"}
+{"i": 11568, "en": "Waiting for status to be reported."}
+{"i": 11569, "en": "Waiting for this phase to start."}
+{"i": 11570, "en": "Waiting on"}
+{"i": 11571, "en": "Waiting on you to review the plan"}
+{"i": 11572, "en": "Waits 1.5 seconds. Press Esc to cancel."}
+{"i": 11573, "en": "Waking"}
+{"i": 11574, "en": "Wall Offset"}
+{"i": 11575, "en": "Wallpaper"}
+{"i": 11576, "en": "Warm"}
+{"i": 11577, "en": "WashingMachine"}
+{"i": 11578, "en": "Wave"}
+{"i": 11579, "en": "We couldn't automatically create the GitHub issue. Open the prefilled issue on GitHub to submit your feedback."}
+{"i": 11580, "en": "We couldn't determine whether this reference is an issue or a pull request. Try again."}
+{"i": 11581, "en": "We couldn't load cloud automation tools."}
+{"i": 11582, "en": "We couldn't load more activity. Please try again."}
+{"i": 11583, "en": "We couldn't load the changed files. Please try again."}
+{"i": 11584, "en": "We couldn't load the license notices."}
+{"i": 11585, "en": "We couldn't load this issue. Please try again."}
+{"i": 11586, "en": "We couldn't load this pull request. Please try again."}
+{"i": 11587, "en": "We couldn't load your automations."}
+{"i": 11588, "en": "We couldn't reconnect to your session."}
+{"i": 11589, "en": "We couldn't run the Copilot health check. Sessions won't start until this is resolved."}
+{"i": 11590, "en": "We couldn’t determine every environment for this project. Retry before choosing where to open"}
+{"i": 11591, "en": "We read every piece of feedback, and your input helps improve the product."}
+{"i": 11592, "en": "We'll load your inbox once the app reconnects."}
+{"i": 11593, "en": "We're trying to reconnect automatically."}
+{"i": 11594, "en": "Web Design Guidelines"}
+{"i": 11595, "en": "Web IDL"}
+{"i": 11596, "en": "Web scraping MCP server — scrape, extract structured data, screenshot any site with anti-bot bypass."}
+{"i": 11597, "en": "WebAssembly"}
+{"i": 11598, "en": "WebSocket and store activity"}
+{"i": 11599, "en": "WebSocket logging changes persist in localStorage and apply immediately."}
+{"i": 11600, "en": "WebSocket received"}
+{"i": 11601, "en": "WebSocket sent"}
+{"i": 11602, "en": "WebSocket transport rejected remote file completions."}
+{"i": 11603, "en": "WebSocket transport rejected the MCP App RPC."}
+{"i": 11604, "en": "WebSocket transport rejected the resource read."}
+{"i": 11605, "en": "WebView"}
+{"i": 11606, "en": "WebView diagnostics"}
+{"i": 11607, "en": "WebView health summary"}
+{"i": 11608, "en": "Webflow"}
+{"i": 11609, "en": "Webhook"}
+{"i": 11610, "en": "Website"}
+{"i": 11611, "en": "Wed"}
+{"i": 11612, "en": "Weekly limits"}
+{"i": 11613, "en": "Weighing options? Ask for a comparison to help you decide."}
+{"i": 11614, "en": "What are the most common causes of memory leaks in long-running applications? Explain how to detect them using built-in profiling tools and how to fix each type. Use language-agnostic concepts first, then give examples."}
+{"i": 11615, "en": "What causes memory leaks in long-running apps and how do I find them?"}
+{"i": 11616, "en": "What changed?"}
+{"i": 11617, "en": "What could "}
+{"i": 11618, "en": "What do you find most valuable?"}
+{"i": 11619, "en": "What do you want to work on?"}
+{"i": 11620, "en": "What feedback would you like to share?"}
+{"i": 11621, "en": "What is missing or could be improved?"}
+{"i": 11622, "en": "What should this session work on?"}
+{"i": 11623, "en": "What the fast path found"}
+{"i": 11624, "en": "What was time spent on?"}
+{"i": 11625, "en": "What would make this app better for you..."}
+{"i": 11626, "en": "What would you like to work on?"}
+{"i": 11627, "en": "When "}
+{"i": 11628, "en": "When your branch has diverged, incoming changes are merged in with a merge commit."}
+{"i": 11629, "en": "When your branch has diverged, your local commits are replayed on top of incoming changes."}
+{"i": 11630, "en": "Where"}
+{"i": 11631, "en": "Where to work"}
+{"i": 11632, "en": "Whether there are commits not pushed to the upstream tracking branch."}
+{"i": 11633, "en": "Whether there are uncommitted changes in the workspace."}
+{"i": 11634, "en": "WhileDragging"}
+{"i": 11635, "en": "Why"}
+{"i": 11636, "en": "Why did"}
+{"i": 11637, "en": "Why it helps"}
+{"i": 11638, "en": "Widget creation logs are available in the Copilot desktop app."}
+{"i": 11639, "en": "Widget creation logs copied"}
+{"i": 11640, "en": "Widget decorations can only have zero-length ranges"}
+{"i": 11641, "en": "Widget inbox prompt"}
+{"i": 11642, "en": "Widget preview"}
+{"i": 11643, "en": "Widget slots / canvases"}
+{"i": 11644, "en": "WidgetAfter"}
+{"i": 11645, "en": "WidgetBefore"}
+{"i": 11646, "en": "WidgetRange"}
+{"i": 11647, "en": "Will start failed jobs shortly."}
+{"i": 11648, "en": "Will start this job shortly."}
+{"i": 11649, "en": "Will stop this run shortly."}
+{"i": 11650, "en": "Windows ML"}
+{"i": 11651, "en": "Windows long-path risk"}
+{"i": 11652, "en": "Windows path"}
+{"i": 11653, "en": "Wire API"}
+{"i": 11654, "en": "Wix"}
+{"i": 11655, "en": "Won’t ask again for memory updates"}
+{"i": 11656, "en": "Won’t ask again for the"}
+{"i": 11657, "en": "Won’t ask again for this exact command"}
+{"i": 11658, "en": "Won’t ask again for workflow approval"}
+{"i": 11659, "en": "Won’t ask again to "}
+{"i": 11660, "en": "Won’t ask again to write files in this run"}
+{"i": 11661, "en": "Wopee"}
+{"i": 11662, "en": "Work directly in this folder for this session"}
+{"i": 11663, "en": "Work in the existing checkout"}
+{"i": 11664, "en": "Work with Chroma vector databases and collections."}
+{"i": 11665, "en": "Work with your documents, research, or code. Any folder works."}
+{"i": 11666, "en": "Work, school or personal account"}
+{"i": 11667, "en": "Worker "}
+{"i": 11668, "en": "Workflow approved and waiting to start."}
+{"i": 11669, "en": "Workflow debug command requires a non-empty workflow id."}
+{"i": 11670, "en": "Workflow management failed"}
+{"i": 11671, "en": "Workflow needs approval"}
+{"i": 11672, "en": "Workflow phases"}
+{"i": 11673, "en": "Workflow run cancelled."}
+{"i": 11674, "en": "Workflow run failed"}
+{"i": 11675, "en": "Workflow run paused."}
+{"i": 11676, "en": "Workflow run timeline"}
+{"i": 11677, "en": "Workflow runs ready to resume"}
+{"i": 11678, "en": "WorkflowStore"}
+{"i": 11679, "en": "Workflows approved"}
+{"i": 11680, "en": "Workflows need approval"}
+{"i": 11681, "en": "WorkflowsView"}
+{"i": 11682, "en": "Working on a fix…"}
+{"i": 11683, "en": "Working on delegated tasks"}
+{"i": 11684, "en": "Working on things! I’ll ping you."}
+{"i": 11685, "en": "Working on your request…"}
+{"i": 11686, "en": "Workspace / Plugin"}
+{"i": 11687, "en": "Workspace initialization has not failed."}
+{"i": 11688, "en": "Workspace retry timed out. Check the repository and try again."}
+{"i": 11689, "en": "Workspace summaries"}
+{"i": 11690, "en": "Workspace view"}
+{"i": 11691, "en": "Workspace view DOM"}
+{"i": 11692, "en": "WorkspaceStore"}
+{"i": 11693, "en": "Workspaces"}
+{"i": 11694, "en": "Workspaces and sessions"}
+{"i": 11695, "en": "Workstream"}
+{"i": 11696, "en": "Worktree location needs attention"}
+{"i": 11697, "en": "Worktree location, custom template"}
+{"i": 11698, "en": "Worktree ready"}
+{"i": 11699, "en": "Worktree setup failed"}
+{"i": 11700, "en": "Worth knowing"}
+{"i": 11701, "en": "Wrap lines"}
+{"i": 11702, "en": "Wrench"}
+{"i": 11703, "en": "Write"}
+{"i": 11704, "en": "Write a Python or bash script that watches a folder for new CSV files and automatically converts each one to a formatted JSON file in an output directory. Handle headers, special characters, and log each conversion."}
+{"i": 11705, "en": "Write a message to continue."}
+{"i": 11706, "en": "Write a production incident post-mortem template with action items."}
+{"i": 11707, "en": "Write a script that watches a folder and converts CSV files to JSON."}
+{"i": 11708, "en": "Write notes, plans, and live references..."}
+{"i": 11709, "en": "Write sheet values"}
+{"i": 11710, "en": "Write skill instructions..."}
+{"i": 11711, "en": "Write this artifact to a repo-relative path. Future edits will update the repo file and appear in git diffs."}
+{"i": 11712, "en": "Write this file"}
+{"i": 11713, "en": "Write to"}
+{"i": 11714, "en": "XID"}
+{"i": 11715, "en": "XLSX"}
+{"i": 11716, "en": "XQuery"}
+{"i": 11717, "en": "Xquik MCP Server"}
+{"i": 11718, "en": "Y Offset"}
+{"i": 11719, "en": "YYYY"}
+{"i": 11720, "en": "Yacas"}
+{"i": 11721, "en": "Yes, I agree to GitHub and Microsoft linking my survey responses with my Copilot usage data for research purposes. See the"}
+{"i": 11722, "en": "Yes, and don't ask again"}
+{"i": 11723, "en": "You appear to be offline. Please reconnect and try again."}
+{"i": 11724, "en": "You are now using additional usage credits. "}
+{"i": 11725, "en": "You can also try profiling your app using the"}
+{"i": 11726, "en": "You can continue with additional usage when the plan credits run out. "}
+{"i": 11727, "en": "You can continue without git, or initialize a git repository to enable branching, diffs, and pull requests."}
+{"i": 11728, "en": "You can have at most 50 terminals open."}
+{"i": 11729, "en": "You can only re-run workflow runs from the last month."}
+{"i": 11730, "en": "You can restore them anytime from settings."}
+{"i": 11731, "en": "You can still use the current folder."}
+{"i": 11732, "en": "You can try optimizing the renders to see if the performance problem still exists using the \"Ranked\" tab."}
+{"i": 11733, "en": "You cannot call instrumented handlers more than once"}
+{"i": 11734, "en": "You don't have permission to merge this pull request."}
+{"i": 11735, "en": "You don't need to keep this panel open for React Scan to record slowdowns"}
+{"i": 11736, "en": "You don’t have any "}
+{"i": 11737, "en": "You have no monthly limit on AI usage set by your organization. "}
+{"i": 11738, "en": "You must provide a non-empty routes array to createRouter"}
+{"i": 11739, "en": "You need a paid GitHub Copilot subscription to continue, or you can use your own API key or local model."}
+{"i": 11740, "en": "You need an active"}
+{"i": 11741, "en": "You should profile your app using the"}
+{"i": 11742, "en": "You should try optimizing the renders of:"}
+{"i": 11743, "en": "You should try to reproduce the slowdown while profiling your website with the"}
+{"i": 11744, "en": "You'll need to sign in again to use Copilot."}
+{"i": 11745, "en": "You'll review it before anything is installed."}
+{"i": 11746, "en": "You're also invited to join other early adopters to share tips, ideas, and what you're learning."}
+{"i": 11747, "en": "You've hit a limit."}
+{"i": 11748, "en": "You've used all of your AI credits. Additional budget is now covering extra usage."}
+{"i": 11749, "en": "You've used all of your AI credits. Contact your admin to increase your limits."}
+{"i": 11750, "en": "You've used all of your AI credits. Increase your budget to keep building."}
+{"i": 11751, "en": "You've used all of your AI credits. Manage your budget to keep building."}
+{"i": 11752, "en": "You've used all of your AI credits. Upgrade to keep going."}
+{"i": 11753, "en": "You've used all your credits"}
+{"i": 11754, "en": "Your API keys stay private and go straight to your provider."}
+{"i": 11755, "en": "Your GitHub address"}
+{"i": 11756, "en": "Your GitHub authorization has expired, sign in again to continue."}
+{"i": 11757, "en": "Your GitHub credential will be sent to this host without transport encryption. Only enable this for a local host you control."}
+{"i": 11758, "en": "Your Google Workspace administrator has blocked this app's Drive access. Ask them to allow access, then try again."}
+{"i": 11759, "en": "Your Library is empty"}
+{"i": 11760, "en": "Your WSL distribution and project files are kept."}
+{"i": 11761, "en": "Your account changed while loading this widget. Try again."}
+{"i": 11762, "en": "Your administrator needs to enable the "}
+{"i": 11763, "en": "Your edit is kept. Open this Agent's settings to try again."}
+{"i": 11764, "en": "Your existing files will not be deleted or overwritten."}
+{"i": 11765, "en": "Your feedback helps shape what we build next. You can send more anytime from the"}
+{"i": 11766, "en": "Your feedback will be used to diagnose and fix GitHub Copilot app issues. Feedback is visible to other GitHub staff."}
+{"i": 11767, "en": "Your feedback will be used to diagnose and fix GitHub Copilot app issues. Feedback is visible to other internal Microsoft users."}
+{"i": 11768, "en": "Your gists"}
+{"i": 11769, "en": "Your issue draft will be lost."}
+{"i": 11770, "en": "Your local automations are still available. Retry to load cloud groups."}
+{"i": 11771, "en": "Your merge permission couldn't be verified."}
+{"i": 11772, "en": "Your model provider rate limited this request."}
+{"i": 11773, "en": "Your newer draft was kept. Review it before sending."}
+{"i": 11774, "en": "Your organization doesn't allow this client version. Ask your administrator for an app release within the permitted version range. GitHub Copilot doesn't support automatic rollback. You can still read conversations and open Settings."}
+{"i": 11775, "en": "Your organization has turned off MCP servers in Copilot, so only built-in servers can run."}
+{"i": 11776, "en": "Your organization's MCP policy does not allow this connector to start."}
+{"i": 11777, "en": "Your profile"}
+{"i": 11778, "en": "Your section change is on the clipboard. Paste it into the full source."}
+{"i": 11779, "en": "Your skills"}
+{"i": 11780, "en": "Your space is empty"}
+{"i": 11781, "en": "Your unsaved priority changes will be lost."}
+{"i": 11782, "en": "Your unsaved skill changes will be lost."}
+{"i": 11783, "en": "Your widget will appear here once it is built."}
+{"i": 11784, "en": "You’ll need to reconnect this connector before you can use it in new sessions."}
+{"i": 11785, "en": "You’ll see them on the home page next time."}
+{"i": 11786, "en": "You’re all caught up. What’s next?"}
+{"i": 11787, "en": "ZIP archives"}
+{"i": 11788, "en": "ZIP file…"}
+{"i": 11789, "en": "Zapier"}
+{"i": 11790, "en": "Zapier MCP is a remote MCP server that gives your AI direct access to 8,000+ apps and 30,000+ actions—no complex API integrations required."}
+{"i": 11791, "en": "Zenbones Rosebones"}
+{"i": 11792, "en": "Zereight Gitlab"}
+{"i": 11793, "en": "Zhxo'red"}
+{"i": 11794, "en": "ZodArray"}
+{"i": 11795, "en": "ZodBoolean"}
+{"i": 11796, "en": "ZodCatch"}
+{"i": 11797, "en": "ZodCustom"}
+{"i": 11798, "en": "ZodDefault"}
+{"i": 11799, "en": "ZodEmail"}
+{"i": 11800, "en": "ZodEmoji"}
+{"i": 11801, "en": "ZodEnum"}
+{"i": 11802, "en": "ZodIntersection"}
+{"i": 11803, "en": "ZodLiteral"}
+{"i": 11804, "en": "ZodNever"}
+{"i": 11805, "en": "ZodNullable"}
+{"i": 11806, "en": "ZodNumber"}
+{"i": 11807, "en": "ZodObject"}
+{"i": 11808, "en": "ZodOptional"}
+{"i": 11809, "en": "ZodPipe"}
+{"i": 11810, "en": "ZodPrefault"}
+{"i": 11811, "en": "ZodReadonly"}
+{"i": 11812, "en": "ZodString"}
+{"i": 11813, "en": "ZodTransform"}
+{"i": 11814, "en": "ZodType"}
+{"i": 11815, "en": "ZodUnion"}
+{"i": 11816, "en": "ZodUnknown"}
+{"i": 11817, "en": "Zscaler Zero Trust Exchange"}
+{"i": 11818, "en": "Zsh"}
+{"i": 11819, "en": "Zustand debug preferences persist in localStorage."}
+{"i": 11820, "en": "Zustand store console logging disabled."}
+{"i": 11821, "en": "` cannot be empty"}
+{"i": 11822, "en": "` finished async. Use `"}
+{"i": 11823, "en": "` for `options.listItemIndent`, expected `tab`, `one`, or `mixed`"}
+{"i": 11824, "en": "` for `options.quote`, expected `\"`, or `'`"}
+{"i": 11825, "en": "` for `options.ruleRepetition`, expected `3` or more"}
+{"i": 11826, "en": "` in a splice buffer of size `"}
+{"i": 11827, "en": "` instead"}
+{"i": 11828, "en": "` node"}
+{"i": 11829, "en": "` requires `path` to be set too"}
+{"i": 11830, "en": "` without `compiler`"}
+{"i": 11831, "en": "` without `parser`"}
+{"i": 11832, "en": "`, expected `'` or `\"`"}
+{"i": 11833, "en": "`extname` cannot contain multiple dots"}
+{"i": 11834, "en": "`extname` must start with `.`"}
+{"i": 11835, "en": "`useViewTransitionState` must be used within `react-router-dom`'s `RouterProvider`.  Did you accidentally import `RouterProvider` from `react-router`?"}
+{"i": 11836, "en": "a command's words matched, but the verb or the screen puts them in doubt"}
+{"i": 11837, "en": "a duplicate"}
+{"i": 11838, "en": "a listening session needs a verb in front of a name"}
+{"i": 11839, "en": "a name was found, but the sentence was about something else"}
+{"i": 11840, "en": "a pause"}
+{"i": 11841, "en": "a pick from the offer"}
+{"i": 11842, "en": "a pointing word"}
+{"i": 11843, "en": "a priority"}
+{"i": 11844, "en": "a prompt option's letter or number"}
+{"i": 11845, "en": "a review"}
+{"i": 11846, "en": "a yes or no to the prompt"}
+{"i": 11847, "en": "a yes or no, but no prompt in scope has an option for it"}
+{"i": 11848, "en": "a yes, but the prompt's only allowing options grant more than this request"}
+{"i": 11849, "en": "a, button"}
+{"i": 11850, "en": "abort analyze attach autoincrement conflict database detach exclusive fail glob ignore index indexed instead isnull notnull offset plan pragma query raise regexp reindex rename replace temp vacuum virtual"}
+{"i": 11851, "en": "about 1 hour"}
+{"i": 11852, "en": "about 1 month"}
+{"i": 11853, "en": "about 1 week"}
+{"i": 11854, "en": "about 1 year"}
+{"i": 11855, "en": "about version update check for updates build"}
+{"i": 11856, "en": "absolute -bottom-11 left-1/2 flex -translate-x-1/2 items-center gap-1 rounded-full bg-image-preview-control/70 p-1 text-image-preview-control"}
+{"i": 11857, "en": "absolute -left-5 top-0 bottom-0 w-5 cursor-default"}
+{"i": 11858, "en": "absolute -right-2 -bottom-2 size-4 cursor-nwse-resize rounded-small border-2 border-white shadow-floating-small"}
+{"i": 11859, "en": "absolute -right-2 top-0 z-10 flex h-full w-20 flex-col items-center py-4 pl-2 pr-4"}
+{"i": 11860, "en": "absolute -top-0.5 -right-0.5 size-2 rounded-full bg-accent-emphasis"}
+{"i": 11861, "en": "absolute inset-x-0 -bottom-1 flex border border-transparent"}
+{"i": 11862, "en": "absolute inset-x-0 -top-1 h-1"}
+{"i": 11863, "en": "absolute top-0 bottom-0 -left-3 w-3 cursor-default"}
+{"i": 11864, "en": "absolute top-1/2 -translate-y-1/2"}
+{"i": 11865, "en": "absolute top-1/2 right-2 -translate-y-1/2"}
+{"i": 11866, "en": "absolute top-16 left-1/2 -translate-x-1/2 z-50 rounded-medium border border-danger-muted bg-danger-muted px-4 py-2 text-body-ui text-default flex items-center gap-3"}
+{"i": 11867, "en": "absolute! right-0 top-1/2 -translate-y-1/2 z-20"}
+{"i": 11868, "en": "abstract actual aliased annotation by default deprecated doc final formal late license native optional sealed see serializable shared suppressWarnings tagged throws variable"}
+{"i": 11869, "en": "abstract as assert boolean break byte case catch char class const continue def default do double else enum extends final finally float for goto if implements import in instanceof int interface long native new package private protected public return short static strictfp super switch synchronized threadsafe throw throws trait transient try void volatile while"}
+{"i": 11870, "en": "abstract global Privacy readonly override"}
+{"i": 11871, "en": "abstracts alias assembly assert assign break case catch class continue dynamic else exists extends finally for function given if import in interface is let module new nonempty object of out outer package return satisfies super switch then this throw try value void while"}
+{"i": 11872, "en": "access this URL"}
+{"i": 11873, "en": "account login"}
+{"i": 11874, "en": "action bar"}
+{"i": 11875, "en": "actions bulk selection selected"}
+{"i": 11876, "en": "activity queued"}
+{"i": 11877, "en": "actual size"}
+{"i": 11878, "en": "add from URL"}
+{"i": 11879, "en": "add new direct remote host ahp url websocket"}
+{"i": 11880, "en": "add to panel"}
+{"i": 11881, "en": "added this to "}
+{"i": 11882, "en": "added this to a project"}
+{"i": 11883, "en": "added this to the "}
+{"i": 11884, "en": "added to"}
+{"i": 11885, "en": "added to merge queue"}
+{"i": 11886, "en": "added to project"}
+{"i": 11887, "en": "additional analysis instructions…"}
+{"i": 11888, "en": "additional budget cap aic ai credits overage entitlement pay as you go"}
+{"i": 11889, "en": "additional fixing instructions…"}
+{"i": 11890, "en": "additional instructions for the pull request…"}
+{"i": 11891, "en": "additional review instructions…"}
+{"i": 11892, "en": "address reviews"}
+{"i": 11893, "en": "agency mode ado azure devops"}
+{"i": 11894, "en": "agency mode ado azure devops pull requests microsoft internal emu account plugin marketplace extensions canvases install"}
+{"i": 11895, "en": "agent id"}
+{"i": 11896, "en": "agent instructions custom prompt rules guidance system"}
+{"i": 11897, "en": "agent memory preferences remember durable profile"}
+{"i": 11898, "en": "agent merge attribution reply review thread comment signature automatic byline"}
+{"i": 11899, "en": "agent merge instructions custom guidance review feedback push back ci failures conflicts lifecycle"}
+{"i": 11900, "en": "agent progress queued"}
+{"i": 11901, "en": "air conditioner"}
+{"i": 11902, "en": "air freshener"}
+{"i": 11903, "en": "alias declaration"}
+{"i": 11904, "en": "allow it"}
+{"i": 11905, "en": "allow it once"}
+{"i": 11906, "en": "allow that"}
+{"i": 11907, "en": "allow this"}
+{"i": 11908, "en": "almost 1 year"}
+{"i": 11909, "en": "amusement park"}
+{"i": 11910, "en": "and drag line numbers."}
+{"i": 11911, "en": "and or xor yield unset clone instanceof insteadof"}
+{"i": 11912, "en": "and then"}
+{"i": 11913, "en": "and then checking if the problem still exists."}
+{"i": 11914, "en": "animal rights"}
+{"i": 11915, "en": "announcements announce screen reader sessions quick chats reasoning tool calls code search reading creating editing files cli commands model agent activity"}
+{"i": 11916, "en": "another app instance already manages wsl distro"}
+{"i": 11917, "en": "anytype bitstring boolean char charstring default float hexstring integer objid octetstring universal verdicttype timer"}
+{"i": 11918, "en": "app permissions always allowed allow remove ask again approvals identifiers"}
+{"i": 11919, "en": "app.undo takes no value."}
+{"i": 11920, "en": "apply assert build buildindex evaluate fail keydiff keypatch loadxml nothor notify output parallel sequential soapcall wait"}
+{"i": 11921, "en": "apply derefers refers"}
+{"i": 11922, "en": "apply this extension change"}
+{"i": 11923, "en": "approval required"}
+{"i": 11924, "en": "archive confirmation skip dialog sessions without local files worktree"}
+{"i": 11925, "en": "archive merged inactive days retention pull request"}
+{"i": 11926, "en": "area base br col command embed frame hr img input keygen link meta param source track wbr menuitem"}
+{"i": 11927, "en": "array binary bit boolean char character clob date decimal double float int integer interval large national nchar nclob numeric object precision real smallint time timestamp varchar varying "}
+{"i": 11928, "en": "artifact already exists"}
+{"i": 11929, "en": "artifact path is not a file"}
+{"i": 11930, "en": "artifact path traverses a symlink"}
+{"i": 11931, "en": "ask a side question without interrupting your agent…"}
+{"i": 11932, "en": "ask auto approve assisted safe yolo mode permission tool calls automatic run without asking"}
+{"i": 11933, "en": "ask copilot"}
+{"i": 11934, "en": "asked for a yes"}
+{"i": 11935, "en": "asking side questions"}
+{"i": 11936, "en": "assign capture endcapture"}
+{"i": 11937, "en": "at Server"}
+{"i": 11938, "en": "audio capture"}
+{"i": 11939, "en": "auth backup bail binary changes check clone databases dbinfo dump echo eqp exit explain fullschema headers help import imposter indexes iotrace limit lint load log mode nullvalue once open output print prompt quit read restore save scanstats schema separator session shell show stats system tables testcase timeout timer trace vfsinfo vfslist vfsname width"}
+{"i": 11940, "en": "auth backup bail changes clone databases dbinfo dump echo eqp explain fullschema headers help import imposter indexes iotrace lint load log mode nullvalue once print prompt quit restore save scanstats separator shell show stats system tables testcase timeout timer trace vfsinfo vfslist vfsname width"}
+{"i": 11941, "en": "auth needed"}
+{"i": 11942, "en": "authenticate first"}
+{"i": 11943, "en": "author this workflow"}
+{"i": 11944, "en": "auto $sizes$controlWidth"}
+{"i": 11945, "en": "auto $sizes$numberInputMinWidth"}
+{"i": 11946, "en": "auto 1.25rem"}
+{"i": 11947, "en": "auto 1fr auto auto"}
+{"i": 11948, "en": "auto 20px"}
+{"i": 11949, "en": "auto auto"}
+{"i": 11950, "en": "auto delete toast notification preview"}
+{"i": 11951, "en": "auto model"}
+{"i": 11952, "en": "auto rebase enabled"}
+{"i": 11953, "en": "automatic base change failed"}
+{"i": 11954, "en": "automatic base change succeeded"}
+{"i": 11955, "en": "automatic sections"}
+{"i": 11956, "en": "automatic updates"}
+{"i": 11957, "en": "automation auto start issue sessions project default github issues"}
+{"i": 11958, "en": "automation details"}
+{"i": 11959, "en": "azure devops ado extension provider activation describe"}
+{"i": 11960, "en": "background agent"}
+{"i": 11961, "en": "bank.building.capitol.finance.money.museum.art gallery.hall.institute.pediment.portico.doric.columns.pillars.classical.architecture.government.institution.monument.site.history.historic.library.temple.ancient.structure"}
+{"i": 11962, "en": "base break clone continue const default delete enum extends function in class foreach local resume return this throw typeof yield constructor instanceof static"}
+{"i": 11963, "en": "base ref deleted"}
+{"i": 11964, "en": "be imported"}
+{"i": 11965, "en": "beach.sand.holiday.sealife.fossil.ammonite.biology.ocean.terminal.command line.session.bash.zsh.roll.wrap.chewing gum.bubble gum.sweet.sugar.hosepipe.carpet.string.spiral.spinner.hypnotise.hypnosis"}
+{"i": 11966, "en": "before merging."}
+{"i": 11967, "en": "begin trigger proc view index for add constraint key primary foreign collate clustered nonclustered declare exec go if use index holdlock nolock nowait paglock readcommitted readcommittedlock readpast readuncommitted repeatableread rowlock serializable snapshot tablock tablockx updlock with"}
+{"i": 11968, "en": "bit2hex bit2int bit2oct bit2str char2int char2oct encvalue decomp decvalue float2int float2str hex2bit hex2int hex2oct hex2str int2bit int2char int2float int2hex int2oct int2str int2unichar isbound ischosen ispresent isvalue lengthof log2str oct2bit oct2char oct2hex oct2int oct2str regexp replace rnd sizeof str2bit str2float str2hex str2int str2oct substr unichar2int unichar2char enum2int"}
+{"i": 11969, "en": "blank stare"}
+{"i": 11970, "en": "blocked by"}
+{"i": 11971, "en": "blood pressure"}
+{"i": 11972, "en": "board game"}
+{"i": 11973, "en": "bool byte char decimal double dynamic float int long object sbyte short string uint ulong ushort var void"}
+{"i": 11974, "en": "boolean callable defined divisibleby eq escaped even filter float ge gt in integer iterable le lower lt mapping ne none number odd sameas sequence string test undefined upper range lipsum dict joiner namespace"}
+{"i": 11975, "en": "branch name"}
+{"i": 11976, "en": "branch prefix override custom namespace username generated worktree"}
+{"i": 11977, "en": "branch update strategy merge commit rebase incoming changes"}
+{"i": 11978, "en": "break case const continue default delete export extends false finally in instanceof let new return static super switch this throw true typeof var yield"}
+{"i": 11979, "en": "broad smile"}
+{"i": 11980, "en": "browser auto open run output local url localhost dev server link"}
+{"i": 11981, "en": "buffer error"}
+{"i": 11982, "en": "bun run typecheck --silent"}
+{"i": 11983, "en": "burger.cheeseburger.meat.beef.patty.bun.fast food.junk food.takeaway.takeout.snack.dish.restaurant.lunch.meal.savory.savoury.cookery.cooking.grilled.barbecue.barbeque.bbq.lettuce.tomato.relish.pickles.onions.ketchup.mustard.mayonnaise"}
+{"i": 11984, "en": "but only "}
+{"i": 11985, "en": "by cdef cimport cpdef ctypedef enum except extern gil include nogil property public readonly struct union DEF IF ELIF ELSE"}
+{"i": 11986, "en": "calculating machine"}
+{"i": 11987, "en": "calculating size..."}
+{"i": 11988, "en": "call catch check clear getcall getreply halt raise receive reply send trigger"}
+{"i": 11989, "en": "called in "}
+{"i": 11990, "en": "canvas dev mode developer tools toggle"}
+{"i": 11991, "en": "canvas refresh reload extensions reinitialize"}
+{"i": 11992, "en": "case catch class dynamic else finally for function if interface module new object switch try while"}
+{"i": 11993, "en": "case catch class else for foreach if switch try while"}
+{"i": 11994, "en": "case checker class clocking config function generate interface module package primitive program property specify sequence table task"}
+{"i": 11995, "en": "case do else for if switch while struct enum union"}
+{"i": 11996, "en": "case if else in and elsif default or"}
+{"i": 11997, "en": "catch class def do else enum finally for if interface switch trait try while"}
+{"i": 11998, "en": "catch class do else finally for foreach if struct switch try while"}
+{"i": 11999, "en": "catch class do else finally for if where try while enum"}
+{"i": 12000, "en": "catch class enum do else finally for forSome if match switch try while"}
+{"i": 12001, "en": "catch up"}
+{"i": 12002, "en": "central air"}
+{"i": 12003, "en": "change is"}
+{"i": 12004, "en": "changed the project status"}
+{"i": 12005, "en": "changes are"}
+{"i": 12006, "en": "characters hidden."}
+{"i": 12007, "en": "charset clear edit ego help nopager notee nowarning pager print prompt quit rehash source status system tee"}
+{"i": 12008, "en": "chat tab"}
+{"i": 12009, "en": "checkpoint deprecated failcode failmessage failure global independent onwarning persist priority recovery stored success wait when"}
+{"i": 12010, "en": "checks tests build failure flaky"}
+{"i": 12011, "en": "chronicle improve"}
+{"i": 12012, "en": "chronicle reindex"}
+{"i": 12013, "en": "chronicle search"}
+{"i": 12014, "en": "chronicle standup"}
+{"i": 12015, "en": "chronicle tips"}
+{"i": 12016, "en": "class define site node include import inherits"}
+{"i": 12017, "en": "class dynamic function interface module object package value"}
+{"i": 12018, "en": "class enum def object package trait type val var"}
+{"i": 12019, "en": "class enum interface record struct"}
+{"i": 12020, "en": "class interface extends implements enum var"}
+{"i": 12021, "en": "class interface namespace record struct var"}
+{"i": 12022, "en": "class val var object interface fun"}
+{"i": 12023, "en": "cleaning.utensil.housekeeping.tool.sweeping.scrubbing.hygiene.maintenance.household.cleaner.chores.equipment.sanitation.bristles.handle.home care.sanitize.purify.wash.disinfect.sterilize.scrub.polish.decontaminate.wipe.spotless.remove.empty.erase.purge.eliminate"}
+{"i": 12024, "en": "cli command shell terminal"}
+{"i": 12025, "en": "cli copilot command line sessions sidebar show hide history days"}
+{"i": 12026, "en": "cli exit finish complete done"}
+{"i": 12027, "en": "click Send"}
+{"i": 12028, "en": "click on"}
+{"i": 12029, "en": "click or drop"}
+{"i": 12030, "en": "clone url repository"}
+{"i": 12031, "en": "close tab"}
+{"i": 12032, "en": "close to tray minimize background keep running quit exit window system tray notification area"}
+{"i": 12033, "en": "closed tab"}
+{"i": 12034, "en": "cloud sandboxes aren't enabled for the applicable organization or enterprise."}
+{"i": 12035, "en": "code quality"}
+{"i": 12036, "en": "code review"}
+{"i": 12037, "en": "code search grep find"}
+{"i": 12038, "en": "code, div, li, ol, p, pre, table, ul"}
+{"i": 12039, "en": "code, pre"}
+{"i": 12040, "en": "cold storage"}
+{"i": 12041, "en": "color picker"}
+{"i": 12042, "en": "column dense"}
+{"i": 12043, "en": "columns show hide table"}
+{"i": 12044, "en": "command line"}
+{"i": 12045, "en": "command not found"}
+{"i": 12046, "en": "command.control.ctrl.option.alt.shift.meta.windows.win.function.fn.up arrow.down arrow.left arrow.right arrow.plus.minus.equals.question mark.comma.period.semicolon.apostrophe.slash.backslash.left bracket.right bracket.backtick.space.backspace.delete.del.tab.enter.return.escape.esc.page up.page down"}
+{"i": 12047, "en": "comment id and additional instructions…"}
+{"i": 12048, "en": "comments reviewers respond push back scope"}
+{"i": 12049, "en": "commit references"}
+{"i": 12050, "en": "commit status not passing"}
+{"i": 12051, "en": "compaction compact conversation"}
+{"i": 12052, "en": "complement ifpresent subset superset permutation"}
+{"i": 12053, "en": "composer mode"}
+{"i": 12054, "en": "computer use macos permissions accessibility screen recording setup"}
+{"i": 12055, "en": "computer use screen display mouse keyboard control mcp permissions accessibility recording"}
+{"i": 12056, "en": "computer virus"}
+{"i": 12057, "en": "connected this pull request"}
+{"i": 12058, "en": "context menu"}
+{"i": 12059, "en": "continuous integration"}
+{"i": 12060, "en": "control stick"}
+{"i": 12061, "en": "converted from draft"}
+{"i": 12062, "en": "converted note to issue"}
+{"i": 12063, "en": "converted to discussion"}
+{"i": 12064, "en": "copilot account seat billing inference identity split"}
+{"i": 12065, "en": "copilot account seat billing inference identity split separate different project"}
+{"i": 12066, "en": "copilot quota plan entitlement upgrade banner preview override credits"}
+{"i": 12067, "en": "copilotd version"}
+{"i": 12068, "en": "copy session link share url"}
+{"i": 12069, "en": "copy virtualization virtualizer trace traces conversation row height estimate measure recalculate diagnostics debug"}
+{"i": 12070, "en": "cord.wire.connector.connection.link.signal.console.computer.equipment.electricity.energy.electronics.recharging.charger.power.supply.disconnected.unplugged.plugs.interface.input.output.audio video.av.rca.scart.tv.television.optical"}
+{"i": 12071, "en": "could not be decoded"}
+{"i": 12072, "en": "could not read password"}
+{"i": 12073, "en": "could not read username"}
+{"i": 12074, "en": "could not read workspace metadata"}
+{"i": 12075, "en": "counted down"}
+{"i": 12076, "en": "create connect disconnect done kill killed map unmap"}
+{"i": 12077, "en": "create issue"}
+{"i": 12078, "en": "creating files new create"}
+{"i": 12079, "en": "credit card number"}
+{"i": 12080, "en": "curly brackets"}
+{"i": 12081, "en": "currency code"}
+{"i": 12082, "en": "current deprecated mandatory obsolete"}
+{"i": 12083, "en": "cybersecurity.secure.safety.protection.guardian.armored.armoured.defense.defence.defender.block.threat.prevention.antivirus.vigilance.vigilant.detection.scan.find.strength.strong.tough.invincible.invincibility.invulnerable.undamaged.audit.admin.verification.crest.bravery.knight.foot soldier.infantry.trooper.pawn.battle.war.military.army.cadet.scout"}
+{"i": 12084, "en": "cycle agent modes shift tab interactive plan autopilot switch mode"}
+{"i": 12085, "en": "cycle comment endcomment raw endraw echo increment decrement liquid if elsif else endif unless endunless case endcase for endfor tablerow endtablerow break continue assign capture endcapture render include"}
+{"i": 12086, "en": "cycle comment endcomment raw endraw echo increment decrement liquid in with as"}
+{"i": 12087, "en": "data error"}
+{"i": 12088, "en": "data protection"}
+{"i": 12089, "en": "data run"}
+{"i": 12090, "en": "date datetimeoffset datetime2 smalldatetime datetime time"}
+{"i": 12091, "en": "date time timestamp datetime"}
+{"i": 12092, "en": "date timestamp"}
+{"i": 12093, "en": "days of the month"}
+{"i": 12094, "en": "debug launch emoji fireworks easter egg celebrate confetti"}
+{"i": 12095, "en": "debug launch rocket easter egg fans fan takeoff blast off"}
+{"i": 12096, "en": "debug mark slow moment performance profile profiling sluggish lag freeze"}
+{"i": 12097, "en": "debug open bun oven-sh 30412 huge pr pull request files performance"}
+{"i": 12098, "en": "debug open bun oven-sh 30412 large conversation pr pull request comments performance"}
+{"i": 12099, "en": "debug open nodejs node 59805 large pr pull request files performance"}
+{"i": 12100, "en": "debug open platform data diagnostics provenance local store cache network sync prefetch"}
+{"i": 12101, "en": "debug open webview diagnostics renderer memory heap dom react websocket store responsiveness performance slow jank"}
+{"i": 12102, "en": "debug override current session create large conversation huge synthetic session transcript tool calls huge user messages mermaid diagrams performance switch capture"}
+{"i": 12103, "en": "debug preview onboarding onboarding preview"}
+{"i": 12104, "en": "debug print latest turn usage assistant.usage quota snapshots token deltas CAPI"}
+{"i": 12105, "en": "debug reload window refresh app"}
+{"i": 12106, "en": "debug start performance profile profiling slow heavy cpu memory responsiveness trace"}
+{"i": 12107, "en": "debug stop performance profile profiling export cpu memory responsiveness trace"}
+{"i": 12108, "en": "debug toggle instance banner dev label recording demo"}
+{"i": 12109, "en": "debug toggle mona panel invertocat walk tuning"}
+{"i": 12110, "en": "decimallessFloat zerolessFloat"}
+{"i": 12111, "en": "decimallessFloat zerolessFloat binaryNumber hexNumber"}
+{"i": 12112, "en": "deep dive"}
+{"i": 12113, "en": "deep learning"}
+{"i": 12114, "en": "default agent"}
+{"i": 12115, "en": "default agent start new sessions pick custom"}
+{"i": 12116, "en": "default branch base new sessions git reset github"}
+{"i": 12117, "en": "default branch prefix namespace username generated worktree branch name"}
+{"i": 12118, "en": "default-src 'none'"}
+{"i": 12119, "en": "delete archived permanent retention cleanup workflow runs"}
+{"i": 12120, "en": "delete chat confirmation skip dialog quick chats"}
+{"i": 12121, "en": "delete confirmation skip dialog sessions without"}
+{"i": 12122, "en": "delete sessions"}
+{"i": 12123, "en": "deny it"}
+{"i": 12124, "en": "deny that"}
+{"i": 12125, "en": "deny the request"}
+{"i": 12126, "en": "deny this"}
+{"i": 12127, "en": "deny this request"}
+{"i": 12128, "en": "deny, use pnpm"}
+{"i": 12129, "en": "deployment environment changed"}
+{"i": 12130, "en": "describe your goal…"}
+{"i": 12131, "en": "dev cache"}
+{"i": 12132, "en": "developer debug tools"}
+{"i": 12133, "en": "development instance banner recording demo"}
+{"i": 12134, "en": "diary.romance.novel.journal.entry.entries.personal.private.secret.crush.like.love.emotion.feminine.girls.teens.teenager.therapy.theraputic.therapist.planner.organizer.organiser.notes.notepad.stationery.sketchbook.writing.written.reading.favorite.favourite.high school"}
+{"i": 12135, "en": "dictionary.reading.booklet.magazine.leaflet.pamphlet.tome.library.writing.written.writer.author.story.script.fiction.novel.information.knowledge.education.high school.university.college.academy.student.study.learning.homework.research.documentation.saved.later.future.reference.index.code.coding.version control.git.repository"}
+{"i": 12136, "en": "did not finish initializing"}
+{"i": 12137, "en": "diff files"}
+{"i": 12138, "en": "diff row cache budget lru chunks eviction scroll skeleton"}
+{"i": 12139, "en": "different key than the one provided"}
+{"i": 12140, "en": "differentiate without color system on off macos windows manual labels io symbols switch accessibility"}
+{"i": 12141, "en": "disconnected this pull request"}
+{"i": 12142, "en": "discovery banners cards reset home dismissed"}
+{"i": 12143, "en": "dish aerial"}
+{"i": 12144, "en": "display scale"}
+{"i": 12145, "en": "div, li, p"}
+{"i": 12146, "en": "doc view update listener"}
+{"i": 12147, "en": "docxjs document numbering styles"}
+{"i": 12148, "en": "docxjs document styles"}
+{"i": 12149, "en": "docxjs document theme values"}
+{"i": 12150, "en": "docxjs library predefined styles"}
+{"i": 12151, "en": "drop image"}
+{"i": 12152, "en": "dropped to "}
+{"i": 12153, "en": "e.g. /accessibility-review"}
+{"i": 12154, "en": "e.g. My local LLM"}
+{"i": 12155, "en": "e.g. Summarize user-visible changes in concise bullet points."}
+{"i": 12156, "en": "e.g., Dev server"}
+{"i": 12157, "en": "e.g., Draft concise release notes"}
+{"i": 12158, "en": "e.g., Focus on the github-app repository. Open draft pull requests. Summarize your work in bullet points."}
+{"i": 12159, "en": "e.g., Merge the base branch rather than rebasing, then run impacted tests."}
+{"i": 12160, "en": "e.g., Prefer functional patterns. Write concise commit messages. Always add tests for new code."}
+{"i": 12161, "en": "e.g., Prefer minimal, localized fixes. Avoid unrelated refactors."}
+{"i": 12162, "en": "e.g., Push back on requests that broaden scope or conflict with established architecture."}
+{"i": 12163, "en": "e.g., Reproduce failures locally and fix the root cause before changing tests."}
+{"i": 12164, "en": "e.g., Use pnpm, not npm. Prefix branch names with feat/ or fix/. Run lint before committing."}
+{"i": 12165, "en": "e.g., npm run dev"}
+{"i": 12166, "en": "early access feedback banner reset sidebar"}
+{"i": 12167, "en": "editing files edit modify"}
+{"i": 12168, "en": "editing messages"}
+{"i": 12169, "en": "eeee 'at' p"}
+{"i": 12170, "en": "eighth note"}
+{"i": 12171, "en": "email address"}
+{"i": 12172, "en": "emem, the verifiable memory protocol for the physical world"}
+{"i": 12173, "en": "emergency room"}
+{"i": 12174, "en": "empty forloop tablerowloop"}
+{"i": 12175, "en": "empty forloop tablerowloop in with as"}
+{"i": 12176, "en": "endif endfor endforeach endswitch endwhile declare enddeclare goto match"}
+{"i": 12177, "en": "env override"}
+{"i": 12178, "en": "environments remote agent host ahp protocol websocket connect reconnect connected available unavailable sandbox mission control probe"}
+{"i": 12179, "en": "error fail inconc none pass"}
+{"i": 12180, "en": "event loop lag"}
+{"i": 12181, "en": "every day"}
+{"i": 12182, "en": "every full record"}
+{"i": 12183, "en": "every minute"}
+{"i": 12184, "en": "every summary"}
+{"i": 12185, "en": "exact name"}
+{"i": 12186, "en": "exit failure success true false null"}
+{"i": 12187, "en": "expected a string"}
+{"i": 12188, "en": "expected an object"}
+{"i": 12189, "en": "expected attribute value"}
+{"i": 12190, "en": "expected class name after \".\""}
+{"i": 12191, "en": "expected first argument to be an object."}
+{"i": 12192, "en": "expected quote"}
+{"i": 12193, "en": "experimental labs experiments features beta preview early access"}
+{"i": 12194, "en": "extension access"}
+{"i": 12195, "en": "extension access request"}
+{"i": 12196, "en": "extension change"}
+{"i": 12197, "en": "eye dropper"}
+{"i": 12198, "en": "failed stop attempt"}
+{"i": 12199, "en": "failed stop attempts"}
+{"i": 12200, "en": "failed to check out"}
+{"i": 12201, "en": "failed to finish reviewing"}
+{"i": 12202, "en": "failed to finish work"}
+{"i": 12203, "en": "false true"}
+{"i": 12204, "en": "false true infinity NaN"}
+{"i": 12205, "en": "false true running present absent file directory undef"}
+{"i": 12206, "en": "fast food"}
+{"i": 12207, "en": "feature highlights campaigns reset home preview"}
+{"i": 12208, "en": "felt tip"}
+{"i": 12209, "en": "field glasses"}
+{"i": 12210, "en": "file bug"}
+{"i": 12211, "en": "file change"}
+{"i": 12212, "en": "file edits"}
+{"i": 12213, "en": "file error"}
+{"i": 12214, "en": "file or lines to blame…"}
+{"i": 12215, "en": "file picker"}
+{"i": 12216, "en": "file read"}
+{"i": 12217, "en": "file reads"}
+{"i": 12218, "en": "file writes"}
+{"i": 12219, "en": "filevar finfo finv fipname fipnamel fipstate first firstobs floor"}
+{"i": 12220, "en": "fill 250ms ease"}
+{"i": 12221, "en": "find in workspace position search dialog placement"}
+{"i": 12222, "en": "finished reviewing"}
+{"i": 12223, "en": "finished work"}
+{"i": 12224, "en": "first index index0 last length rindex"}
+{"i": 12225, "en": "fix CI failures"}
+{"i": 12226, "en": "fixed top-1/2 left-1/2 -translate-1/2"}
+{"i": 12227, "en": "fixed top-1/2 left-1/2 z-dialog -translate-1/2"}
+{"i": 12228, "en": "fixed top-1/2 left-1/2 z-dialog w-full -translate-1/2 rounded-large flex flex-col overflow-hidden"}
+{"i": 12229, "en": "flex -space-x-1"}
+{"i": 12230, "en": "flex items-center -space-x-1.5"}
+{"i": 12231, "en": "flex items-center justify-end -space-x-1.5"}
+{"i": 12232, "en": "flex min-w-0 flex-1 items-center overflow-x-clip px-0.5 -mx-0.5"}
+{"i": 12233, "en": "float int bool void vec2 vec3 vec4 ivec2 ivec3 ivec4 bvec2 bvec3 bvec4 mat2 mat3 mat4"}
+{"i": 12234, "en": "floppy disk"}
+{"i": 12235, "en": "focused interview"}
+{"i": 12236, "en": "footnote title libname ods"}
+{"i": 12237, "en": "for foreach while do if else elseif switch try catch finally return throw break continue default case"}
+{"i": 12238, "en": "for if else loop while match continue break return await"}
+{"i": 12239, "en": "for while do if else struct"}
+{"i": 12240, "en": "for while do if else switch try catch finally return throw break continue default case defer"}
+{"i": 12241, "en": "for while if elif else try except finally return raise break continue with pass assert await yield match case"}
+{"i": 12242, "en": "for your GitHub login."}
+{"i": 12243, "en": "forget it"}
+{"i": 12244, "en": "foundry local core is already initialized"}
+{"i": 12245, "en": "foundry local is unavailable:"}
+{"i": 12246, "en": "from def class global nonlocal lambda"}
+{"i": 12247, "en": "from pathlib import Path"}
+{"i": 12248, "en": "from the sidebar and deletes its session worktrees. The repository on your machine is untouched."}
+{"i": 12249, "en": "from the sidebar. Your files on disk are not affected."}
+{"i": 12250, "en": "from to selector"}
+{"i": 12251, "en": "from to selector scope MatchFlag"}
+{"i": 12252, "en": "from your connected sources."}
+{"i": 12253, "en": "func interface struct chan map const type var"}
+{"i": 12254, "en": "function fn class trait implements extends const enum global interface use var"}
+{"i": 12255, "en": "function local class"}
+{"i": 12256, "en": "future changes"}
+{"i": 12257, "en": "general default all lifecycle"}
+{"i": 12258, "en": "general preferences"}
+{"i": 12259, "en": "get set async static"}
+{"i": 12260, "en": "getverdict setverdict"}
+{"i": 12261, "en": "git --no-pager diff --stat"}
+{"i": 12262, "en": "github account repository pull requests api agent tools billing login identity"}
+{"i": 12263, "en": "github desktop notifications alerts assignments mentions review requests comments subscribed team"}
+{"i": 12264, "en": "github enterprise cloud data residency ghe.com sign in authentication account add login"}
+{"i": 12265, "en": "github repository"}
+{"i": 12266, "en": "github sandbox"}
+{"i": 12267, "en": "github.com account add personal enterprise sign in sign out authentication connected default login"}
+{"i": 12268, "en": "global storage location"}
+{"i": 12269, "en": "go ahead"}
+{"i": 12270, "en": "go to file"}
+{"i": 12271, "en": "go to file open search workspace"}
+{"i": 12272, "en": "go to session"}
+{"i": 12273, "en": "good cheer"}
+{"i": 12274, "en": "grace period idle minutes delay remote turn"}
+{"i": 12275, "en": "grant this extension access"}
+{"i": 12276, "en": "group/reference relative -ml-2 flex items-start"}
+{"i": 12277, "en": "group/resize absolute inset-y-0 -right-2 z-10 flex w-4 cursor-col-resize items-center justify-center"}
+{"i": 12278, "en": "group/resize absolute inset-y-0 -right-2 z-20 flex w-4 cursor-col-resize touch-none items-center justify-center"}
+{"i": 12279, "en": "h-7 flex items-center -translate-x-1"}
+{"i": 12280, "en": "h-7 flex items-center -translate-x-1 -translate-y-px"}
+{"i": 12281, "en": "h3 button"}
+{"i": 12282, "en": "half a minute"}
+{"i": 12283, "en": "hard disk"}
+{"i": 12284, "en": "has no accessible working directory"}
+{"i": 12285, "en": "header crc mismatch"}
+{"i": 12286, "en": "health check."}
+{"i": 12287, "en": "healthy living"}
+{"i": 12288, "en": "height 250ms ease"}
+{"i": 12289, "en": "height 300ms ease"}
+{"i": 12290, "en": "hit your rate limit"}
+{"i": 12291, "en": "holding the selection"}
+{"i": 12292, "en": "home cinema"}
+{"i": 12293, "en": "home sweet home"}
+{"i": 12294, "en": "home video"}
+{"i": 12295, "en": "horizontal scroll"}
+{"i": 12296, "en": "host unavailable"}
+{"i": 12297, "en": "host unreachable"}
+{"i": 12298, "en": "if elif else endif for endfor call endcall"}
+{"i": 12299, "en": "if else switch for while do case default return break continue goto throw try catch"}
+{"i": 12300, "en": "if elsif else endif unless endunless case endcase for endfor tablerow endtablerow break continue"}
+{"i": 12301, "en": "if elsif else stop require"}
+{"i": 12302, "en": "if unless"}
+{"i": 12303, "en": "import charset namespace keyframes media supports when"}
+{"i": 12304, "en": "import export from"}
+{"i": 12305, "en": "import json"}
+{"i": 12306, "en": "import package"}
+{"i": 12307, "en": "import sys"}
+{"i": 12308, "en": "in a session"}
+{"i": 12309, "en": "in agent prompt"}
+{"i": 12310, "en": "in of await yield void typeof delete instanceof as satisfies"}
+{"i": 12311, "en": "in progress"}
+{"i": 12312, "en": "in under a minute"}
+{"i": 12313, "en": "incompatible version"}
+{"i": 12314, "en": "incorrect data check"}
+{"i": 12315, "en": "incorrect header check"}
+{"i": 12316, "en": "incorrect length check"}
+{"i": 12317, "en": "indeterminate progress"}
+{"i": 12318, "en": "input device microphone source audioinput mic recording"}
+{"i": 12319, "en": "inside the distro"}
+{"i": 12320, "en": "install extension gist url github folder import download"}
+{"i": 12321, "en": "installed extension"}
+{"i": 12322, "en": "installed plugins enable disable update uninstall marketplaces catalogs browse add remove refresh sources"}
+{"i": 12323, "en": "insufficient memory"}
+{"i": 12324, "en": "int long char short double float unsigned signed void bool"}
+{"i": 12325, "en": "interaction hints announce keys atypical keyboard guidance"}
+{"i": 12326, "en": "interface quality"}
+{"i": 12327, "en": "interface struct chan map package go return break continue goto fallthrough else defer range true false nil"}
+{"i": 12328, "en": "invalid code -- missing end-of-block"}
+{"i": 12329, "en": "invalid code lengths set"}
+{"i": 12330, "en": "invalid distances set"}
+{"i": 12331, "en": "invalid literal/lengths set"}
+{"i": 12332, "en": "invalid window size"}
+{"i": 12333, "en": "invoke round trip"}
+{"i": 12334, "en": "is after"}
+{"i": 12335, "en": "is archived. Restore it to continue working on it."}
+{"i": 12336, "en": "is at least"}
+{"i": 12337, "en": "is at most"}
+{"i": 12338, "en": "is before"}
+{"i": 12339, "en": "is disconnected"}
+{"i": 12340, "en": "is exactly"}
+{"i": 12341, "en": "is greater than"}
+{"i": 12342, "en": "is keyof unique infer asserts"}
+{"i": 12343, "en": "is less than"}
+{"i": 12344, "en": "is not downloaded"}
+{"i": 12345, "en": "is not installed on your system."}
+{"i": 12346, "en": "is on or after"}
+{"i": 12347, "en": "is on or before"}
+{"i": 12348, "en": "is reconnecting"}
+{"i": 12349, "en": "issue types"}
+{"i": 12350, "en": "it answers an agent prompt"}
+{"i": 12351, "en": "it is drawn as a danger control"}
+{"i": 12352, "en": "italic 12px \"Monaspace Neon\""}
+{"i": 12353, "en": "its component declares it"}
+{"i": 12354, "en": "its name starts with a weighty verb"}
+{"i": 12355, "en": "js time must be longer than render time"}
+{"i": 12356, "en": "jump tab"}
+{"i": 12357, "en": "junk food"}
+{"i": 12358, "en": "keep awake sleep prevent mac windows idle minutes grace period"}
+{"i": 12359, "en": "key held"}
+{"i": 12360, "en": "keyboard shortcuts enable disable toggle respond off on"}
+{"i": 12361, "en": "keyboard shortcuts enable disable toggle respond off on cycle agent modes shift tab interactive plan autopilot"}
+{"i": 12362, "en": "keyboard shortcuts hotkeys remap bindings commands reset defaults conflicts"}
+{"i": 12363, "en": "land worker"}
+{"i": 12364, "en": "last commit"}
+{"i": 12365, "en": "launch at login startup open on boot auto start system"}
+{"i": 12366, "en": "leave it"}
+{"i": 12367, "en": "less than 1 MB"}
+{"i": 12368, "en": "less than a minute"}
+{"i": 12369, "en": "let var const using function class extends"}
+{"i": 12370, "en": "lets you run a Linux environment directly on Windows, including Linux command-line tools and applications."}
+{"i": 12371, "en": "letting go of the key"}
+{"i": 12372, "en": "leva panel tuning controls pull request loading preview skeleton"}
+{"i": 12373, "en": "light theme"}
+{"i": 12374, "en": "line range tip diff file header reset selection"}
+{"i": 12375, "en": "linked a pull request that will close this issue"}
+{"i": 12376, "en": "linked issue"}
+{"i": 12377, "en": "linked pull request"}
+{"i": 12378, "en": "liveness subscriber"}
+{"i": 12379, "en": "loading screen auth preview"}
+{"i": 12380, "en": "local folder repository"}
+{"i": 12381, "en": "localhost, services.odata.org"}
+{"i": 12382, "en": "lock screen"}
+{"i": 12383, "en": "loop super"}
+{"i": 12384, "en": "machine learning"}
+{"i": 12385, "en": "make it yours"}
+{"i": 12386, "en": "margin 150ms ease-out"}
+{"i": 12387, "en": "mark as read"}
+{"i": 12388, "en": "mark as unread"}
+{"i": 12389, "en": "mark read"}
+{"i": 12390, "en": "mark unread"}
+{"i": 12391, "en": "marked and unmarked"}
+{"i": 12392, "en": "marketplace agency not found"}
+{"i": 12393, "en": "may leave behind content on the host. Delete anyway?"}
+{"i": 12394, "en": "means that signal is not evaluated because an earlier one already decided. Use Apply on any row to reproduce it."}
+{"i": 12395, "en": "media attachments"}
+{"i": 12396, "en": "memory update"}
+{"i": 12397, "en": "memory updates"}
+{"i": 12398, "en": "mentioned this"}
+{"i": 12399, "en": "merge details"}
+{"i": 12400, "en": "merge queue"}
+{"i": 12401, "en": "merge rebase base branch update conflicts"}
+{"i": 12402, "en": "method declaration"}
+{"i": 12403, "en": "microphone access"}
+{"i": 12404, "en": "microphone permission"}
+{"i": 12405, "en": "microphone privacy permissions system settings windows macos access"}
+{"i": 12406, "en": "microsoft 365"}
+{"i": 12407, "en": "mission control"}
+{"i": 12408, "en": "ml-0.5 -mr-0.5 shrink-0 justify-center rounded-full"}
+{"i": 12409, "en": "mobile home"}
+{"i": 12410, "en": "mod use crate"}
+{"i": 12411, "en": "model agent change switch"}
+{"i": 12412, "en": "model provider"}
+{"i": 12413, "en": "model providers bring your own model providers openai azure anthropic ollama foundry local provider api endpoint custom model key token bearer"}
+{"i": 12414, "en": "model reasoning progress"}
+{"i": 12415, "en": "module package import"}
+{"i": 12416, "en": "mona tuning panel home 3d character"}
+{"i": 12417, "en": "move back"}
+{"i": 12418, "en": "moved columns in project"}
+{"i": 12419, "en": "moved to"}
+{"i": 12420, "en": "ms processing time"}
+{"i": 12421, "en": "multiple checkouts"}
+{"i": 12422, "en": "native american"}
+{"i": 12423, "en": "need dictionary"}
+{"i": 12424, "en": "needs input waiting paused blocked audio disable mute none"}
+{"i": 12425, "en": "neither of those"}
+{"i": 12426, "en": "never mind"}
+{"i": 12427, "en": "new automation create task run"}
+{"i": 12428, "en": "new from echo print array list as"}
+{"i": 12429, "en": "new name…"}
+{"i": 12430, "en": "new project"}
+{"i": 12431, "en": "new session start new work create worktree collection folder"}
+{"i": 12432, "en": "new super assert open to with void"}
+{"i": 12433, "en": "new workspace"}
+{"i": 12434, "en": "next session"}
+{"i": 12435, "en": "next tab"}
+{"i": 12436, "en": "next unread"}
+{"i": 12437, "en": "no authentication info available"}
+{"i": 12438, "en": "no name on screen and no command matched the words"}
+{"i": 12439, "en": "no not that"}
+{"i": 12440, "en": "no not that one"}
+{"i": 12441, "en": "no project chat"}
+{"i": 12442, "en": "no quota"}
+{"i": 12443, "en": "no repo general chat"}
+{"i": 12444, "en": "no rule spoke"}
+{"i": 12445, "en": "no words were heard"}
+{"i": 12446, "en": "noise cancellation"}
+{"i": 12447, "en": "none $accent1"}
+{"i": 12448, "en": "none $accent3"}
+{"i": 12449, "en": "none of them"}
+{"i": 12450, "en": "none of these"}
+{"i": 12451, "en": "none of those"}
+{"i": 12452, "en": "noopener noreferrer"}
+{"i": 12453, "en": "not approved"}
+{"i": 12454, "en": "not authenticated"}
+{"i": 12455, "en": "not currently connected"}
+{"i": 12456, "en": "not found"}
+{"i": 12457, "en": "not installed"}
+{"i": 12458, "en": "not that"}
+{"i": 12459, "en": "not that one"}
+{"i": 12460, "en": "notepad.notes.stationery.sketchbook.moleskine.closure.strap.band.elastic.organizer.organiser.planner.diary.journal.writing.written.writer.reading.high school.university.college.academy.student.study.homework.research"}
+{"i": 12461, "en": "notification sound alert task complete volume enable disable mute silent audio noise"}
+{"i": 12462, "en": "notifications github desktop alerts automatic cleanup mark done grace period"}
+{"i": 12463, "en": "nucleic acid"}
+{"i": 12464, "en": "null NULL omit"}
+{"i": 12465, "en": "null true false"}
+{"i": 12466, "en": "null true false this"}
+{"i": 12467, "en": "object-src 'none'"}
+{"i": 12468, "en": "of loop"}
+{"i": 12469, "en": "off topic"}
+{"i": 12470, "en": "on error goto 0"}
+{"i": 12471, "en": "on the host"}
+{"i": 12472, "en": "onboarding preview first run reset"}
+{"i": 12473, "en": "one session:"}
+{"i": 12474, "en": "opacity 0.15s ease-in"}
+{"i": 12475, "en": "opacity 0.3s ease-out"}
+{"i": 12476, "en": "opacity 150ms ease-out"}
+{"i": 12477, "en": "opacity 180ms ease, transform 180ms ease"}
+{"i": 12478, "en": "opacity 250ms ease"}
+{"i": 12479, "en": "opacity, transform, filter"}
+{"i": 12480, "en": "open Settings"}
+{"i": 12481, "en": "open a local folder"}
+{"i": 12482, "en": "open agent"}
+{"i": 12483, "en": "open chats"}
+{"i": 12484, "en": "open in"}
+{"i": 12485, "en": "open pr pull request"}
+{"i": 12486, "en": "open review"}
+{"i": 12487, "en": "open settings"}
+{"i": 12488, "en": "open up"}
+{"i": 12489, "en": "option explicit"}
+{"i": 12490, "en": "optional command arguments…"}
+{"i": 12491, "en": "outline-2 -outline-offset-2 outline-focus-default"}
+{"i": 12492, "en": "outline-borderColor-rest outline-1 -outline-offset-1"}
+{"i": 12493, "en": "over 1 year"}
+{"i": 12494, "en": "owner/repo, Git URL, or local path"}
+{"i": 12495, "en": "p, div, pre, blockquote, ul, ol, li, h1, h2, h3, h4, h5, h6"}
+{"i": 12496, "en": "panel tab"}
+{"i": 12497, "en": "paper aeroplane"}
+{"i": 12498, "en": "paper airplane"}
+{"i": 12499, "en": "passive aggressive"}
+{"i": 12500, "en": "pattern missing"}
+{"i": 12501, "en": "pause all sessions suspend quiet idle"}
+{"i": 12502, "en": "personal extension"}
+{"i": 12503, "en": "personal local copilot claude agents plugins builtin default bundled slash commands enable disable"}
+{"i": 12504, "en": "pest control"}
+{"i": 12505, "en": "pgEdge Postgres"}
+{"i": 12506, "en": "pin session"}
+{"i": 12507, "en": "pinned this issue"}
+{"i": 12508, "en": "plan comment"}
+{"i": 12509, "en": "plugin extension"}
+{"i": 12510, "en": "pocket money"}
+{"i": 12511, "en": "pointer-events-none -mr-2 shrink-0"}
+{"i": 12512, "en": "pointer-events-none absolute -z-10"}
+{"i": 12513, "en": "pointer-events-none absolute bottom-6 left-1/2 z-50 -translate-x-1/2"}
+{"i": 12514, "en": "pointer-events-none absolute inset-x-0 -bottom-5"}
+{"i": 12515, "en": "pointer-events-none absolute inset-x-0 -top-5"}
+{"i": 12516, "en": "pointer-events-none absolute left-2 top-1/2 z-10 flex size-5 -translate-y-1/2 items-center justify-center text-muted"}
+{"i": 12517, "en": "pointer-events-none absolute top-1/2 flex size-6 -translate-y-1/2 items-center justify-center text-muted"}
+{"i": 12518, "en": "pointer-events-none absolute top-1/2 right-1 z-1 -translate-y-1/2 rounded-full border border-control-emphasis"}
+{"i": 12519, "en": "pointer-events-none absolute top-1/2 size-6 -translate-y-1/2"}
+{"i": 12520, "en": "pointer-events-none absolute top-1/2 z-1 w-0.5 -translate-y-1/2 rounded-full bg-light"}
+{"i": 12521, "en": "pointer-events-none h-px -mb-px"}
+{"i": 12522, "en": "pointer-events-none relative z-10 -ml-8 h-full w-14 shrink-0"}
+{"i": 12523, "en": "possible leaked reference"}
+{"i": 12524, "en": "possible leaked references"}
+{"i": 12525, "en": "postcss ./src/web/assets/css/styles.tailwind.css -o ./src/web/assets/css/styles.css --watch"}
+{"i": 12526, "en": "pre, code, td, th"}
+{"i": 12527, "en": "precision highp float"}
+{"i": 12528, "en": "premium interactions has quota blocked business enterprise banner"}
+{"i": 12529, "en": "press on"}
+{"i": 12530, "en": "pressed after a yes"}
+{"i": 12531, "en": "previews tuning surfaces overrides developer preview"}
+{"i": 12532, "en": "previous prompts"}
+{"i": 12533, "en": "previous session"}
+{"i": 12534, "en": "previous tab"}
+{"i": 12535, "en": "private browsing"}
+{"i": 12536, "en": "private public friend"}
+{"i": 12537, "en": "profiler instance banner demo mona panel loading screen onboarding preview"}
+{"i": 12538, "en": "project repository instructions prompt guidance sessions custom behavior"}
+{"i": 12539, "en": "project repository skills agents instructions enable disable inherited"}
+{"i": 12540, "en": "prompts.chat MCP Server"}
+{"i": 12541, "en": "property list"}
+{"i": 12542, "en": "providers endpoints openai azure anthropic ollama foundry local custom add edit delete test api key token"}
+{"i": 12543, "en": "pub unsafe async mut extern default move"}
+{"i": 12544, "en": "pulse.action.motion.movement.exercise.fitness.healthcare.heart rate monitor.vital signs.vitals.emergency room.er.intensive care.hospital.defibrillator.earthquake.siesmic.magnitude.richter scale.aftershock.tremor.shockwave.audio.waveform.synthesizer.synthesiser.music"}
+{"i": 12545, "en": "push api"}
+{"i": 12546, "en": "push to talk"}
+{"i": 12547, "en": "push to talk toggle on off recording behavior mode"}
+{"i": 12548, "en": "put putc putn"}
+{"i": 12549, "en": "quantity surveyor"}
+{"i": 12550, "en": "query missing"}
+{"i": 12551, "en": "queued item"}
+{"i": 12552, "en": "quick chat"}
+{"i": 12553, "en": "quick open"}
+{"i": 12554, "en": "quota alert reference decision matrix banner signals apply preview"}
+{"i": 12555, "en": "quota entitlement plan override real data"}
+{"i": 12556, "en": "quota usage level warning banner percent simulate"}
+{"i": 12557, "en": "ran after a yes"}
+{"i": 12558, "en": "random access"}
+{"i": 12559, "en": "react scan"}
+{"i": 12560, "en": "react scan renders rerenders performance toolbar reload"}
+{"i": 12561, "en": "read from private field"}
+{"i": 12562, "en": "read running start stop timeout"}
+{"i": 12563, "en": "read this file"}
+{"i": 12564, "en": "reading files read view"}
+{"i": 12565, "en": "reading.pages.booklet.magazine.leaflet.pamphlet.library.writing.written.writer.author.story.script.screenplay.fiction.novel.information.knowledge.education.high school.university.college.academy.student.study.learning.homework.research.documentation.revealed.blank.plain"}
+{"i": 12566, "en": "reading.paperback.booklet.magazine.leaflet.pamphlet.tome.library.writing.written.writer.author.story.script.fiction.novel.information.knowledge.education.high school.university.college.academy.student.study.learning.homework.research.documentation"}
+{"i": 12567, "en": "reasoning thinking"}
+{"i": 12568, "en": "recent model history last used reset picker models staff streamer"}
+{"i": 12569, "en": "recent run"}
+{"i": 12570, "en": "recent runs"}
+{"i": 12571, "en": "referenced this issue"}
+{"i": 12572, "en": "reject it"}
+{"i": 12573, "en": "reject that"}
+{"i": 12574, "en": "reject this"}
+{"i": 12575, "en": "relative -ml-0.5"}
+{"i": 12576, "en": "relative -top-px self-baseline leading-5"}
+{"i": 12577, "en": "relative flex min-w-0 flex-1 items-center gap-1 overflow-x-clip px-0.5 -mx-0.5 py-0.5 -my-0.5"}
+{"i": 12578, "en": "relative flex shrink-0 items-center -space-x-1.5"}
+{"i": 12579, "en": "relative z-base -mt-1 ml-1 shrink-0"}
+{"i": 12580, "en": "release notes"}
+{"i": 12581, "en": "reloading skills"}
+{"i": 12582, "en": "remote control web mobile steering access sessions slash command"}
+{"i": 12583, "en": "remote default export control steering session sharing off none mobile"}
+{"i": 12584, "en": "remote host"}
+{"i": 12585, "en": "remote host wsl linux"}
+{"i": 12586, "en": "remote session cloud"}
+{"i": 12587, "en": "remote session discovery history recent auto adopt environment days"}
+{"i": 12588, "en": "remove project repository folder collection delete sidebar worktrees"}
+{"i": 12589, "en": "removed a link to a pull request"}
+{"i": 12590, "en": "removed a link to an issue"}
+{"i": 12591, "en": "removed from merge queue"}
+{"i": 12592, "en": "removed from project"}
+{"i": 12593, "en": "removed this from "}
+{"i": 12594, "en": "removed this from a project"}
+{"i": 12595, "en": "removed this from the "}
+{"i": 12596, "en": "render include"}
+{"i": 12597, "en": "reopen tab"}
+{"i": 12598, "en": "reopened this"}
+{"i": 12599, "en": "reordered sheets"}
+{"i": 12600, "en": "reply queued"}
+{"i": 12601, "en": "reply skipped"}
+{"i": 12602, "en": "repo rules"}
+{"i": 12603, "en": "repository availability clone environment local remote host device wsl ssh"}
+{"i": 12604, "en": "repository configuration shared settings github app yaml trust revoke create file worktreeinclude"}
+{"i": 12605, "en": "repository repo project customizations plugins hooks mcp servers folder trust consent permissions claude copilot settings"}
+{"i": 12606, "en": "repository rules"}
+{"i": 12607, "en": "request for changes"}
+{"i": 12608, "en": "required scoped recursive with without context ignore missing"}
+{"i": 12609, "en": "requires exports opens uses provides public private protected static transitive abstract final strictfp synchronized native transient volatile throws"}
+{"i": 12610, "en": "reset all view defaults"}
+{"i": 12611, "en": "reset column order"}
+{"i": 12612, "en": "reset column visibility"}
+{"i": 12613, "en": "reset column widths"}
+{"i": 12614, "en": "reset view columns layout defaults"}
+{"i": 12615, "en": "resets in"}
+{"i": 12616, "en": "resetting tool approvals"}
+{"i": 12617, "en": "resolve conflicts"}
+{"i": 12618, "en": "resolver must be a function"}
+{"i": 12619, "en": "resources/read requires a `uri`."}
+{"i": 12620, "en": "resume local session by id chronicle uuid open restore history"}
+{"i": 12621, "en": "resume remote session cloud agent mission control attach steer"}
+{"i": 12622, "en": "return break continue"}
+{"i": 12623, "en": "reusable worktree keep ready spare pool parked clear disk usage cleanup"}
+{"i": 12624, "en": "review dialog"}
+{"i": 12625, "en": "review status unavailable"}
+{"i": 12626, "en": "roller blind"}
+{"i": 12627, "en": "run this workflow"}
+{"i": 12628, "en": "s files aren"}
+{"i": 12629, "en": "s keep their history and can be restored from Manage sessions."}
+{"i": 12630, "en": "s remote connection couldn"}
+{"i": 12631, "en": "sandbox denied blocked folders path access"}
+{"i": 12632, "en": "sandbox folders read only add path"}
+{"i": 12633, "en": "sandbox folders read write modify add path"}
+{"i": 12634, "en": "sandbox git credentials authentication https"}
+{"i": 12635, "en": "sandbox github cli gh credentials authentication"}
+{"i": 12636, "en": "sandbox local network loopback localhost dev server"}
+{"i": 12637, "en": "sandbox new local sessions default enable"}
+{"i": 12638, "en": "sandbox outbound internet network github packages"}
+{"i": 12639, "en": "sandbox policy local isolation new sessions outbound internet local network git credentials github cli credentials folders"}
+{"i": 12640, "en": "saved item"}
+{"i": 12641, "en": "scheduled task"}
+{"i": 12642, "en": "script is required."}
+{"i": 12643, "en": "scripts commands workspace lifecycle setup run teardown environment variables env"}
+{"i": 12644, "en": "scroll handler"}
+{"i": 12645, "en": "semantic models"}
+{"i": 12646, "en": "server ready pattern regex run output url vscode detector localhost"}
+{"i": 12647, "en": "servers tools data sources external local http sse mcp"}
+{"i": 12648, "en": "session cleanup archive delete merged inactive retention lifecycle automatic"}
+{"i": 12649, "en": "session complete finished done task audio disable mute none"}
+{"i": 12650, "en": "session exit subscriber"}
+{"i": 12651, "en": "session mode"}
+{"i": 12652, "en": "session warmup proactive state identifiers timing debug status"}
+{"i": 12653, "en": "sessions defaults instructions auto approve agent merge remote keep awake delete"}
+{"i": 12654, "en": "set by its catalog entry"}
+{"i": 12655, "en": "setup step queued"}
+{"i": 12656, "en": "share extension gist upload copy"}
+{"i": 12657, "en": "shaving foam"}
+{"i": 12658, "en": "shift requires a degrees value"}
+{"i": 12659, "en": "ship it"}
+{"i": 12660, "en": "show address"}
+{"i": 12661, "en": "show breakdown"}
+{"i": 12662, "en": "show comment"}
+{"i": 12663, "en": "show hide sidebar project sessions visibility"}
+{"i": 12664, "en": "show in"}
+{"i": 12665, "en": "show me"}
+{"i": 12666, "en": "show messages"}
+{"i": 12667, "en": "sign in"}
+{"i": 12668, "en": "signature verification failed"}
+{"i": 12669, "en": "sixteenth note"}
+{"i": 12670, "en": "size style"}
+{"i": 12671, "en": "skill can't"}
+{"i": 12672, "en": "skills can't"}
+{"i": 12673, "en": "social masking"}
+{"i": 12674, "en": "soft boiled"}
+{"i": 12675, "en": "some cancelled"}
+{"i": 12676, "en": "sound processing"}
+{"i": 12677, "en": "sound waves"}
+{"i": 12678, "en": "sounds like"}
+{"i": 12679, "en": "source control"}
+{"i": 12680, "en": "source2 nosource2 page pageno pagesize"}
+{"i": 12681, "en": "special occasion"}
+{"i": 12682, "en": "speech bubbles"}
+{"i": 12683, "en": "ssh secure shell remote host alias user hostname agent config copilotd linux macos windows"}
+{"i": 12684, "en": "stack pgm view source debug nesting nolist"}
+{"i": 12685, "en": "stale heartbeat cleared"}
+{"i": 12686, "en": "started reviewing"}
+{"i": 12687, "en": "started work"}
+{"i": 12688, "en": "status details"}
+{"i": 12689, "en": "stick figure"}
+{"i": 12690, "en": "sticky -top-6 z-20 -ml-5 pl-5 pt-6 pb-3 bg-overlay backdrop-blur-md"}
+{"i": 12691, "en": "sticky bottom-0 z-20 -mx-2 mt-4 flex items-center justify-end gap-2 bg-default py-2"}
+{"i": 12692, "en": "storage location folder disk directory path repositories repos worktree worktrees"}
+{"i": 12693, "en": "stream end"}
+{"i": 12694, "en": "stream error"}
+{"i": 12695, "en": "streamer mode hide screen share sharing privacy staff developer experiments internal model names usage plan restart"}
+{"i": 12696, "en": "stroke-dasharray 1s ease, transform 1s ease, stroke 0.2s ease"}
+{"i": 12697, "en": "struct enum union"}
+{"i": 12698, "en": "submit comment"}
+{"i": 12699, "en": "suggestion cards home screen prompts reset show hide"}
+{"i": 12700, "en": "supply chain"}
+{"i": 12701, "en": "switch tab"}
+{"i": 12702, "en": "switch while for if else case default do break continue return try catch finally throw"}
+{"i": 12703, "en": "switch workspace"}
+{"i": 12704, "en": "sync status is unavailable"}
+{"i": 12705, "en": "system prompt model conversation private context debug render"}
+{"i": 12706, "en": "system theme"}
+{"i": 12707, "en": "system tray"}
+{"i": 12708, "en": "t connected any other services. Don"}
+{"i": 12709, "en": "takes an object of state variables to update or a function which returns an object of state variables."}
+{"i": 12710, "en": "temporarily blocked"}
+{"i": 12711, "en": "terminal exit listener"}
+{"i": 12712, "en": "terminal exited during a latency trial"}
+{"i": 12713, "en": "terminal mode dark light system appearance"}
+{"i": 12714, "en": "terminal renderer webgl dom gpu graphics status badge"}
+{"i": 12715, "en": "terminal webgl gpu acceleration dom renderer linux performance"}
+{"i": 12716, "en": "test microphone mic input level recording playback audio signal"}
+{"i": 12717, "en": "the Skill"}
+{"i": 12718, "en": "the default checkout"}
+{"i": 12719, "en": "the default effort"}
+{"i": 12720, "en": "the full record"}
+{"i": 12721, "en": "the loaded zip file"}
+{"i": 12722, "en": "the second one"}
+{"i": 12723, "en": "the summary"}
+{"i": 12724, "en": "theme color palette customize contrast colorblind dim"}
+{"i": 12725, "en": "theme current palette colors appearance"}
+{"i": 12726, "en": "theme park"}
+{"i": 12727, "en": "themes color palette mode dark light system"}
+{"i": 12728, "en": "there was nothing on screen or in the commands to match"}
+{"i": 12729, "en": "these changes"}
+{"i": 12730, "en": "these commands"}
+{"i": 12731, "en": "these paths"}
+{"i": 12732, "en": "this MCP tool"}
+{"i": 12733, "en": "this chat"}
+{"i": 12734, "en": "this command"}
+{"i": 12735, "en": "this environment"}
+{"i": 12736, "en": "this extension access"}
+{"i": 12737, "en": "this extension change"}
+{"i": 12738, "en": "this is where we can plan, build, and ship work together. Drop in chats or files, or just tell me what you want to work on."}
+{"i": 12739, "en": "this path"}
+{"i": 12740, "en": "this pull request"}
+{"i": 12741, "en": "this repo"}
+{"i": 12742, "en": "this repository"}
+{"i": 12743, "en": "this session"}
+{"i": 12744, "en": "this session branch"}
+{"i": 12745, "en": "this view"}
+{"i": 12746, "en": "thought process"}
+{"i": 12747, "en": "tinyint smallint int bigint boolean float double string binary timestamp decimal array map struct uniontype delimited serde sequencefile textfile rcfile inputformat outputformat"}
+{"i": 12748, "en": "to get started."}
+{"i": 12749, "en": "to interact with app controls."}
+{"i": 12750, "en": "to recover this host or reapply the setting."}
+{"i": 12751, "en": "to see app windows when visual context is needed."}
+{"i": 12752, "en": "to the branch base, including committed and uncommitted changes, and stages any resulting change."}
+{"i": 12753, "en": "to toggle per session. This setting and /remote can't change Remote control for sessions running in a remote environment."}
+{"i": 12754, "en": "toBlob failed"}
+{"i": 12755, "en": "toaster oven"}
+{"i": 12756, "en": "toggle sidebar"}
+{"i": 12757, "en": "too heated"}
+{"i": 12758, "en": "too many length or distance symbols"}
+{"i": 12759, "en": "too many requests"}
+{"i": 12760, "en": "tool call"}
+{"i": 12761, "en": "tool tools calls"}
+{"i": 12762, "en": "tools/call requires a non-empty `name`."}
+{"i": 12763, "en": "tracked root not observed"}
+{"i": 12764, "en": "tracked roots not observed"}
+{"i": 12765, "en": "trailer in commit messages written by Copilot."}
+{"i": 12766, "en": "transferred this issue"}
+{"i": 12767, "en": "transform 135ms ease-out"}
+{"i": 12768, "en": "transform 250ms ease"}
+{"i": 12769, "en": "tray menu bar system tray icon background show"}
+{"i": 12770, "en": "true false"}
+{"i": 12771, "en": "true false NULL nullptr"}
+{"i": 12772, "en": "true false not"}
+{"i": 12773, "en": "true false null larger smaller equal empty finished"}
+{"i": 12774, "en": "true false null this"}
+{"i": 12775, "en": "try catch finally do else for if switch while"}
+{"i": 12776, "en": "tsc --noEmit"}
+{"i": 12777, "en": "tumble dryer"}
+{"i": 12778, "en": "turn end"}
+{"i": 12779, "en": "turn progress"}
+{"i": 12780, "en": "turn start"}
+{"i": 12781, "en": "two different names were said at the same length"}
+{"i": 12782, "en": "type enum interface implements namespace module declare"}
+{"i": 12783, "en": "type statement"}
+{"i": 12784, "en": "ui-monospace, SFMono-Regular, \"SF Mono\", Menlo, Consolas, \"Liberation Mono\", monospace"}
+{"i": 12785, "en": "ui-monospace, SFMono-Regular, Menlo, 'Roboto Mono', monospace"}
+{"i": 12786, "en": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace"}
+{"i": 12787, "en": "ui/open-link requires a `url` string."}
+{"i": 12788, "en": "ui/request-display-mode requires a `mode` string."}
+{"i": 12789, "en": "unable to deserialize "}
+{"i": 12790, "en": "unable to serialize "}
+{"i": 12791, "en": "underline dashed"}
+{"i": 12792, "en": "underline dotted"}
+{"i": 12793, "en": "underline double"}
+{"i": 12794, "en": "underline wavy"}
+{"i": 12795, "en": "unknown header flags set"}
+{"i": 12796, "en": "unknown status"}
+{"i": 12797, "en": "unknown tool"}
+{"i": 12798, "en": "unlock private preview code"}
+{"i": 12799, "en": "unlocked this conversation"}
+{"i": 12800, "en": "unlocked this issue"}
+{"i": 12801, "en": "unpin session"}
+{"i": 12802, "en": "unpinned this issue"}
+{"i": 12803, "en": "unsupported protocol version"}
+{"i": 12804, "en": "unterminated string"}
+{"i": 12805, "en": "update listener"}
+{"i": 12806, "en": "update memory"}
+{"i": 12807, "en": "update plugins"}
+{"i": 12808, "en": "update updates check background version release"}
+{"i": 12809, "en": "upgrade plan"}
+{"i": 12810, "en": "upgrade plan signal banner cta manage budget"}
+{"i": 12811, "en": "use this MCP tool"}
+{"i": 12812, "en": "use your own API key or local model"}
+{"i": 12813, "en": "valentines day"}
+{"i": 12814, "en": "var byte short int long float double boolean char void Boolean Byte Character Double Float Integer Long Number Object Short String StringBuffer StringBuilder Void"}
+{"i": 12815, "en": "varfmt varinfmt varlabel varlen varname varnum varray varrayx vartype verify vformat vformatd vformatdx vformatn vformatnx vformatw vformatwx vformatx vinarray vinarrayx vinformat vinformatd vinformatdx vinformatn vinformatnx vinformatw vinformatwx vinformatx vlabel vlabelx vlength vlengthx vname vnamex vnferr vtype vtypex weekday"}
+{"i": 12816, "en": "verbosity detail level minimal balanced detailed collapse turn details group tool calls grouping conversation"}
+{"i": 12817, "en": "version conflict"}
+{"i": 12818, "en": "view board layout"}
+{"i": 12819, "en": "view list layout"}
+{"i": 12820, "en": "view pr"}
+{"i": 12821, "en": "view release"}
+{"i": 12822, "en": "view table layout"}
+{"i": 12823, "en": "virtual machine"}
+{"i": 12824, "en": "voice assistant"}
+{"i": 12825, "en": "voice control intro card steps readiness pretend model microphone delete"}
+{"i": 12826, "en": "voice dictation transcription microphone mic whisper shortcut audio record"}
+{"i": 12827, "en": "voice dictation unsupported not available platform apple silicon windows linux"}
+{"i": 12828, "en": "void bool num int double dynamic var String Null Never"}
+{"i": 12829, "en": "volume level loudness percent slider"}
+{"i": 12830, "en": "vp lint"}
+{"i": 12831, "en": "vp test"}
+{"i": 12832, "en": "vp test run"}
+{"i": 12833, "en": "w-full rounded-small bg-default px-2 text-center text-body-ui text-default outline-2 -outline-offset-2 outline-focus-default"}
+{"i": 12834, "en": "what should be created…"}
+{"i": 12835, "en": "what should be updated…"}
+{"i": 12836, "en": "where group having order union intersect except all distinct limit offset fetch for"}
+{"i": 12837, "en": "where.exe git"}
+{"i": 12838, "en": "which artifact should be removed…"}
+{"i": 12839, "en": "wide content"}
+{"i": 12840, "en": "width 0.1s"}
+{"i": 12841, "en": "will be permanently deleted from GitHub."}
+{"i": 12842, "en": "will spin up one nested session to handle it, coordinating with that child session as it goes."}
+{"i": 12843, "en": "with as print"}
+{"i": 12844, "en": "with autopilot"}
+{"i": 12845, "en": "with debugger new"}
+{"i": 12846, "en": "with fleet"}
+{"i": 12847, "en": "without shortcut"}
+{"i": 12848, "en": "words for the prompt's field"}
+{"i": 12849, "en": "workflow authoring"}
+{"i": 12850, "en": "workflow run"}
+{"i": 12851, "en": "worktree location template storage repository repo name branch sibling next to in-repo inside custom folder path .worktrees"}
+{"i": 12852, "en": "worktree set"}
+{"i": 12853, "en": "worktree sparse checkout directories include exclude git roots partial"}
+{"i": 12854, "en": "would be overwritten by checkout"}
+{"i": 12855, "en": "write this file"}
+{"i": 12856, "en": "write to private field"}
+{"i": 12857, "en": "wsInvoke round trip"}
+{"i": 12858, "en": "xmp4 — Semantic code knowledge for your stack"}
+{"i": 12859, "en": "yes please"}
+{"i": 12860, "en": "zipfips zipname zipnamel zipstate"}
+{"i": 12861, "en": "zoom in"}
+{"i": 12862, "en": "© GitHub, Inc. All rights reserved."}
+{"i": 12863, "en": "“delete draft”, then “yes”"}
+{"i": 12864, "en": "“open Settings”"}
+{"i": 12865, "en": "” and remove it from the app."}
+{"i": 12866, "en": "” in an external browser?"}
+{"i": 12867, "en": "✈️ air"}
+{"i": 12868, "en": "✖ Error "}
+{"i": 12869, "en": "❤️ Heart"}
+{"i": 12870, "en": "🎉 Hooray"}
+{"i": 12871, "en": "🐙 Walk Debug"}
+{"i": 12872, "en": "👍 Thumbs up"}
+{"i": 12873, "en": "👎 Thumbs down"}
+{"i": 12874, "en": "📋 Copy values to clipboard"}
+{"i": 12875, "en": "😄 Laugh"}
+{"i": 12876, "en": "😕 Confused"}
+{"i": 12877, "en": "🦶 ground"}

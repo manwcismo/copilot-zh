@@ -1,0 +1,1610 @@
+{"i": 1, "en": "Cancel"}
+{"i": 2, "en": "Retry"}
+{"i": 3, "en": "Connection unavailable. Please try again."}
+{"i": 4, "en": "TypeScript"}
+{"i": 5, "en": "Development"}
+{"i": 6, "en": "Python"}
+{"i": 7, "en": "Commerce"}
+{"i": 8, "en": "Try again"}
+{"i": 9, "en": "New session"}
+{"i": 10, "en": "Close"}
+{"i": 11, "en": "Intelligence"}
+{"i": 12, "en": "JavaScript"}
+{"i": 13, "en": "Productivity"}
+{"i": 14, "en": "Pull request"}
+{"i": 15, "en": "Copy link"}
+{"i": 16, "en": "Session"}
+{"i": 17, "en": "Remove"}
+{"i": 18, "en": "Cloud"}
+{"i": 19, "en": "Copy path"}
+{"i": 20, "en": "Observability"}
+{"i": 21, "en": "Automations"}
+{"i": 22, "en": "Navigation"}
+{"i": 23, "en": "pull request"}
+{"i": 24, "en": "Project"}
+{"i": 25, "en": "Repository"}
+{"i": 26, "en": "Sessions"}
+{"i": 27, "en": "Chat"}
+{"i": 28, "en": "Edit"}
+{"i": 29, "en": "Issues"}
+{"i": 30, "en": "Pull requests"}
+{"i": 31, "en": "Copy"}
+{"i": 32, "en": "Infrastructure"}
+{"i": 33, "en": "Overview"}
+{"i": 34, "en": "Web"}
+{"i": 35, "en": "Agent"}
+{"i": 36, "en": "Dismiss"}
+{"i": 37, "en": "Save"}
+{"i": 38, "en": "Type"}
+{"i": 39, "en": "Created"}
+{"i": 40, "en": "Updated"}
+{"i": 41, "en": "Environment"}
+{"i": 42, "en": "General"}
+{"i": 43, "en": "Preview"}
+{"i": 44, "en": "Skill"}
+{"i": 45, "en": "Settings"}
+{"i": 46, "en": "Status"}
+{"i": 47, "en": "Create"}
+{"i": 48, "en": "Open on GitHub"}
+{"i": 49, "en": "Plugin"}
+{"i": 50, "en": "Stop"}
+{"i": 51, "en": "Bot"}
+{"i": 52, "en": "Branch"}
+{"i": 53, "en": "Changes"}
+{"i": 54, "en": "Copilot"}
+{"i": 55, "en": "Copy failed"}
+{"i": 56, "en": "Details"}
+{"i": 57, "en": "Enabled"}
+{"i": 58, "en": "Needs input"}
+{"i": 59, "en": "No repository"}
+{"i": 60, "en": "Side chat"}
+{"i": 61, "en": "Try again."}
+{"i": 62, "en": "Active"}
+{"i": 63, "en": "Artifacts"}
+{"i": 64, "en": "Comments"}
+{"i": 65, "en": "Disabled"}
+{"i": 66, "en": "Projects"}
+{"i": 67, "en": "Shift"}
+{"i": 68, "en": "Connect"}
+{"i": 69, "en": "Continue"}
+{"i": 70, "en": "Databases"}
+{"i": 71, "en": "Expression"}
+{"i": 72, "en": "Fix"}
+{"i": 73, "en": "GitHub Copilot"}
+{"i": 74, "en": "Instructions"}
+{"i": 75, "en": "Markdown"}
+{"i": 76, "en": "Name"}
+{"i": 77, "en": "Path"}
+{"i": 78, "en": "Paused"}
+{"i": 79, "en": "Personal"}
+{"i": 80, "en": "Plan"}
+{"i": 81, "en": "Run automation"}
+{"i": 82, "en": "Scheduled"}
+{"i": 83, "en": "Search users..."}
+{"i": 84, "en": "Send"}
+{"i": 85, "en": "Sessions and projects"}
+{"i": 86, "en": "About"}
+{"i": 87, "en": "Back"}
+{"i": 88, "en": "Checks"}
+{"i": 89, "en": "Connected"}
+{"i": 90, "en": "Copied"}
+{"i": 91, "en": "Loading"}
+{"i": 92, "en": "Memory"}
+{"i": 93, "en": "Open link"}
+{"i": 94, "en": "Recent"}
+{"i": 95, "en": "Reconnect"}
+{"i": 96, "en": "Run"}
+{"i": 97, "en": "Skipped"}
+{"i": 98, "en": "Update authorization"}
+{"i": 99, "en": "Aborted"}
+{"i": 100, "en": "Add server"}
+{"i": 101, "en": "Agent merge"}
+{"i": 102, "en": "Alt"}
+{"i": 103, "en": "Automation"}
+{"i": 104, "en": "Available"}
+{"i": 105, "en": "Canvas"}
+{"i": 106, "en": "Clear"}
+{"i": 107, "en": "Clear search"}
+{"i": 108, "en": "Computer Use"}
+{"i": 109, "en": "Customize"}
+{"i": 110, "en": "Discard"}
+{"i": 111, "en": "EOF"}
+{"i": 112, "en": "Enable"}
+{"i": 113, "en": "Inbox"}
+{"i": 114, "en": "Install"}
+{"i": 115, "en": "Interrupted"}
+{"i": 116, "en": "Milestone"}
+{"i": 117, "en": "New automation"}
+{"i": 118, "en": "Plugins"}
+{"i": 119, "en": "Project context is unavailable."}
+{"i": 120, "en": "Public"}
+{"i": 121, "en": "Refresh"}
+{"i": 122, "en": "Shell"}
+{"i": 123, "en": "Sign in"}
+{"i": 124, "en": "Tabs"}
+{"i": 125, "en": "UTC"}
+{"i": 126, "en": "Actions"}
+{"i": 127, "en": "Connection failed"}
+{"i": 128, "en": "Couldn't open file"}
+{"i": 129, "en": "Delete failed"}
+{"i": 130, "en": "Description"}
+{"i": 131, "en": "Disable"}
+{"i": 132, "en": "Environments"}
+{"i": 133, "en": "Label"}
+{"i": 134, "en": "Labels"}
+{"i": 135, "en": "MCP"}
+{"i": 136, "en": "Merge blocked"}
+{"i": 137, "en": "Mod"}
+{"i": 138, "en": "Model"}
+{"i": 139, "en": "Open in default app"}
+{"i": 140, "en": "Ready to merge"}
+{"i": 141, "en": "Rename"}
+{"i": 142, "en": "Reset"}
+{"i": 143, "en": "Reviews"}
+{"i": 144, "en": "Rust"}
+{"i": 145, "en": "Section"}
+{"i": 146, "en": "Skills"}
+{"i": 147, "en": "This canvas is no longer available."}
+{"i": 148, "en": "⌘ Click"}
+{"i": 149, "en": "Chats"}
+{"i": 150, "en": "Check again"}
+{"i": 151, "en": "Check your connection and try again."}
+{"i": 152, "en": "Clear filters"}
+{"i": 153, "en": "Command"}
+{"i": 154, "en": "Control"}
+{"i": 155, "en": "Ctrl"}
+{"i": 156, "en": "Folder"}
+{"i": 157, "en": "GitHub mergeability"}
+{"i": 158, "en": "Learn more"}
+{"i": 159, "en": "Location"}
+{"i": 160, "en": "Manage sessions"}
+{"i": 161, "en": "Model selection is unavailable"}
+{"i": 162, "en": "Needs attention"}
+{"i": 163, "en": "Open file"}
+{"i": 164, "en": "PLAIN"}
+{"i": 165, "en": "Ready"}
+{"i": 166, "en": "Review"}
+{"i": 167, "en": "Show"}
+{"i": 168, "en": "Skip"}
+{"i": 169, "en": "Staff"}
+{"i": 170, "en": "Standard"}
+{"i": 171, "en": "Starting session"}
+{"i": 172, "en": "Version"}
+{"i": 173, "en": ". This can't be undone."}
+{"i": 174, "en": "Add tab"}
+{"i": 175, "en": "Assignee"}
+{"i": 176, "en": "Background"}
+{"i": 177, "en": "Browser"}
+{"i": 178, "en": "Cancelled"}
+{"i": 179, "en": "Context"}
+{"i": 180, "en": "Delete automation"}
+{"i": 181, "en": "Disable automation"}
+{"i": 182, "en": "Discard changes"}
+{"i": 183, "en": "Display name"}
+{"i": 184, "en": "Dockerfile"}
+{"i": 185, "en": "Download"}
+{"i": 186, "en": "Duplicate"}
+{"i": 187, "en": "Enable automation"}
+{"i": 188, "en": "Library"}
+{"i": 189, "en": "Loading "}
+{"i": 190, "en": "MCP servers"}
+{"i": 191, "en": "Manage budget"}
+{"i": 192, "en": "Merge pull request"}
+{"i": 193, "en": "Mode"}
+{"i": 194, "en": "NaN"}
+{"i": 195, "en": "No sessions yet"}
+{"i": 196, "en": "Not exposed"}
+{"i": 197, "en": "OneDrive"}
+{"i": 198, "en": "Open pull request"}
+{"i": 199, "en": "Open session"}
+{"i": 200, "en": "Remove "}
+{"i": 201, "en": "Required"}
+{"i": 202, "en": "Required checks"}
+{"i": 203, "en": "Reset to default"}
+{"i": 204, "en": "Saved"}
+{"i": 205, "en": "Search"}
+{"i": 206, "en": "Table"}
+{"i": 207, "en": "Uninstall"}
+{"i": 208, "en": "Unread"}
+{"i": 209, "en": "date time timestamp"}
+{"i": 210, "en": "API key"}
+{"i": 211, "en": "Add a comment"}
+{"i": 212, "en": "Author"}
+{"i": 213, "en": "Build"}
+{"i": 214, "en": "Changes requested"}
+{"i": 215, "en": "Check for Updates…"}
+{"i": 216, "en": "Check that the file still exists on disk."}
+{"i": 217, "en": "Code"}
+{"i": 218, "en": "Columns"}
+{"i": 219, "en": "Comments must be separated from other tokens by white space characters"}
+{"i": 220, "en": "Connector"}
+{"i": 221, "en": "Copy URL"}
+{"i": 222, "en": "Couldn't copy"}
+{"i": 223, "en": "Custom"}
+{"i": 224, "en": "Cycle detected"}
+{"i": 225, "en": "Disabled in config"}
+{"i": 226, "en": "Disconnect"}
+{"i": 227, "en": "Enhance"}
+{"i": 228, "en": "Failed to start session"}
+{"i": 229, "en": "Filter"}
+{"i": 230, "en": "Git"}
+{"i": 231, "en": "GitHub Copilot is not connected."}
+{"i": 232, "en": "Go home"}
+{"i": 233, "en": "Invalid argument"}
+{"i": 234, "en": "Manual"}
+{"i": 235, "en": "Mentions"}
+{"i": 236, "en": "More options"}
+{"i": 237, "en": "Move down"}
+{"i": 238, "en": "Move up"}
+{"i": 239, "en": "No files found"}
+{"i": 240, "en": "Not planned"}
+{"i": 241, "en": "Notifications"}
+{"i": 242, "en": "Open canvas"}
+{"i": 243, "en": "Open changes"}
+{"i": 244, "en": "Open in…"}
+{"i": 245, "en": "Or type your own answer…"}
+{"i": 246, "en": "Prompt"}
+{"i": 247, "en": "Quote"}
+{"i": 248, "en": "Reason"}
+{"i": 249, "en": "Refine"}
+{"i": 250, "en": "Remote"}
+{"i": 251, "en": "Remote control"}
+{"i": 252, "en": "Reply"}
+{"i": 253, "en": "Response sent"}
+{"i": 254, "en": "Restart now"}
+{"i": 255, "en": "Review requested"}
+{"i": 256, "en": "Reviewers"}
+{"i": 257, "en": "Rows"}
+{"i": 258, "en": "Runs"}
+{"i": 259, "en": "Share as secret gist"}
+{"i": 260, "en": "Share feedback"}
+{"i": 261, "en": "Sign in required"}
+{"i": 262, "en": "Sign out"}
+{"i": 263, "en": "Sort"}
+{"i": 264, "en": "Start voice recording"}
+{"i": 265, "en": "Started"}
+{"i": 266, "en": "Started session"}
+{"i": 267, "en": "Status unavailable"}
+{"i": 268, "en": "Terminal"}
+{"i": 269, "en": "Title"}
+{"i": 270, "en": "Toggle panel"}
+{"i": 271, "en": "Unknown error"}
+{"i": 272, "en": "Usage hidden"}
+{"i": 273, "en": "You"}
+{"i": 274, "en": "false true null unknown"}
+{"i": 275, "en": "transform, opacity"}
+{"i": 276, "en": "true false null"}
+{"i": 277, "en": "Accessibility"}
+{"i": 278, "en": "Accounts"}
+{"i": 279, "en": "Add filter"}
+{"i": 280, "en": "Add link"}
+{"i": 281, "en": "Apply"}
+{"i": 282, "en": "Approved"}
+{"i": 283, "en": "Attach to prompt"}
+{"i": 284, "en": "Bold"}
+{"i": 285, "en": "CPU"}
+{"i": 286, "en": "Cloning repository..."}
+{"i": 287, "en": "Close detail panel"}
+{"i": 288, "en": "Command unavailable"}
+{"i": 289, "en": "Copilot CLI"}
+{"i": 290, "en": "Couldn't open My work"}
+{"i": 291, "en": "Couldn't open linked file"}
+{"i": 292, "en": "Create PR"}
+{"i": 293, "en": "Create session"}
+{"i": 294, "en": "Day of week"}
+{"i": 295, "en": "Debug tools"}
+{"i": 296, "en": "Default agent"}
+{"i": 297, "en": "Delete group"}
+{"i": 298, "en": "Dev"}
+{"i": 299, "en": "Edit comment body"}
+{"i": 300, "en": "Edit failed"}
+{"i": 301, "en": "Emphasis"}
+{"i": 302, "en": "Enable sound"}
+{"i": 303, "en": "Failed to update assignees"}
+{"i": 304, "en": "Gists"}
+{"i": 305, "en": "Has review annotations"}
+{"i": 306, "en": "In progress"}
+{"i": 307, "en": "Install skill"}
+{"i": 308, "en": "Keep editing"}
+{"i": 309, "en": "Keyboard shortcuts"}
+{"i": 310, "en": "Last updated"}
+{"i": 311, "en": "List"}
+{"i": 312, "en": "Load more"}
+{"i": 313, "en": "Managed"}
+{"i": 314, "en": "Message"}
+{"i": 315, "en": "Meta"}
+{"i": 316, "en": "Monday"}
+{"i": 317, "en": "Network"}
+{"i": 318, "en": "New section"}
+{"i": 319, "en": "No error details"}
+{"i": 320, "en": "No project"}
+{"i": 321, "en": "No results found"}
+{"i": 322, "en": "Not found"}
+{"i": 323, "en": "Open health check"}
+{"i": 324, "en": "Open in browser"}
+{"i": 325, "en": "Owner"}
+{"i": 326, "en": "PID"}
+{"i": 327, "en": "Patches"}
+{"i": 328, "en": "Preview image"}
+{"i": 329, "en": "Read"}
+{"i": 330, "en": "Reload"}
+{"i": 331, "en": "Remove account"}
+{"i": 332, "en": "Repositories"}
+{"i": 333, "en": "Resolved"}
+{"i": 334, "en": "Restart"}
+{"i": 335, "en": "Restart session"}
+{"i": 336, "en": "Resume"}
+{"i": 337, "en": "Reveal in "}
+{"i": 338, "en": "Review comments"}
+{"i": 339, "en": "Review requests"}
+{"i": 340, "en": "Revoke all trust"}
+{"i": 341, "en": "Select model"}
+{"i": 342, "en": "Set up voice dictation"}
+{"i": 343, "en": "Setup"}
+{"i": 344, "en": "Show in "}
+{"i": 345, "en": "Show less"}
+{"i": 346, "en": "Show more"}
+{"i": 347, "en": "Show pointer on hover"}
+{"i": 348, "en": "Show underlines"}
+{"i": 349, "en": "Stopped"}
+{"i": 350, "en": "Storage"}
+{"i": 351, "en": "Strikethrough"}
+{"i": 352, "en": "The file may have been moved or deleted."}
+{"i": 353, "en": "Tools"}
+{"i": 354, "en": "Tour"}
+{"i": 355, "en": "Trigger"}
+{"i": 356, "en": "Trust repository"}
+{"i": 357, "en": "Try a different search or adjust your filters."}
+{"i": 358, "en": "Unable to create Side chat"}
+{"i": 359, "en": "Untitled"}
+{"i": 360, "en": "Update"}
+{"i": 361, "en": "Update branch"}
+{"i": 362, "en": "Use keyboard shortcuts"}
+{"i": 363, "en": "View details"}
+{"i": 364, "en": "View release"}
+{"i": 365, "en": "Voice dictation"}
+{"i": 366, "en": "Wait for plan changes to finish saving"}
+{"i": 367, "en": "WebSocket not connected"}
+{"i": 368, "en": "Workspace"}
+{"i": 369, "en": "high school"}
+{"i": 370, "en": "to have"}
+{"i": 371, "en": "version control"}
+{"i": 372, "en": "-//w3c//dtd html 4.01 frameset//"}
+{"i": 373, "en": "-//w3c//dtd html 4.01 transitional//"}
+{"i": 374, "en": "Account"}
+{"i": 375, "en": "Account added"}
+{"i": 376, "en": "Add GitHub repository"}
+{"i": 377, "en": "Add app…"}
+{"i": 378, "en": "Add project"}
+{"i": 379, "en": "Add provider"}
+{"i": 380, "en": "Add reaction"}
+{"i": 381, "en": "Add skill"}
+{"i": 382, "en": "Add widget"}
+{"i": 383, "en": "After"}
+{"i": 384, "en": "Align center"}
+{"i": 385, "en": "Align left"}
+{"i": 386, "en": "Align right"}
+{"i": 387, "en": "All marketplaces"}
+{"i": 388, "en": "Anchor cannot be an empty string"}
+{"i": 389, "en": "Apostrophe"}
+{"i": 390, "en": "App"}
+{"i": 391, "en": "Aptos"}
+{"i": 392, "en": "Assignees"}
+{"i": 393, "en": "Attachment"}
+{"i": 394, "en": "Authorization refreshed"}
+{"i": 395, "en": "Automation details"}
+{"i": 396, "en": "Azure DevOps"}
+{"i": 397, "en": "Base URL"}
+{"i": 398, "en": "Bash"}
+{"i": 399, "en": "Before"}
+{"i": 400, "en": "Browse"}
+{"i": 401, "en": "Bulleted list"}
+{"i": 402, "en": "Cannot serialize items with `"}
+{"i": 403, "en": "Changes were requested in review."}
+{"i": 404, "en": "Character spacing"}
+{"i": 405, "en": "Checking improvements..."}
+{"i": 406, "en": "Checking installed plugins"}
+{"i": 407, "en": "Clipboard access isn't available."}
+{"i": 408, "en": "Close preview"}
+{"i": 409, "en": "Comment body"}
+{"i": 410, "en": "Commenter"}
+{"i": 411, "en": "Copy error"}
+{"i": 412, "en": "Could not save assignee changes. Please try again."}
+{"i": 413, "en": "Could not verify required merge rules"}
+{"i": 414, "en": "Couldn't copy the selected text."}
+{"i": 415, "en": "Courier New"}
+{"i": 416, "en": "Decrease indent"}
+{"i": 417, "en": "Delete file"}
+{"i": 418, "en": "Download a voice model to continue"}
+{"i": 419, "en": "Draggable item "}
+{"i": 420, "en": "Duration"}
+{"i": 421, "en": "Dynamic workflows"}
+{"i": 422, "en": "EMBED"}
+{"i": 423, "en": "EXP"}
+{"i": 424, "en": "Edit group"}
+{"i": 425, "en": "Edit layout"}
+{"i": 426, "en": "Edited"}
+{"i": 427, "en": "Expected a mapping for this tag"}
+{"i": 428, "en": "Expected a sequence for this tag"}
+{"i": 429, "en": "Experimental"}
+{"i": 430, "en": "Exposed"}
+{"i": 431, "en": "Failed to create notifications outline canvas"}
+{"i": 432, "en": "Failed to re-request review"}
+{"i": 433, "en": "Figma"}
+{"i": 434, "en": "Filter actions"}
+{"i": 435, "en": "Find in file"}
+{"i": 436, "en": "Find in page"}
+{"i": 437, "en": "Font"}
+{"i": 438, "en": "Font color"}
+{"i": 439, "en": "Friday"}
+{"i": 440, "en": "GMT"}
+{"i": 441, "en": "Georgia"}
+{"i": 442, "en": "Gist"}
+{"i": 443, "en": "GitHub API rate limit reached"}
+{"i": 444, "en": "GitHub CLI"}
+{"i": 445, "en": "GitHub's API rate limit was reached. Try again later."}
+{"i": 446, "en": "Group"}
+{"i": 447, "en": "HEX"}
+{"i": 448, "en": "Implicit keys of flow sequence pairs need to be on a single line"}
+{"i": 449, "en": "Import canvas from gist/URL"}
+{"i": 450, "en": "Increase indent"}
+{"i": 451, "en": "Invalid block scalar header"}
+{"i": 452, "en": "Involves"}
+{"i": 453, "en": "Italic"}
+{"i": 454, "en": "Java"}
+{"i": 455, "en": "Last run"}
+{"i": 456, "en": "Last-known pull request"}
+{"i": 457, "en": "Linked"}
+{"i": 458, "en": "Linked issues"}
+{"i": 459, "en": "Loading files…"}
+{"i": 460, "en": "Loading run"}
+{"i": 461, "en": "Logical"}
+{"i": 462, "en": "Manage accounts"}
+{"i": 463, "en": "Map keys must be unique"}
+{"i": 464, "en": "Menu"}
+{"i": 465, "en": "Merge permission"}
+{"i": 466, "en": "Messages"}
+{"i": 467, "en": "Module"}
+{"i": 468, "en": "My Copilot"}
+{"i": 469, "en": "New gist"}
+{"i": 470, "en": "Next"}
+{"i": 471, "en": "No active session is available to copy."}
+{"i": 472, "en": "No improvements available."}
+{"i": 473, "en": "No results"}
+{"i": 474, "en": "No usage limit"}
+{"i": 475, "en": "Not installed"}
+{"i": 476, "en": "Not now"}
+{"i": 477, "en": "Notification"}
+{"i": 478, "en": "OBJECT"}
+{"i": 479, "en": "OCT"}
+{"i": 480, "en": "Open full screen"}
+{"i": 481, "en": "Open in new session"}
+{"i": 482, "en": "Open issue"}
+{"i": 483, "en": "Open settings"}
+{"i": 484, "en": "Open terminal"}
+{"i": 485, "en": "Open your system microphone settings manually and allow GitHub to access your microphone."}
+{"i": 486, "en": "Outcome"}
+{"i": 487, "en": "Outdated"}
+{"i": 488, "en": "Output"}
+{"i": 489, "en": "Passed"}
+{"i": 490, "en": "Pattern"}
+{"i": 491, "en": "Personal account"}
+{"i": 492, "en": "Physical"}
+{"i": 493, "en": "Plain text"}
+{"i": 494, "en": "Please check your connection and try again."}
+{"i": 495, "en": "PowerShell"}
+{"i": 496, "en": "Project initialization failed"}
+{"i": 497, "en": "Pull request created"}
+{"i": 498, "en": "Pull request details are unavailable."}
+{"i": 499, "en": "Pull request.allLoading"}
+{"i": 500, "en": "Question unavailable"}
+{"i": 501, "en": "Queue message"}
+{"i": 502, "en": "Rate"}
+{"i": 503, "en": "Reasoning"}
+{"i": 504, "en": "Recheck access"}
+{"i": 505, "en": "Refresh repository trust"}
+{"i": 506, "en": "Refreshing base branch..."}
+{"i": 507, "en": "Result"}
+{"i": 508, "en": "Resume session"}
+{"i": 509, "en": "Resuming session"}
+{"i": 510, "en": "Review plan"}
+{"i": 511, "en": "Reviewed"}
+{"i": 512, "en": "Reviewed by"}
+{"i": 513, "en": "Ruby"}
+{"i": 514, "en": "Run "}
+{"i": 515, "en": "Run health check"}
+{"i": 516, "en": "Run options"}
+{"i": 517, "en": "SSH"}
+{"i": 518, "en": "SSH connection cancelled."}
+{"i": 519, "en": "STYLE"}
+{"i": 520, "en": "Saturday"}
+{"i": 521, "en": "Scheduled prompt"}
+{"i": 522, "en": "Secret"}
+{"i": 523, "en": "Send feedback"}
+{"i": 524, "en": "Send message"}
+{"i": 525, "en": "Sentry"}
+{"i": 526, "en": "Session creation cancelled."}
+{"i": 527, "en": "Set items must all have null values"}
+{"i": 528, "en": "Show in file manager"}
+{"i": 529, "en": "Something went wrong. Please try again."}
+{"i": 530, "en": "Spaces"}
+{"i": 531, "en": "Subscript"}
+{"i": 532, "en": "Sunday"}
+{"i": 533, "en": "Superscript"}
+{"i": 534, "en": "Tabs are not allowed as indentation"}
+{"i": 535, "en": "Tags and anchors must be separated from the next token by white space"}
+{"i": 536, "en": "Technical details:"}
+{"i": 537, "en": "The built-in Computer Use plugin is not installed."}
+{"i": 538, "en": "The extension returned an invalid repository selection."}
+{"i": 539, "en": "The pull request is already merged."}
+{"i": 540, "en": "The repository account changed. Refresh and try again."}
+{"i": 541, "en": "Themes"}
+{"i": 542, "en": "This browser tab is closed."}
+{"i": 543, "en": "This canvas is closing."}
+{"i": 544, "en": "This composer does not support choosing a model."}
+{"i": 545, "en": "Thursday"}
+{"i": 546, "en": "Try selecting it and copying manually."}
+{"i": 547, "en": "Tuesday"}
+{"i": 548, "en": "Undo"}
+{"i": 549, "en": "Upgrade"}
+{"i": 550, "en": "User review requested"}
+{"i": 551, "en": "Value"}
+{"i": 552, "en": "View automation"}
+{"i": 553, "en": "View logs"}
+{"i": 554, "en": "Viewed"}
+{"i": 555, "en": "WSL"}
+{"i": 556, "en": "Wait for the app to reconnect."}
+{"i": 557, "en": "Waiting"}
+{"i": 558, "en": "Wednesday"}
+{"i": 559, "en": "Window"}
+{"i": 560, "en": "Word"}
+{"i": 561, "en": "XML"}
+{"i": 562, "en": "YAML"}
+{"i": 563, "en": "Yesterday"}
+{"i": 564, "en": "Zoom"}
+{"i": 565, "en": "Zoom in"}
+{"i": 566, "en": "Zoom out"}
+{"i": 567, "en": "activity skipped"}
+{"i": 568, "en": "break visit"}
+{"i": 569, "en": "first aid"}
+{"i": 570, "en": "invalid distance too far back"}
+{"i": 571, "en": "not specified"}
+{"i": 572, "en": "pull requests"}
+{"i": 573, "en": "show path"}
+{"i": 574, "en": "skip children"}
+{"i": 575, "en": "unknown skill"}
+{"i": 576, "en": "use no memo"}
+{"i": 577, "en": "/ else block"}
+{"i": 578, "en": "A coordinator's own tab, never a workspace's."}
+{"i": 579, "en": "A pull request operation is already in progress."}
+{"i": 580, "en": "About GitHub Copilot"}
+{"i": 581, "en": "Account actions"}
+{"i": 582, "en": "Active time"}
+{"i": 583, "en": "Add account"}
+{"i": 584, "en": "Add artifact"}
+{"i": 585, "en": "Add assignee"}
+{"i": 586, "en": "Add folder"}
+{"i": 587, "en": "Add host"}
+{"i": 588, "en": "Add model by ID"}
+{"i": 589, "en": "Add repository"}
+{"i": 590, "en": "Add script"}
+{"i": 591, "en": "Add server…"}
+{"i": 592, "en": "Add table"}
+{"i": 593, "en": "Add to review"}
+{"i": 594, "en": "Added"}
+{"i": 595, "en": "Adding automation..."}
+{"i": 596, "en": "Agent merge reply attribution"}
+{"i": 597, "en": "AltLeft"}
+{"i": 598, "en": "AltRight"}
+{"i": 599, "en": "AnimationComplete"}
+{"i": 600, "en": "AnimationStart"}
+{"i": 601, "en": "Announcement duration"}
+{"i": 602, "en": "Approve all"}
+{"i": 603, "en": "Architecture"}
+{"i": 604, "en": "Archive 1 session"}
+{"i": 605, "en": "Archive failed"}
+{"i": 606, "en": "Archive sessions without confirmation"}
+{"i": 607, "en": "Archived"}
+{"i": 608, "en": "Arrow"}
+{"i": 609, "en": "Ask a side question"}
+{"i": 610, "en": "Assigned to me"}
+{"i": 611, "en": "Atlassian"}
+{"i": 612, "en": "Authentication"}
+{"i": 613, "en": "Auto-start issue sessions"}
+{"i": 614, "en": "Automation group"}
+{"i": 615, "en": "BASE"}
+{"i": 616, "en": "Back to inbox"}
+{"i": 617, "en": "Base"}
+{"i": 618, "en": "Blue"}
+{"i": 619, "en": "Bool"}
+{"i": 620, "en": "Branch is behind base"}
+{"i": 621, "en": "Browse catalog"}
+{"i": 622, "en": "Browser preview is unavailable."}
+{"i": 623, "en": "CI status"}
+{"i": 624, "en": "Cache tier"}
+{"i": 625, "en": "Cancel schedule"}
+{"i": 626, "en": "Canvases"}
+{"i": 627, "en": "Captured region"}
+{"i": 628, "en": "Change account"}
+{"i": 629, "en": "Changed files"}
+{"i": 630, "en": "Chart settings"}
+{"i": 631, "en": "Check for updates"}
+{"i": 632, "en": "Checking for updates…"}
+{"i": 633, "en": "ChildOp SiblingOp, LogicOp"}
+{"i": 634, "en": "Chrome DevTools profiler"}
+{"i": 635, "en": "Chrome profiler"}
+{"i": 636, "en": "Clear formatting"}
+{"i": 637, "en": "Clone repository"}
+{"i": 638, "en": "Close find"}
+{"i": 639, "en": "Close reason"}
+{"i": 640, "en": "Close tab"}
+{"i": 641, "en": "Close with comment"}
+{"i": 642, "en": "CodeMirror plugin crashed"}
+{"i": 643, "en": "Combobox"}
+{"i": 644, "en": "Comment body cannot be empty"}
+{"i": 645, "en": "Commit attribution"}
+{"i": 646, "en": "Commits"}
+{"i": 647, "en": "Completion could not be confirmed."}
+{"i": 648, "en": "Conflicts"}
+{"i": 649, "en": "Connecting"}
+{"i": 650, "en": "Connectors"}
+{"i": 651, "en": "Context size"}
+{"i": 652, "en": "Context usage is available once you start a conversation."}
+{"i": 653, "en": "ControlLeft"}
+{"i": 654, "en": "ControlRight"}
+{"i": 655, "en": "Copied to clipboard"}
+{"i": 656, "en": "Copilot Business"}
+{"i": 657, "en": "Copilot Enterprise"}
+{"i": 658, "en": "Copilot Notification"}
+{"i": 659, "en": "Copilot Pro"}
+{"i": 660, "en": "Copilot Pro+"}
+{"i": 661, "en": "Copilot sessions are unavailable"}
+{"i": 662, "en": "Copy config file path"}
+{"i": 663, "en": "Copy contents"}
+{"i": 664, "en": "Copy logs"}
+{"i": 665, "en": "Copy snapshot JSON"}
+{"i": 666, "en": "Copy text"}
+{"i": 667, "en": "Could not create session"}
+{"i": 668, "en": "Could not open System Settings"}
+{"i": 669, "en": "Could not re-request the review. Please try again."}
+{"i": 670, "en": "Couldn't add sub-issue"}
+{"i": 671, "en": "Couldn't copy the code automatically"}
+{"i": 672, "en": "Couldn't copy to clipboard."}
+{"i": 673, "en": "Couldn't delete artifact"}
+{"i": 674, "en": "Couldn't load more"}
+{"i": 675, "en": "Couldn't load repositories."}
+{"i": 676, "en": "Couldn't reload this conversation"}
+{"i": 677, "en": "Couldn't retry session"}
+{"i": 678, "en": "Coverage"}
+{"i": 679, "en": "Create nested session"}
+{"i": 680, "en": "Create new repository"}
+{"i": 681, "en": "Create pull request"}
+{"i": 682, "en": "Create skill"}
+{"i": 683, "en": "Create sub-issue"}
+{"i": 684, "en": "Created session"}
+{"i": 685, "en": "Creating session"}
+{"i": 686, "en": "Cycle agent modes with Shift + Tab"}
+{"i": 687, "en": "Data"}
+{"i": 688, "en": "Declared "}
+{"i": 689, "en": "Decline"}
+{"i": 690, "en": "Delete "}
+{"i": 691, "en": "Delete chats without confirmation"}
+{"i": 692, "en": "Delete schedule"}
+{"i": 693, "en": "Delete session"}
+{"i": 694, "en": "Delete sessions without confirmation"}
+{"i": 695, "en": "Deny"}
+{"i": 696, "en": "Diff"}
+{"i": 697, "en": "Differentiate without color"}
+{"i": 698, "en": "Discard unsaved changes?"}
+{"i": 699, "en": "Draft persistence is unavailable."}
+{"i": 700, "en": "EQUALS"}
+{"i": 701, "en": "Edit automation"}
+{"i": 702, "en": "Edit shortcut"}
+{"i": 703, "en": "Editor mode"}
+{"i": 704, "en": "Emoji"}
+{"i": 705, "en": "EmphasisMark"}
+{"i": 706, "en": "Enable Computer Use"}
+{"i": 707, "en": "Enable or disable all keyboard shortcuts."}
+{"i": 708, "en": "Enable plugin"}
+{"i": 709, "en": "Enable skill"}
+{"i": 710, "en": "Enter a reason for dismissing this review."}
+{"i": 711, "en": "Enter feedback or attach context to continue"}
+{"i": 712, "en": "EntityStart"}
+{"i": 713, "en": "Error details"}
+{"i": 714, "en": "Error duration"}
+{"i": 715, "en": "Event"}
+{"i": 716, "en": "Events"}
+{"i": 717, "en": "Every hour"}
+{"i": 718, "en": "Excel"}
+{"i": 719, "en": "Excel workbook"}
+{"i": 720, "en": "Execution"}
+{"i": 721, "en": "Expected text."}
+{"i": 722, "en": "Export unavailable"}
+{"i": 723, "en": "Extension"}
+{"i": 724, "en": "Extensions"}
+{"i": 725, "en": "Extensions are turned off in Copilot settings."}
+{"i": 726, "en": "External navigation is not allowed"}
+{"i": 727, "en": "Failed to load the skill."}
+{"i": 728, "en": "Failed to open folder picker:"}
+{"i": 729, "en": "Failed to restore session"}
+{"i": 730, "en": "Failed to update labels"}
+{"i": 731, "en": "Failed to update milestone"}
+{"i": 732, "en": "Fallback"}
+{"i": 733, "en": "File read aborted"}
+{"i": 734, "en": "Filters"}
+{"i": 735, "en": "Find"}
+{"i": 736, "en": "Find and replace"}
+{"i": 737, "en": "Fix unresolved comments"}
+{"i": 738, "en": "Float"}
+{"i": 739, "en": "For safety, merge is disabled until required checks and approval rules can be verified."}
+{"i": 740, "en": "ForStatement"}
+{"i": 741, "en": "Fork session"}
+{"i": 742, "en": "Forward"}
+{"i": 743, "en": "Found"}
+{"i": 744, "en": "Free"}
+{"i": 745, "en": "From GitHub catalogue"}
+{"i": 746, "en": "Git credentials"}
+{"i": 747, "en": "GitHub CLI credentials"}
+{"i": 748, "en": "GitHub Copilot app"}
+{"i": 749, "en": "GitHub Enterprise Server"}
+{"i": 750, "en": "GitHub auth"}
+{"i": 751, "en": "GitHub organization single sign-on authorization is required."}
+{"i": 752, "en": "Give feedback"}
+{"i": 753, "en": "Go back"}
+{"i": 754, "en": "Go to file"}
+{"i": 755, "en": "Goal"}
+{"i": 756, "en": "Google Drive"}
+{"i": 757, "en": "Green"}
+{"i": 758, "en": "Group access changed during discovery."}
+{"i": 759, "en": "Groups"}
+{"i": 760, "en": "Has"}
+{"i": 761, "en": "Header"}
+{"i": 762, "en": "Health check"}
+{"i": 763, "en": "Health check logs"}
+{"i": 764, "en": "Healthy"}
+{"i": 765, "en": "Hide"}
+{"i": 766, "en": "Hide file tree"}
+{"i": 767, "en": "Hourly"}
+{"i": 768, "en": "Increase contrast"}
+{"i": 769, "en": "Inf"}
+{"i": 770, "en": "Insert"}
+{"i": 771, "en": "Insert table"}
+{"i": 772, "en": "Install plugin"}
+{"i": 773, "en": "Int"}
+{"i": 774, "en": "Interaction hints"}
+{"i": 775, "en": "Invalid input"}
+{"i": 776, "en": "Issue created"}
+{"i": 777, "en": "Items matching this filter will appear here."}
+{"i": 778, "en": "JSX"}
+{"i": 779, "en": "Justify"}
+{"i": 780, "en": "Keep current branch"}
+{"i": 781, "en": "Keep running when window is closed"}
+{"i": 782, "en": "Key"}
+{"i": 783, "en": "Kind"}
+{"i": 784, "en": "Kotlin"}
+{"i": 785, "en": "LeafBlock"}
+{"i": 786, "en": "Legacy"}
+{"i": 787, "en": "Leva panel"}
+{"i": 788, "en": "License and Open Source Notices"}
+{"i": 789, "en": "Limit reached"}
+{"i": 790, "en": "LineComment"}
+{"i": 791, "en": "Link copied"}
+{"i": 792, "en": "Linked pull requests"}
+{"i": 793, "en": "Loading automations..."}
+{"i": 794, "en": "Loading description"}
+{"i": 795, "en": "Loading environments"}
+{"i": 796, "en": "Loading merge status"}
+{"i": 797, "en": "Local network"}
+{"i": 798, "en": "Long context"}
+{"i": 799, "en": "MCP inventory unavailable"}
+{"i": 800, "en": "META"}
+{"i": 801, "en": "MainControl"}
+{"i": 802, "en": "Make links easier to distinguish from surrounding text."}
+{"i": 803, "en": "Manage"}
+{"i": 804, "en": "Manage marketplaces"}
+{"i": 805, "en": "Manage plan"}
+{"i": 806, "en": "MapSet"}
+{"i": 807, "en": "Mark as read"}
+{"i": 808, "en": "Markdown clipboard worker failed:"}
+{"i": 809, "en": "Marketplace configuration is in progress."}
+{"i": 810, "en": "Marketplaces"}
+{"i": 811, "en": "May"}
+{"i": 812, "en": "Memory update"}
+{"i": 813, "en": "Merge state"}
+{"i": 814, "en": "Message not sent"}
+{"i": 815, "en": "MetaLeft"}
+{"i": 816, "en": "MetaRight"}
+{"i": 817, "en": "Microphone access denied"}
+{"i": 818, "en": "Microphone unavailable"}
+{"i": 819, "en": "Microsoft Foundry"}
+{"i": 820, "en": "Minigame disposed"}
+{"i": 821, "en": "Minute"}
+{"i": 822, "en": "Mismatched change set lengths"}
+{"i": 823, "en": "Missing pull request context."}
+{"i": 824, "en": "Mixed"}
+{"i": 825, "en": "Model providers"}
+{"i": 826, "en": "Model state unavailable"}
+{"i": 827, "en": "Models"}
+{"i": 828, "en": "NFKD"}
+{"i": 829, "en": "NINE"}
+{"i": 830, "en": "NUM"}
+{"i": 831, "en": "NamedEntity"}
+{"i": 832, "en": "Neutral"}
+{"i": 833, "en": "New file"}
+{"i": 834, "en": "New folder"}
+{"i": 835, "en": "New issue"}
+{"i": 836, "en": "New session in repository..."}
+{"i": 837, "en": "New space"}
+{"i": 838, "en": "New view"}
+{"i": 839, "en": "New window"}
+{"i": 840, "en": "New worktree"}
+{"i": 841, "en": "Next match"}
+{"i": 842, "en": "Next run"}
+{"i": 843, "en": "Next run unavailable"}
+{"i": 844, "en": "Next step unavailable"}
+{"i": 845, "en": "Nice"}
+{"i": 846, "en": "No active session"}
+{"i": 847, "en": "No answer"}
+{"i": 848, "en": "No changes"}
+{"i": 849, "en": "No models available"}
+{"i": 850, "en": "No output"}
+{"i": 851, "en": "No pinned sessions yet"}
+{"i": 852, "en": "No repositories found"}
+{"i": 853, "en": "No sessions found"}
+{"i": 854, "en": "No skills found"}
+{"i": 855, "en": "No skills match the current filters"}
+{"i": 856, "en": "Not connected"}
+{"i": 857, "en": "Not yet supported"}
+{"i": 858, "en": "Nothing to show"}
+{"i": 859, "en": "Notion"}
+{"i": 860, "en": "Numbered list"}
+{"i": 861, "en": "NumericDecimal"}
+{"i": 862, "en": "NumericHex"}
+{"i": 863, "en": "NumericStart"}
+{"i": 864, "en": "OPTION"}
+{"i": 865, "en": "Office artifact"}
+{"i": 866, "en": "Open System Settings"}
+{"i": 867, "en": "Open as chat"}
+{"i": 868, "en": "Open as session"}
+{"i": 869, "en": "Open folder"}
+{"i": 870, "en": "Open in"}
+{"i": 871, "en": "Open in app failed"}
+{"i": 872, "en": "Open in new tab"}
+{"i": 873, "en": "Open in new window"}
+{"i": 874, "en": "Open link. Opens in a new browser tab."}
+{"i": 875, "en": "Open on GitHub. Opens in a new browser tab."}
+{"i": 876, "en": "Open on GitHub.com"}
+{"i": 877, "en": "Open plan"}
+{"i": 878, "en": "Open preview"}
+{"i": 879, "en": "Option"}
+{"i": 880, "en": "Outbound internet"}
+{"i": 881, "en": "PARAM"}
+{"i": 882, "en": "PHP"}
+{"i": 883, "en": "Package"}
+{"i": 884, "en": "ParenthesizedContent StringLiteral"}
+{"i": 885, "en": "Permanently deletes"}
+{"i": 886, "en": "Permanently deletes "}
+{"i": 887, "en": "Phases"}
+{"i": 888, "en": "Play a sound when a session needs attention."}
+{"i": 889, "en": "Playwright"}
+{"i": 890, "en": "Plugin inventory unavailable"}
+{"i": 891, "en": "PowerPoint presentation"}
+{"i": 892, "en": "Preparing project..."}
+{"i": 893, "en": "Previous"}
+{"i": 894, "en": "Previous match"}
+{"i": 895, "en": "Priorities"}
+{"i": 896, "en": "Priority removed"}
+{"i": 897, "en": "Priority saved"}
+{"i": 898, "en": "Profile update"}
+{"i": 899, "en": "Provider"}
+{"i": 900, "en": "Provider PR UI is unavailable."}
+{"i": 901, "en": "Provides "}
+{"i": 902, "en": "Pull request action failed"}
+{"i": 903, "en": "Query"}
+{"i": 904, "en": "Question"}
+{"i": 905, "en": "Queue"}
+{"i": 906, "en": "Queue action in progress"}
+{"i": 907, "en": "Queue failed"}
+{"i": 908, "en": "Reading SSH keys..."}
+{"i": 909, "en": "Reconnect required"}
+{"i": 910, "en": "Reconnecting"}
+{"i": 911, "en": "Recovery"}
+{"i": 912, "en": "Recreate the worktree from the session menu, then retry."}
+{"i": 913, "en": "Red"}
+{"i": 914, "en": "Redo"}
+{"i": 915, "en": "Reference"}
+{"i": 916, "en": "References"}
+{"i": 917, "en": "Refresh group access"}
+{"i": 918, "en": "Remove project"}
+{"i": 919, "en": "Remove repository"}
+{"i": 920, "en": "Rename file"}
+{"i": 921, "en": "Rename session"}
+{"i": 922, "en": "Reorder views"}
+{"i": 923, "en": "Replace key"}
+{"i": 924, "en": "Reply failed"}
+{"i": 925, "en": "Repository pages unavailable"}
+{"i": 926, "en": "Request changes"}
+{"i": 927, "en": "Reset GitHub Agent"}
+{"i": 928, "en": "Restart failed"}
+{"i": 929, "en": "Restarting session…"}
+{"i": 930, "en": "Restore"}
+{"i": 931, "en": "Restore "}
+{"i": 932, "en": "Restore session"}
+{"i": 933, "en": "Resume is in progress."}
+{"i": 934, "en": "Retry commits"}
+{"i": 935, "en": "Retry environments"}
+{"i": 936, "en": "Retry group"}
+{"i": 937, "en": "Retry runs"}
+{"i": 938, "en": "Review improvement"}
+{"i": 939, "en": "Review required"}
+{"i": 940, "en": "Role"}
+{"i": 941, "en": "Run command"}
+{"i": 942, "en": "Run on"}
+{"i": 943, "en": "SEMI"}
+{"i": 944, "en": "SOURCE"}
+{"i": 945, "en": "SQL"}
+{"i": 946, "en": "Sandbox new sessions"}
+{"i": 947, "en": "Save as new view"}
+{"i": 948, "en": "Save changes"}
+{"i": 949, "en": "Save to repo"}
+{"i": 950, "en": "Save to this view"}
+{"i": 951, "en": "Saving"}
+{"i": 952, "en": "Scale the whole interface for larger text and controls."}
+{"i": 953, "en": "Schedule"}
+{"i": 954, "en": "Search automations"}
+{"i": 955, "en": "Search milestones..."}
+{"i": 956, "en": "Search recent prompts"}
+{"i": 957, "en": "Search recent prompts..."}
+{"i": 958, "en": "Search repositories..."}
+{"i": 959, "en": "Search your repositories…"}
+{"i": 960, "en": "Searching"}
+{"i": 961, "en": "Select a date"}
+{"i": 962, "en": "Select account"}
+{"i": 963, "en": "Select an option"}
+{"i": 964, "en": "Select folder"}
+{"i": 965, "en": "Select project"}
+{"i": 966, "en": "Server ready pattern"}
+{"i": 967, "en": "Session archived"}
+{"i": 968, "en": "Session creation failed"}
+{"i": 969, "en": "Set automatic approvals"}
+{"i": 970, "en": "Sets Copilot to Interactive, Plan, or Autopilot. Requires Use keyboard shortcuts enabled."}
+{"i": 971, "en": "ShiftLeft"}
+{"i": 972, "en": "ShiftRight"}
+{"i": 973, "en": "Show Git-ignored files"}
+{"i": 974, "en": "Show file tree"}
+{"i": 975, "en": "Show navigation hint"}
+{"i": 976, "en": "Side chats"}
+{"i": 977, "en": "Sign in to GitHub"}
+{"i": 978, "en": "SingleExpression"}
+{"i": 979, "en": "Size"}
+{"i": 980, "en": "Some canvas extensions couldn't load."}
+{"i": 981, "en": "Sources"}
+{"i": 982, "en": "Spaces is not available."}
+{"i": 983, "en": "Stack"}
+{"i": 984, "en": "Start new session"}
+{"i": 985, "en": "Start on system start"}
+{"i": 986, "en": "Start session"}
+{"i": 987, "en": "Start session in repository"}
+{"i": 988, "en": "Starting"}
+{"i": 989, "en": "Status unknown"}
+{"i": 990, "en": "Still checking whether this can be merged."}
+{"i": 991, "en": "Strict"}
+{"i": 992, "en": "Stripe"}
+{"i": 993, "en": "Subscribed"}
+{"i": 994, "en": "Suggestions"}
+{"i": 995, "en": "Summary"}
+{"i": 996, "en": "Supported"}
+{"i": 997, "en": "Swift"}
+{"i": 998, "en": "System prompt"}
+{"i": 999, "en": "TBODY"}
+{"i": 1000, "en": "TFOOT"}
+{"i": 1001, "en": "THEAD"}
+{"i": 1002, "en": "TITLE"}
+{"i": 1003, "en": "TOML"}
+{"i": 1004, "en": "TRACK"}
+{"i": 1005, "en": "TSX"}
+{"i": 1006, "en": "TableDelimiter"}
+{"i": 1007, "en": "Terminal command failed"}
+{"i": 1008, "en": "The extension response did not match the transient canvas."}
+{"i": 1009, "en": "The file path is not available yet."}
+{"i": 1010, "en": "The selected environment was removed."}
+{"i": 1011, "en": "Theme"}
+{"i": 1012, "en": "This canvas is no longer available. Refresh the inspector and try again."}
+{"i": 1013, "en": "This conversation is still saved on this device — the agent just couldn't reattach to it. Try again. If it keeps failing, start a new session."}
+{"i": 1014, "en": "This is the period when JavaScript hooks and other JavaScript outside of React Renders run."}
+{"i": 1015, "en": "This session isn't loaded yet."}
+{"i": 1016, "en": "Today"}
+{"i": 1017, "en": "Toggle sidebar"}
+{"i": 1018, "en": "Tool calls"}
+{"i": 1019, "en": "Tool permissions"}
+{"i": 1020, "en": "Tooltip"}
+{"i": 1021, "en": "TooltipContent"}
+{"i": 1022, "en": "Trust all future changes"}
+{"i": 1023, "en": "Type your answer"}
+{"i": 1024, "en": "Underline"}
+{"i": 1025, "en": "Unknown project"}
+{"i": 1026, "en": "Unresolved review comments"}
+{"i": 1027, "en": "Untitled chat"}
+{"i": 1028, "en": "Update branch prompt"}
+{"i": 1029, "en": "Update channel"}
+{"i": 1030, "en": "Update plugins automatically"}
+{"i": 1031, "en": "Updating"}
+{"i": 1032, "en": "Updating all plugins"}
+{"i": 1033, "en": "Usage"}
+{"i": 1034, "en": "Use"}
+{"i": 1035, "en": "Use a pointer cursor over buttons and links."}
+{"i": 1036, "en": "Vercel"}
+{"i": 1037, "en": "View"}
+{"i": 1038, "en": "View Release…"}
+{"i": 1039, "en": "View on GitHub"}
+{"i": 1040, "en": "View session"}
+{"i": 1041, "en": "Voice dictation needs a local transcription model. Download one in Settings → Voice dictation, then try again."}
+{"i": 1042, "en": "Volume"}
+{"i": 1043, "en": "WebSocket URL"}
+{"i": 1044, "en": "Weight"}
+{"i": 1045, "en": "Won’t ask again for"}
+{"i": 1046, "en": "Word document"}
+{"i": 1047, "en": "Workflow"}
+{"i": 1048, "en": "Workflow run"}
+{"i": 1049, "en": "Worktree"}
+{"i": 1050, "en": "Worktree missing"}
+{"i": 1051, "en": "Writable"}
+{"i": 1052, "en": "Yellow"}
+{"i": 1053, "en": "You can close this window and return to GitHub Copilot."}
+{"i": 1054, "en": "You'll be signed out of the app."}
+{"i": 1055, "en": "ZERO"}
+{"i": 1056, "en": "artificial intelligence"}
+{"i": 1057, "en": "at night"}
+{"i": 1058, "en": "canvas extensions"}
+{"i": 1059, "en": "featured extensions"}
+{"i": 1060, "en": "image not shown"}
+{"i": 1061, "en": "import canvas from gist url github"}
+{"i": 1062, "en": "in the afternoon"}
+{"i": 1063, "en": "in the evening"}
+{"i": 1064, "en": "in the morning"}
+{"i": 1065, "en": "issue artifact"}
+{"i": 1066, "en": "less than a second"}
+{"i": 1067, "en": "more models"}
+{"i": 1068, "en": "pr review"}
+{"i": 1069, "en": "relative -mx-1 -mt-1 h-10 border-b border-muted"}
+{"i": 1070, "en": "repository configuration"}
+{"i": 1071, "en": "request changes"}
+{"i": 1072, "en": "review comment body…"}
+{"i": 1073, "en": "show disk usage"}
+{"i": 1074, "en": "show timestamp"}
+{"i": 1075, "en": "speech bubble"}
+{"i": 1076, "en": " FPS"}
+{"i": 1077, "en": " Try again."}
+{"i": 1078, "en": " and analyze the function call times."}
+{"i": 1079, "en": " closed this"}
+{"i": 1080, "en": " to see exactly what functions took the longest to execute."}
+{"i": 1081, "en": " was dropped."}
+{"i": 1082, "en": " · Working"}
+{"i": 1083, "en": "\"not planned\""}
+{"i": 1084, "en": "$sizes$rowHeight auto"}
+{"i": 1085, "en": "' has already been used."}
+{"i": 1086, "en": "'self' 'unsafe-inline'"}
+{"i": 1087, "en": "'self' blob:"}
+{"i": 1088, "en": "'self' data:"}
+{"i": 1089, "en": ", Pinned"}
+{"i": 1090, "en": ", Preview"}
+{"i": 1091, "en": ", opens in a new browser tab"}
+{"i": 1092, "en": "-//w3c//dtd xhtml 1.0 frameset//"}
+{"i": 1093, "en": "-//w3c//dtd xhtml 1.0 transitional//"}
+{"i": 1094, "en": "-//w3o//dtd w3 html strict 3.0//en//"}
+{"i": 1095, "en": "-/w3c/dtd html 4.0 transitional/en"}
+{"i": 1096, "en": "-mx-2 flex flex-col gap-1"}
+{"i": 1097, "en": ". Missing data before this point."}
+{"i": 1098, "en": ". Opens in a new browser tab."}
+{"i": 1099, "en": ".cm-cursor, .cm-dropCursor"}
+{"i": 1100, "en": "/chronicle cost-tips"}
+{"i": 1101, "en": "0 pt"}
+{"i": 1102, "en": "1 day"}
+{"i": 1103, "en": "1 hour"}
+{"i": 1104, "en": "1 minute"}
+{"i": 1105, "en": "1 required check is failing."}
+{"i": 1106, "en": "1 review comment is unresolved."}
+{"i": 1107, "en": "1px solid black"}
+{"i": 1108, "en": "1px solid silver"}
+{"i": 1109, "en": "6 pt"}
+{"i": 1110, "en": "A background session"}
+{"i": 1111, "en": "A block sequence may not be used as an implicit map key"}
+{"i": 1112, "en": "A document argument is required"}
+{"i": 1113, "en": "A node can have at most one anchor"}
+{"i": 1114, "en": "A node can have at most one tag"}
+{"i": 1115, "en": "A plugin operation is in progress"}
+{"i": 1116, "en": "A reliable tour couldn't be generated from the selected changes."}
+{"i": 1117, "en": "A reviewer has requested changes, and they must be resolved before merging."}
+{"i": 1118, "en": "A run is already active or being requested."}
+{"i": 1119, "en": "A short description of your project"}
+{"i": 1120, "en": "APPLET"}
+{"i": 1121, "en": "ASIDE"}
+{"i": 1122, "en": "Absolute path to the workspace root."}
+{"i": 1123, "en": "Abuse"}
+{"i": 1124, "en": "Accept"}
+{"i": 1125, "en": "Access type SKU"}
+{"i": 1126, "en": "Accessibility audit"}
+{"i": 1127, "en": "Account this project uses for repositories, pull requests, and agent tools."}
+{"i": 1128, "en": "Action required"}
+{"i": 1129, "en": "Activate voice transcription"}
+{"i": 1130, "en": "Activation"}
+{"i": 1131, "en": "Activity"}
+{"i": 1132, "en": "Add Enterprise Cloud account"}
+{"i": 1133, "en": "Add MCP Server"}
+{"i": 1134, "en": "Add a README"}
+{"i": 1135, "en": "Add automation to group"}
+{"i": 1136, "en": "Add column"}
+{"i": 1137, "en": "Add custom server"}
+{"i": 1138, "en": "Add existing issue"}
+{"i": 1139, "en": "Add files"}
+{"i": 1140, "en": "Add marketplace"}
+{"i": 1141, "en": "Add model"}
+{"i": 1142, "en": "Add priority"}
+{"i": 1143, "en": "Add property"}
+{"i": 1144, "en": "Add repositories"}
+{"i": 1145, "en": "Add reviewer"}
+{"i": 1146, "en": "Adding marketplace…"}
+{"i": 1147, "en": "Additional instructions"}
+{"i": 1148, "en": "Additional read-only"}
+{"i": 1149, "en": "Additional read/write"}
+{"i": 1150, "en": "Adjust notification volume."}
+{"i": 1151, "en": "Advanced"}
+{"i": 1152, "en": "Agency"}
+{"i": 1153, "en": "Agency is being installed."}
+{"i": 1154, "en": "Agent changed to Default."}
+{"i": 1155, "en": "Agent merge check-in"}
+{"i": 1156, "en": "Agent merge checked"}
+{"i": 1157, "en": "Agent merge instructions"}
+{"i": 1158, "en": "Agent name"}
+{"i": 1159, "en": "Agent-driven workflow interfaces."}
+{"i": 1160, "en": "Alert reference"}
+{"i": 1161, "en": "Alias cannot be an empty string"}
+{"i": 1162, "en": "Alias nodes cannot have tags"}
+{"i": 1163, "en": "Alias resolution is disabled"}
+{"i": 1164, "en": "All automations"}
+{"i": 1165, "en": "All filters"}
+{"i": 1166, "en": "All integrations"}
+{"i": 1167, "en": "All mapping items must start at the same column"}
+{"i": 1168, "en": "All required review comments are resolved."}
+{"i": 1169, "en": "All sequence items must start at the same column"}
+{"i": 1170, "en": "All sources"}
+{"i": 1171, "en": "All types"}
+{"i": 1172, "en": "Allow authenticated HTTPS Git operations inside the sandbox."}
+{"i": 1173, "en": "Allow connections to internet services such as GitHub and package registries."}
+{"i": 1174, "en": "Allow loopback and local-network connections, including local development servers."}
+{"i": 1175, "en": "Allow microphone access for GitHub in System Settings, then try again."}
+{"i": 1176, "en": "Allow sessions to request control of apps and windows when needed."}
+{"i": 1177, "en": "Allow the GitHub CLI to authenticate inside the sandbox."}
+{"i": 1178, "en": "Already merged."}
+{"i": 1179, "en": "AltGraph"}
+{"i": 1180, "en": "Always allowed apps"}
+{"i": 1181, "en": "Always allowed apps reset. Computer Use will ask again next time."}
+{"i": 1182, "en": "Always ask"}
+{"i": 1183, "en": "An active session is required to ask a side question."}
+{"i": 1184, "en": "An active session is required to clear it."}
+{"i": 1185, "en": "An active session is required to collect debug logs."}
+{"i": 1186, "en": "An active session is required to fork it."}
+{"i": 1187, "en": "An active session is required to manage skills."}
+{"i": 1188, "en": "An active session is required to merge to parent."}
+{"i": 1189, "en": "An active session is required to reset tool approvals."}
+{"i": 1190, "en": "An active session is required to restart it."}
+{"i": 1191, "en": "An active session is required to toggle remote control."}
+{"i": 1192, "en": "An alias node must not specify any properties"}
+{"i": 1193, "en": "An operation is already in progress."}
+{"i": 1194, "en": "An unexpected error occurred."}
+{"i": 1195, "en": "An unexpected error occurred. Please try again."}
+{"i": 1196, "en": "And"}
+{"i": 1197, "en": "Announce keys to press for atypical interactions."}
+{"i": 1198, "en": "Another open tab is using this file's identity."}
+{"i": 1199, "en": "Answer"}
+{"i": 1200, "en": "Answer was not accepted"}
+{"i": 1201, "en": "Anthropic"}
+{"i": 1202, "en": "AnyLabel"}
+{"i": 1203, "en": "Apify"}
+{"i": 1204, "en": "App canvas action telemetry was not delivered"}
+{"i": 1205, "en": "Appearance"}
+{"i": 1206, "en": "Append a short attribution line to the replies agent merge posts when it resolves review comments, noting they were made automatically by the GitHub Copilot app."}
+{"i": 1207, "en": "Applies when this session starts."}
+{"i": 1208, "en": "Approve and run"}
+{"i": 1209, "en": "Apps you always allow can be controlled without asking. Removing an app asks again next time."}
+{"i": 1210, "en": "April"}
+{"i": 1211, "en": "Archive merged sessions"}
+{"i": 1212, "en": "Archive session"}
+{"i": 1213, "en": "Archived session"}
+{"i": 1214, "en": "Archived sessions do not expose local workspace files"}
+{"i": 1215, "en": "Archives "}
+{"i": 1216, "en": "Archiving session"}
+{"i": 1217, "en": "Arial"}
+{"i": 1218, "en": "Ascending"}
+{"i": 1219, "en": "Ask an agent to build a canvas."}
+{"i": 1220, "en": "Ask before running tools."}
+{"i": 1221, "en": "Ask follow-up…"}
+{"i": 1222, "en": "Ask in Side chat"}
+{"i": 1223, "en": "Ask the model without adding the question or answer to this session."}
+{"i": 1224, "en": "Assigned"}
+{"i": 1225, "en": "Assignment ID:"}
+{"i": 1226, "en": "Assignments"}
+{"i": 1227, "en": "Attached"}
+{"i": 1228, "en": "Attached sessions"}
+{"i": 1229, "en": "Attachment failed"}
+{"i": 1230, "en": "Attachments"}
+{"i": 1231, "en": "Attempts"}
+{"i": 1232, "en": "Audience"}
+{"i": 1233, "en": "Audio input devices could not be loaded."}
+{"i": 1234, "en": "Audit open PRs and identify blockers or risky changes."}
+{"i": 1235, "en": "August"}
+{"i": 1236, "en": "Authored items"}
+{"i": 1237, "en": "Authorization failed"}
+{"i": 1238, "en": "Auto-delete toast"}
+{"i": 1239, "en": "Autolink"}
+{"i": 1240, "en": "Automate your pull request lifecycle"}
+{"i": 1241, "en": "Automatically check for updates"}
+{"i": 1242, "en": "Autopilot"}
+{"i": 1243, "en": "Available fields"}
+{"i": 1244, "en": "Avatar"}
+{"i": 1245, "en": "Azure"}
+{"i": 1246, "en": "Azure CLI"}
+{"i": 1247, "en": "Azure DevOps extension"}
+{"i": 1248, "en": "BIG"}
+{"i": 1249, "en": "BIN"}
+{"i": 1250, "en": "BODY"}
+{"i": 1251, "en": "BUILD"}
+{"i": 1252, "en": "Back to accounts"}
+{"i": 1253, "en": "Back to automations"}
+{"i": 1254, "en": "Background subagent in this child"}
+{"i": 1255, "en": "Badge"}
+{"i": 1256, "en": "Balanced"}
+{"i": 1257, "en": "Block collection cannot start on same line with directives-end marker"}
+{"i": 1258, "en": "Block collections are not allowed within flow collections"}
+{"i": 1259, "en": "Block scalar header not found"}
+{"i": 1260, "en": "Block scalar values in collections must be indented"}
+{"i": 1261, "en": "Block scalars with more-indented leading empty lines must use an explicit indentation indicator"}
+{"i": 1262, "en": "BlockContext"}
+{"i": 1263, "en": "Blocked by"}
+{"i": 1264, "en": "Board"}
+{"i": 1265, "en": "Bookmark to timeline"}
+{"i": 1266, "en": "Bottom center"}
+{"i": 1267, "en": "Bottom left"}
+{"i": 1268, "en": "Bottom right"}
+{"i": 1269, "en": "Box"}
+{"i": 1270, "en": "Branch prefix override"}
+{"i": 1271, "en": "Breadcrumb"}
+{"i": 1272, "en": "Bring end-to-end Power BI semantic model authoring to your AI agents."}
+{"i": 1273, "en": "Browse GitHub..."}
+{"i": 1274, "en": "Browse folders..."}
+{"i": 1275, "en": "Browser auto-open"}
+{"i": 1276, "en": "Bundled version"}
+{"i": 1277, "en": "CLI commands finish running"}
+{"i": 1278, "en": "COL"}
+{"i": 1279, "en": "CSV"}
+{"i": 1280, "en": "CWD"}
+{"i": 1281, "en": "CacheRefresh"}
+{"i": 1282, "en": "Calibri"}
+{"i": 1283, "en": "Calibri Light"}
+{"i": 1284, "en": "CallTag ValueName"}
+{"i": 1285, "en": "Callback"}
+{"i": 1286, "en": "Cambria"}
+{"i": 1287, "en": "Can upgrade plan"}
+{"i": 1288, "en": "Can't compute a static facet"}
+{"i": 1289, "en": "Can't merge until conflicts are resolved."}
+{"i": 1290, "en": "Can't merge until the branch is updated."}
+{"i": 1291, "en": "Can't move stoppedAt forward"}
+{"i": 1292, "en": "Cancel recording"}
+{"i": 1293, "en": "Canceled"}
+{"i": 1294, "en": "Cancellation pending"}
+{"i": 1295, "en": "Cannot `"}
+{"i": 1296, "en": "Cannot close `"}
+{"i": 1297, "en": "Cannot stringify circular structure without alias nodes"}
+{"i": 1298, "en": "Canvas Markdown editor"}
+{"i": 1299, "en": "Canvas access changed. Waiting for the app to confirm availability."}
+{"i": 1300, "en": "Canvas name"}
+{"i": 1301, "en": "CapsLock"}
+{"i": 1302, "en": "Captured diff identity mismatch."}
+{"i": 1303, "en": "Cards"}
+{"i": 1304, "en": "Categories"}
+{"i": 1305, "en": "Catppuccin Frappé"}
+{"i": 1306, "en": "Caution"}
+{"i": 1307, "en": "Change annotation color"}
+{"i": 1308, "en": "Change the GitHub account for this project?"}
+{"i": 1309, "en": "Change view…"}
+{"i": 1310, "en": "Changed Context"}
+{"i": 1311, "en": "Changed Props"}
+{"i": 1312, "en": "Changed State"}
+{"i": 1313, "en": "Changelog draft"}
+{"i": 1314, "en": "Changes requested in review"}
+{"i": 1315, "en": "Changing models and agents"}
+{"i": 1316, "en": "Character formatting"}
+{"i": 1317, "en": "Chart"}
+{"i": 1318, "en": "Chat starting…"}
+{"i": 1319, "en": "Check in progress"}
+{"i": 1320, "en": "Check your access or connection, then try again."}
+{"i": 1321, "en": "Check your connection and try again in the group conversation."}
+{"i": 1322, "en": "Checking Computer Use status…"}
+{"i": 1323, "en": "Checking availability..."}
+{"i": 1324, "en": "Checking for updates"}
+{"i": 1325, "en": "Checking merge status"}
+{"i": 1326, "en": "Checking merge status."}
+{"i": 1327, "en": "Checking review comment status."}
+{"i": 1328, "en": "Checking your merge permission."}
+{"i": 1329, "en": "Checklist"}
+{"i": 1330, "en": "Checkouts"}
+{"i": 1331, "en": "Checks are loading"}
+{"i": 1332, "en": "Checks are running"}
+{"i": 1333, "en": "Checks running"}
+{"i": 1334, "en": "Child conversation"}
+{"i": 1335, "en": "Choose Investigate to try again."}
+{"i": 1336, "en": "Choose a custom agent for this session."}
+{"i": 1337, "en": "Choose a file or folder for this session's Library."}
+{"i": 1338, "en": "Choose an account"}
+{"i": 1339, "en": "Choose how much detail sessions show in the conversation view."}
+{"i": 1340, "en": "Choose stable releases or opt into prerelease builds."}
+{"i": 1341, "en": "Choose the default remote access for new sessions."}
+{"i": 1342, "en": "Choose whether switches show On/Off labels and I/O symbols in this app."}
+{"i": 1343, "en": "Choose whether switches use stronger off-state borders in this app."}
+{"i": 1344, "en": "Chroma"}
+{"i": 1345, "en": "Circle"}
+{"i": 1346, "en": "Clear all events"}
+{"i": 1347, "en": "Clear completed background activity"}
+{"i": 1348, "en": "Clear session"}
+{"i": 1349, "en": "Cloning repository"}
+{"i": 1350, "en": "Close "}
+{"i": 1351, "en": "Close as completed"}
+{"i": 1352, "en": "Close as not planned"}
+{"i": 1353, "en": "Close issue"}
+{"i": 1354, "en": "Close right sidebar"}
+{"i": 1355, "en": "Closing Copilot now will interrupt active work in"}
+{"i": 1356, "en": "Cloud automation"}
+{"i": 1357, "en": "Cloud layer disposed"}
+{"i": 1358, "en": "Cloud sessions do not support changing tool permissions."}
+{"i": 1359, "en": "Code review"}
+{"i": 1360, "en": "Code search"}
+{"i": 1361, "en": "Codespaces"}
+{"i": 1362, "en": "Coding"}
+{"i": 1363, "en": "Collapse resolved thread"}
+{"i": 1364, "en": "Collect debug logs"}
+{"i": 1365, "en": "Color"}
+{"i": 1366, "en": "Column order"}
+{"i": 1367, "en": "Column visibility"}
+{"i": 1368, "en": "Column widths"}
+{"i": 1369, "en": "Command input required"}
+{"i": 1370, "en": "Command palette"}
+{"i": 1371, "en": "Comment actions"}
+{"i": 1372, "en": "Commit author"}
+{"i": 1373, "en": "Commit failed."}
+{"i": 1374, "en": "Communication"}
+{"i": 1375, "en": "Compacting the conversation"}
+{"i": 1376, "en": "Compaction"}
+{"i": 1377, "en": "Compaction failed."}
+{"i": 1378, "en": "Computer Use app permissions require the desktop app."}
+{"i": 1379, "en": "Computer Use is unavailable"}
+{"i": 1380, "en": "Config"}
+{"i": 1381, "en": "Configure a run script to preview your changes with one click."}
+{"i": 1382, "en": "Configure the local sandbox for sessions in this project."}
+{"i": 1383, "en": "Confine the agent's shell commands to the working directory, or allow full access."}
+{"i": 1384, "en": "Conflicting revision received. Refresh history."}
+{"i": 1385, "en": "Connect Google Drive"}
+{"i": 1386, "en": "Connect OneDrive"}
+{"i": 1387, "en": "Connect external services and unlock their capabilities in Copilot."}
+{"i": 1388, "en": "Connecting to environment..."}
+{"i": 1389, "en": "Connection unavailable. Please reconnect and try again."}
+{"i": 1390, "en": "Connection unavailable. Reconnect and try again."}
+{"i": 1391, "en": "Connection unavailable. Reconnect to load factories."}
+{"i": 1392, "en": "Contains rich content — edit in Word."}
+{"i": 1393, "en": "Content unavailable"}
+{"i": 1394, "en": "Continue from where you left off."}
+{"i": 1395, "en": "Continue, Enter"}
+{"i": 1396, "en": "Conversation transcript"}
+{"i": 1397, "en": "Copied debug info paths"}
+{"i": 1398, "en": "Copied the Agent ID to your clipboard."}
+{"i": 1399, "en": "Copied the gist URL to your clipboard."}
+{"i": 1400, "en": "Copied the session ID to your clipboard."}
+{"i": 1401, "en": "Copilot Done"}
+{"i": 1402, "en": "Copilot Free"}
+{"i": 1403, "en": "Copilot Max"}
+{"i": 1404, "en": "Copilot Student"}
+{"i": 1405, "en": "Copilot Success"}
+{"i": 1406, "en": "Copilot couldn't show everything this Skill adds, so nothing was changed. Try again."}
+{"i": 1407, "en": "Copilot models are unavailable. Your configured models still work."}
+{"i": 1408, "en": "Copilot quota"}
+{"i": 1409, "en": "Copy Prompt"}
+{"i": 1410, "en": "Copy agent ID"}
+{"i": 1411, "en": "Copy command"}
+{"i": 1412, "en": "Copy debug log"}
+{"i": 1413, "en": "Copy error details"}
+{"i": 1414, "en": "Copy output"}
+{"i": 1415, "en": "Copy raw data"}
+{"i": 1416, "en": "Copy raw output"}
+{"i": 1417, "en": "Copy results"}
+{"i": 1418, "en": "Copy session ID"}
+{"i": 1419, "en": "Copy to clipboard"}
+{"i": 1420, "en": "Copy to clipboard failed. Try again."}
+{"i": 1421, "en": "Cost tips"}
+{"i": 1422, "en": "Could not apply Streamer Mode. Try again before sharing your screen."}
+{"i": 1423, "en": "Could not cancel schedule"}
+{"i": 1424, "en": "Could not dismiss the review. Try again."}
+{"i": 1425, "en": "Could not execute slash command."}
+{"i": 1426, "en": "Could not open file"}
+{"i": 1427, "en": "Could not open pull request"}
+{"i": 1428, "en": "Could not open video"}
+{"i": 1429, "en": "Could not save Streamer Mode. Try again before sharing your screen."}
+{"i": 1430, "en": "Could not save label changes. Please try again."}
+{"i": 1431, "en": "Could not save milestone change. Please try again."}
+{"i": 1432, "en": "Could not send account removal. Check your connection."}
+{"i": 1433, "en": "Could not send archive request."}
+{"i": 1434, "en": "Could not send delete request."}
+{"i": 1435, "en": "Could not share the browser preview with the agent."}
+{"i": 1436, "en": "Could not update pull request title"}
+{"i": 1437, "en": "Could not verify merge permission"}
+{"i": 1438, "en": "Couldn't add this project to the environment. Make sure the environment is connected, then try again."}
+{"i": 1439, "en": "Couldn't attach file"}
+{"i": 1440, "en": "Couldn't attach some files"}
+{"i": 1441, "en": "Couldn't change tool permissions."}
+{"i": 1442, "en": "Couldn't copy debug info"}
+{"i": 1443, "en": "Couldn't copy prompt handoff diagnostics."}
+{"i": 1444, "en": "Couldn't copy the diagnostics snapshot."}
+{"i": 1445, "en": "Couldn't copy the file path."}
+{"i": 1446, "en": "Couldn't copy the link URL."}
+{"i": 1447, "en": "Couldn't copy the session debug log."}
+{"i": 1448, "en": "Couldn't load environments"}
+{"i": 1449, "en": "Couldn't load files."}
+{"i": 1450, "en": "Couldn't load issues or PRs."}
+{"i": 1451, "en": "Couldn't load items"}
+{"i": 1452, "en": "Couldn't load sessions"}
+{"i": 1453, "en": "Couldn't open Automation group"}
+{"i": 1454, "en": "Couldn't open session"}
+{"i": 1455, "en": "Couldn't reach the repository"}
+{"i": 1456, "en": "Couldn't reconnect yet. Retrying while this session is open."}
+{"i": 1457, "en": "Couldn't refresh the base branch. Try again."}
+{"i": 1458, "en": "Couldn't retry workspace"}
+{"i": 1459, "en": "Couldn't reveal file"}
+{"i": 1460, "en": "Couldn't save diagnostics"}
+{"i": 1461, "en": "Couldn't update Microsoft authorization"}
+{"i": 1462, "en": "Couldn’t load MCP server installation statuses."}
+{"i": 1463, "en": "Couldn’t load files"}
+{"i": 1464, "en": "Couldn’t load plugin installation statuses."}
+{"i": 1465, "en": "Couldn’t load plugins"}
+{"i": 1466, "en": "Couldn’t load skill."}
+{"i": 1467, "en": "Couldn’t open output"}
+{"i": 1468, "en": "Couldn’t update Computer Use permissions. Your last checked status is still shown."}
+{"i": 1469, "en": "Count"}
+{"i": 1470, "en": "Counting changes"}
+{"i": 1471, "en": "Crafted with"}
+{"i": 1472, "en": "Create Automation"}
+{"i": 1473, "en": "Create draft PR"}
+{"i": 1474, "en": "Create from…"}
+{"i": 1475, "en": "Create issue artifact"}
+{"i": 1476, "en": "Created by"}
+{"i": 1477, "en": "Creating files"}
+{"i": 1478, "en": "Creating git worktree..."}
+{"i": 1479, "en": "Credits"}
+{"i": 1480, "en": "Current"}
+{"i": 1481, "en": "Current checkout"}
+{"i": 1482, "en": "Current platform"}
+{"i": 1483, "en": "Current role"}
+{"i": 1484, "en": "Current status or next action"}
+{"i": 1485, "en": "Current theme"}
+{"i": 1486, "en": "Current workspace branch."}
+{"i": 1487, "en": "Custom endpoint"}
+{"i": 1488, "en": "Customer journey.pptx"}
+{"i": 1489, "en": "Customize shortcuts"}
+{"i": 1490, "en": "Customize the terminal's appearance independently from the app."}
+{"i": 1491, "en": "Cycle agent modes with"}
+{"i": 1492, "en": "DATA"}
+{"i": 1493, "en": "DESC"}
+{"i": 1494, "en": "DIALOG"}
+{"i": 1495, "en": "DIR"}
+{"i": 1496, "en": "DOS"}
+{"i": 1497, "en": "Daily"}
+{"i": 1498, "en": "Day 1"}
+{"i": 1499, "en": "Day of month"}
+{"i": 1500, "en": "DebugValue"}
+{"i": 1501, "en": "December"}
+{"i": 1502, "en": "Decrease"}
+{"i": 1503, "en": "Decrease font size"}
+{"i": 1504, "en": "Default branch prefix"}
+{"i": 1505, "en": "Default context"}
+{"i": 1506, "en": "DeferredValue"}
+{"i": 1507, "en": "Delete archived sessions"}
+{"i": 1508, "en": "Delete automation?"}
+{"i": 1509, "en": "Delete column"}
+{"i": 1510, "en": "Delete comment?"}
+{"i": 1511, "en": "Delete folder"}
+{"i": 1512, "en": "Delete gist?"}
+{"i": 1513, "en": "Delete issue artifact"}
+{"i": 1514, "en": "Delete row"}
+{"i": 1515, "en": "Delete selected annotation"}
+{"i": 1516, "en": "Delete space"}
+{"i": 1517, "en": "Deleted session"}
+{"i": 1518, "en": "Deleting session"}
+{"i": 1519, "en": "Delivery unconfirmed"}
+{"i": 1520, "en": "Denied"}
+{"i": 1521, "en": "Deploy Fleet"}
+{"i": 1522, "en": "Deploy multiple agents to work in parallel. Accepts a message after the command."}
+{"i": 1523, "en": "Descending"}
+{"i": 1524, "en": "Describe how to change this widget..."}
+{"i": 1525, "en": "Design"}
+{"i": 1526, "en": "Desktop"}
+{"i": 1527, "en": "Desktop Commander"}
+{"i": 1528, "en": "Detached"}
+{"i": 1529, "en": "Detailed"}
+{"i": 1530, "en": "Dev only"}
+{"i": 1531, "en": "Developer tools"}
+{"i": 1532, "en": "Developer utilities for profiling and previewing app behavior."}
+{"i": 1533, "en": "Dialog"}
+{"i": 1534, "en": "Diff not available"}
+{"i": 1535, "en": "Diff row cache budget"}
+{"i": 1536, "en": "Diffs, Files, and Plans"}
+{"i": 1537, "en": "Digit"}
+{"i": 1538, "en": "Disable plugin"}
+{"i": 1539, "en": "Disable sandbox and run"}
+{"i": 1540, "en": "Disabled by policy"}
+{"i": 1541, "en": "Disabling auto-merge..."}
+{"i": 1542, "en": "Disabling remote control…"}
+{"i": 1543, "en": "Discard draft session"}
+{"i": 1544, "en": "Discard local change"}
+{"i": 1545, "en": "Discovery banners"}
+{"i": 1546, "en": "Discussion"}
+{"i": 1547, "en": "Disk space banner"}
+{"i": 1548, "en": "Disk usage"}
+{"i": 1549, "en": "Dismiss review"}
+{"i": 1550, "en": "Dismiss review..."}
+{"i": 1551, "en": "Dismiss usage warning"}
+{"i": 1552, "en": "Dismissed"}
+{"i": 1553, "en": "Display a tip about using F6 after multiple Tab key presses."}
+{"i": 1554, "en": "Document with errors cannot be stringified"}
+{"i": 1555, "en": "Documentation"}
+{"i": 1556, "en": "Done, closed, fixed, resolved"}
+{"i": 1557, "en": "Double"}
+{"i": 1558, "en": "Down Arrow"}
+{"i": 1559, "en": "Download failed"}
+{"i": 1560, "en": "Download image"}
+{"i": 1561, "en": "Download media"}
+{"i": 1562, "en": "Downloading speech model"}
+{"i": 1563, "en": "Draft pull request created"}
+{"i": 1564, "en": "ECI assignment value out of range"}
+{"i": 1565, "en": "Each pair must have its own sequence indicator"}
+{"i": 1566, "en": "Early access banner"}
+{"i": 1567, "en": "Edit comment"}
+{"i": 1568, "en": "Edit comment…"}
+{"i": 1569, "en": "Edit config"}
+{"i": 1570, "en": "Edit configuration"}
+{"i": 1571, "en": "Edit link"}
+{"i": 1572, "en": "Edit script"}
+{"i": 1573, "en": "Edit shape text"}
+{"i": 1574, "en": "Edit sidebar..."}
+{"i": 1575, "en": "Editing files"}
+{"i": 1576, "en": "Editing markdown files is only available in the desktop app."}
+{"i": 1577, "en": "Effect"}
+{"i": 1578, "en": "EffectEvent"}
+{"i": 1579, "en": "Effort"}
+{"i": 1580, "en": "Elasticsearch"}
+{"i": 1581, "en": "Enable Remote control in Settings → Experimental → Environments."}
+{"i": 1582, "en": "Enabling auto-merge..."}
+{"i": 1583, "en": "Enabling remote control…"}
+{"i": 1584, "en": "Enter a GitHub Enterprise Cloud address ending in .ghe.com."}
+{"i": 1585, "en": "Enter a description."}
+{"i": 1586, "en": "Enter a number..."}
+{"i": 1587, "en": "Enter a remote username."}
+{"i": 1588, "en": "Enter a skill name."}
+{"i": 1589, "en": "Enter a valid WebSocket URL."}
+{"i": 1590, "en": "Enter branch name..."}
+{"i": 1591, "en": "Enter instructions for this automation."}
+{"i": 1592, "en": "Enter skill instructions."}
+{"i": 1593, "en": "Entity"}
+{"i": 1594, "en": "EntityReference CharacterReference"}
+{"i": 1595, "en": "Environment unavailable"}
+{"i": 1596, "en": "Err"}
+{"i": 1597, "en": "Estimated bytes"}
+{"i": 1598, "en": "Evaluate"}
+{"i": 1599, "en": "Excessive alias count indicates a resource exhaustion attack"}
+{"i": 1600, "en": "Executable"}
+{"i": 1601, "en": "Exit commit view"}
+{"i": 1602, "en": "Exit plan mode"}
+{"i": 1603, "en": "Exited plan"}
+{"i": 1604, "en": "Expand resolved thread"}
+{"i": 1605, "en": "Expand tables"}
+{"i": 1606, "en": "Expected a My work view id."}
+{"i": 1607, "en": "Expected a YAML collection as document contents"}
+{"i": 1608, "en": "Expected a chat id."}
+{"i": 1609, "en": "Expected a draft composer id."}
+{"i": 1610, "en": "Expected a factory id."}

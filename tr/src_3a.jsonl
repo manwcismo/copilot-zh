@@ -1,0 +1,805 @@
+{"i": 3221, "en": "Add a project to use it in this environment."}
+{"i": 3222, "en": "Add a provider"}
+{"i": 3223, "en": "Add a public SSH key to this host"}
+{"i": 3224, "en": "Add a question after /ask."}
+{"i": 3225, "en": "Add a question."}
+{"i": 3226, "en": "Add a repository project or edit the widget to choose repositories."}
+{"i": 3227, "en": "Add a terminal, browser, file or canvas to the side panel."}
+{"i": 3228, "en": "Add a test for the focus ring"}
+{"i": 3229, "en": "Add a title"}
+{"i": 3230, "en": "Add a widget to Spaces"}
+{"i": 3231, "en": "Add a widget to choose a data source and a single component. This widget has not been changed."}
+{"i": 3232, "en": "Add action"}
+{"i": 3233, "en": "Add an Issues, Pull requests, or sample-data widget to Spaces."}
+{"i": 3234, "en": "Add another answer"}
+{"i": 3235, "en": "Add another answer…"}
+{"i": 3236, "en": "Add automation"}
+{"i": 3237, "en": "Add bold text"}
+{"i": 3238, "en": "Add bullet list"}
+{"i": 3239, "en": "Add code"}
+{"i": 3240, "en": "Add code block"}
+{"i": 3241, "en": "Add deployment"}
+{"i": 3242, "en": "Add document text"}
+{"i": 3243, "en": "Add environment"}
+{"i": 3244, "en": "Add existing automation"}
+{"i": 3245, "en": "Add existing automation…"}
+{"i": 3246, "en": "Add extension"}
+{"i": 3247, "en": "Add file"}
+{"i": 3248, "en": "Add files..."}
+{"i": 3249, "en": "Add file…"}
+{"i": 3250, "en": "Add folder..."}
+{"i": 3251, "en": "Add folder…"}
+{"i": 3252, "en": "Add header"}
+{"i": 3253, "en": "Add heading"}
+{"i": 3254, "en": "Add interactive surfaces for rich content and workflows."}
+{"i": 3255, "en": "Add issues, pull requests, metrics, lists, and charts"}
+{"i": 3256, "en": "Add italic text"}
+{"i": 3257, "en": "Add label"}
+{"i": 3258, "en": "Add model by tag"}
+{"i": 3259, "en": "Add model from provider catalog"}
+{"i": 3260, "en": "Add model provider"}
+{"i": 3261, "en": "Add more like this"}
+{"i": 3262, "en": "Add numbered list"}
+{"i": 3263, "en": "Add one by its Azure deployment name."}
+{"i": 3264, "en": "Add personality and memorable touches"}
+{"i": 3265, "en": "Add plugin"}
+{"i": 3266, "en": "Add profile content before saving"}
+{"i": 3267, "en": "Add project from"}
+{"i": 3268, "en": "Add project from path"}
+{"i": 3269, "en": "Add purposeful animations and motion"}
+{"i": 3270, "en": "Add quote"}
+{"i": 3271, "en": "Add reference"}
+{"i": 3272, "en": "Add relationship"}
+{"i": 3273, "en": "Add servers to .mcp.json or .github/mcp.json, then refresh."}
+{"i": 3274, "en": "Add session"}
+{"i": 3275, "en": "Add session to this device?"}
+{"i": 3276, "en": "Add source"}
+{"i": 3277, "en": "Add source file"}
+{"i": 3278, "en": "Add source folder"}
+{"i": 3279, "en": "Add strategic color to monochromatic UIs"}
+{"i": 3280, "en": "Add sub-issue"}
+{"i": 3281, "en": "Add task list"}
+{"i": 3282, "en": "Add task-specific guidance for Copilot."}
+{"i": 3283, "en": "Add tests for the most critical untested paths."}
+{"i": 3284, "en": "Add the Agency Curated Marketplace."}
+{"i": 3285, "en": "Add the current cloud folder to the session Library."}
+{"i": 3286, "en": "Add the optional Agency Playground plugin marketplace."}
+{"i": 3287, "en": "Add the selected cloud files or folders."}
+{"i": 3288, "en": "Add to Library"}
+{"i": 3289, "en": "Add to Side chat"}
+{"i": 3290, "en": "Add to filters"}
+{"i": 3291, "en": "Add to group"}
+{"i": 3292, "en": "Add to plan feedback"}
+{"i": 3293, "en": "Add tool and data servers that match your search."}
+{"i": 3294, "en": "Add up to 100 references with a label and an HTTP or HTTPS URL."}
+{"i": 3295, "en": "Add variable"}
+{"i": 3296, "en": "Add widget filter"}
+{"i": 3297, "en": "Added "}
+{"i": 3298, "en": "Added PR review comment"}
+{"i": 3299, "en": "Added by"}
+{"i": 3300, "en": "Added to Library when the session starts:"}
+{"i": 3301, "en": "Adding PR review comment"}
+{"i": 3302, "en": "Adding automation to group"}
+{"i": 3303, "en": "Adding didn't finish, so it was undone. Nothing was added."}
+{"i": 3304, "en": "Adding marketplace."}
+{"i": 3305, "en": "Adding repository. You can still cancel."}
+{"i": 3306, "en": "Adding the link artifact failed."}
+{"i": 3307, "en": "Adding this session's project lets you open the session here."}
+{"i": 3308, "en": "Adding to "}
+{"i": 3309, "en": "Additional actions available, press tab to explore."}
+{"i": 3310, "en": "Additional approvals required"}
+{"i": 3311, "en": "Additional budget is enabled to cover extra usage."}
+{"i": 3312, "en": "Additional budget is now covering extra usage."}
+{"i": 3313, "en": "Additional settings"}
+{"i": 3314, "en": "Additional usage"}
+{"i": 3315, "en": "Additional usage disabled"}
+{"i": 3316, "en": "Additional usage enabled"}
+{"i": 3317, "en": "Additional usage limit reached"}
+{"i": 3318, "en": "Address"}
+{"i": 3319, "en": "Address review comment"}
+{"i": 3320, "en": "Address review comments"}
+{"i": 3321, "en": "Address reviews"}
+{"i": 3322, "en": "Addresses every unresolved pull request review comment in one pass."}
+{"i": 3323, "en": "Addresses the selected pull request review comment."}
+{"i": 3324, "en": "Adds this key to"}
+{"i": 3325, "en": "Adds to"}
+{"i": 3326, "en": "Adjust how conversation content behaves with screen readers."}
+{"i": 3327, "en": "Adjust zoom, cursor behavior, and visual differentiation."}
+{"i": 3328, "en": "Ads MCP"}
+{"i": 3329, "en": "Advanced filter"}
+{"i": 3330, "en": "Adversarial reasoning with opposing perspectives and synthesis."}
+{"i": 3331, "en": "After addressing the comments, summarize the risk and validation plan."}
+{"i": 3332, "en": "After connecting, use an SSH key for future sign-ins. Your private key stays on this device."}
+{"i": 3333, "en": "After you use a worktree session, Copilot keeps one sanitized worktree ready for the next session."}
+{"i": 3334, "en": "Agency Curated Marketplace"}
+{"i": 3335, "en": "Agency Extensions and Canvases"}
+{"i": 3336, "en": "Agency Playground Marketplace"}
+{"i": 3337, "en": "Agency availability couldn't be checked."}
+{"i": 3338, "en": "Agency extensions are installing."}
+{"i": 3339, "en": "Agency install failed"}
+{"i": 3340, "en": "Agency install in progress"}
+{"i": 3341, "en": "Agency installed"}
+{"i": 3342, "en": "Agency isn't available in this build."}
+{"i": 3343, "en": "Agency mode"}
+{"i": 3344, "en": "Agency mode cannot be changed right now."}
+{"i": 3345, "en": "Agency mode required"}
+{"i": 3346, "en": "Agency settings"}
+{"i": 3347, "en": "Agent Host Protocol"}
+{"i": 3348, "en": "Agent Host Protocol lets clients connect to a host and share a synchronized view of sessions."}
+{"i": 3349, "en": "Agent ID"}
+{"i": 3350, "en": "Agent Library item does not exist:"}
+{"i": 3351, "en": "Agent Library item is not"}
+{"i": 3352, "en": "Agent Library item path"}
+{"i": 3353, "en": "Agent Library unavailable"}
+{"i": 3354, "en": "Agent Plugin"}
+{"i": 3355, "en": "Agent Radar"}
+{"i": 3356, "en": "Agent Ready"}
+{"i": 3357, "en": "Agent changes are unavailable"}
+{"i": 3358, "en": "Agent description"}
+{"i": 3359, "en": "Agent error"}
+{"i": 3360, "en": "Agent files"}
+{"i": 3361, "en": "Agent finished"}
+{"i": 3362, "en": "Agent is still starting. Try again after the Agent is ready."}
+{"i": 3363, "en": "Agent limit reached"}
+{"i": 3364, "en": "Agent memory request timed out. Try again."}
+{"i": 3365, "en": "Agent memory response was empty"}
+{"i": 3366, "en": "Agent merge actions"}
+{"i": 3367, "en": "Agent merge enabled"}
+{"i": 3368, "en": "Agent merge is not supported for this session"}
+{"i": 3369, "en": "Agent merge is waiting for commit status."}
+{"i": 3370, "en": "Agent merge prompt"}
+{"i": 3371, "en": "Agent merge ready"}
+{"i": 3372, "en": "Agent merge settings"}
+{"i": 3373, "en": "Agent merge unavailable"}
+{"i": 3374, "en": "Agent merge updates · No action needed"}
+{"i": 3375, "en": "Agent merge · "}
+{"i": 3376, "en": "Agent merge · merged this pull request"}
+{"i": 3377, "en": "Agent messages"}
+{"i": 3378, "en": "Agent records belong to agentStore"}
+{"i": 3379, "en": "Agent references resolve their coordinator in openResolvedAgentChild."}
+{"i": 3380, "en": "Agent selection belongs to agentStore"}
+{"i": 3381, "en": "Agent spend"}
+{"i": 3382, "en": "Agent switched"}
+{"i": 3383, "en": "Agent utilities"}
+{"i": 3384, "en": "Agent views"}
+{"i": 3385, "en": "Agent-native helpdesk where AI agents run support tickets and pay per action in USDC via x402."}
+{"i": 3386, "en": "Agentic HIL"}
+{"i": 3387, "en": "Agents always use the default agent."}
+{"i": 3388, "en": "Agents started"}
+{"i": 3389, "en": "Aiden Bai"}
+{"i": 3390, "en": "Air Control"}
+{"i": 3391, "en": "AirVent"}
+{"i": 3392, "en": "AlarmClock"}
+{"i": 3393, "en": "Alerts"}
+{"i": 3394, "en": "Alias for /allow-all-tools."}
+{"i": 3395, "en": "Alias for /ask. Ask the model without adding the question or answer to this session."}
+{"i": 3396, "en": "Alias for /clear. Starts a fresh session here."}
+{"i": 3397, "en": "Alias for /goal. Set a persistent objective for autopilot to work towards."}
+{"i": 3398, "en": "Alias for /model. Open the model picker, or select by model name or ID."}
+{"i": 3399, "en": "Align shapes bottom"}
+{"i": 3400, "en": "Align shapes center"}
+{"i": 3401, "en": "Align shapes left"}
+{"i": 3402, "en": "Align shapes middle"}
+{"i": 3403, "en": "Align shapes right"}
+{"i": 3404, "en": "Align shapes top"}
+{"i": 3405, "en": "Align text bottom"}
+{"i": 3406, "en": "Align text middle"}
+{"i": 3407, "en": "Align text top"}
+{"i": 3408, "en": "Alive state"}
+{"i": 3409, "en": "All Azure MCP tools to create a seamless connection between AI agents and Azure services."}
+{"i": 3410, "en": "All Files"}
+{"i": 3411, "en": "All actions disabled. Use the settings to enable actions."}
+{"i": 3412, "en": "All attachments"}
+{"i": 3413, "en": "All caught up"}
+{"i": 3414, "en": "All caught up."}
+{"i": 3415, "en": "All checks have passed"}
+{"i": 3416, "en": "All commits"}
+{"i": 3417, "en": "All environments"}
+{"i": 3418, "en": "All health checks passed."}
+{"i": 3419, "en": "All items"}
+{"i": 3420, "en": "All loading"}
+{"i": 3421, "en": "All merge requirements are satisfied."}
+{"i": 3422, "en": "All notifications cleared."}
+{"i": 3423, "en": "All opened"}
+{"i": 3424, "en": "All passing"}
+{"i": 3425, "en": "All permissions are now enabled."}
+{"i": 3426, "en": "All platforms"}
+{"i": 3427, "en": "All plugins are being updated."}
+{"i": 3428, "en": "All plugins from this marketplace are installed."}
+{"i": 3429, "en": "All project sessions are grouped"}
+{"i": 3430, "en": "All project sessions are pinned"}
+{"i": 3431, "en": "All project sessions are pinned or grouped"}
+{"i": 3432, "en": "All projects"}
+{"i": 3433, "en": "All projects and repositories"}
+{"i": 3434, "en": "All repositories"}
+{"i": 3435, "en": "All results"}
+{"i": 3436, "en": "All returned repositories already exist locally."}
+{"i": 3437, "en": "All sessions marked as read."}
+{"i": 3438, "en": "All sessions paused. Send a message to resume."}
+{"i": 3439, "en": "All shortcuts"}
+{"i": 3440, "en": "All states"}
+{"i": 3441, "en": "All statuses"}
+{"i": 3442, "en": "All surfaces"}
+{"i": 3443, "en": "All tiers"}
+{"i": 3444, "en": "All tools selected"}
+{"i": 3445, "en": "Allocated"}
+{"i": 3446, "en": "Allow"}
+{"i": 3447, "en": "Allow "}
+{"i": 3448, "en": "Allow Copilot to invoke automatically"}
+{"i": 3449, "en": "Allow GitHub to access your microphone in System Settings."}
+{"i": 3450, "en": "Allow cloning this project to an additional environment."}
+{"i": 3451, "en": "Allow desktop apps to access your microphone in Settings. "}
+{"i": 3452, "en": "Allow for this session"}
+{"i": 3453, "en": "Allow insecure authentication"}
+{"i": 3454, "en": "Allow microphone access"}
+{"i": 3455, "en": "Allow notifications for GitHub in your system notification settings."}
+{"i": 3456, "en": "Allow notifications in the system permission prompt or notification settings."}
+{"i": 3457, "en": "Allow remote triggers to start sessions."}
+{"i": 3458, "en": "Allow the agent to"}
+{"i": 3459, "en": "Allow “"}
+{"i": 3460, "en": "Alpha"}
+{"i": 3461, "en": "Already added"}
+{"i": 3462, "en": "Already at the top of this location"}
+{"i": 3463, "en": "Already attached"}
+{"i": 3464, "en": "Already available"}
+{"i": 3465, "en": "Already installed"}
+{"i": 3466, "en": "Already set"}
+{"i": 3467, "en": "Already the first view"}
+{"i": 3468, "en": "Already the last view"}
+{"i": 3469, "en": "Already using the default appearance."}
+{"i": 3470, "en": "Also archive nested sessions"}
+{"i": 3471, "en": "Also delete nested sessions"}
+{"i": 3472, "en": "Alterlab"}
+{"i": 3473, "en": "AlvisoOculus Optionsahoy"}
+{"i": 3474, "en": "Always"}
+{"i": 3475, "en": "Always archive without asking"}
+{"i": 3476, "en": "Always use dark variant"}
+{"i": 3477, "en": "Always use light variant"}
+{"i": 3478, "en": "Ambulance"}
+{"i": 3479, "en": "Amount"}
+{"i": 3480, "en": "Amplify safe or bland designs"}
+{"i": 3481, "en": "Amplitude"}
+{"i": 3482, "en": "An Agency install or update is already running. It will finish shortly."}
+{"i": 3483, "en": "An Agent draft must have an optimistic identity"}
+{"i": 3484, "en": "An MCP server for Vercel"}
+{"i": 3485, "en": "An MCP server that provides interaction with StackHawk's security scanning platform."}
+{"i": 3486, "en": "An MCP server that stores Copilot customizations from the Awesome Copilot repository"}
+{"i": 3487, "en": "An active session is required to blame code."}
+{"i": 3488, "en": "An active session is required to compact conversation context."}
+{"i": 3489, "en": "An active session is required to export it."}
+{"i": 3490, "en": "An active session is required to run a security review."}
+{"i": 3491, "en": "An always allowed app is being removed"}
+{"i": 3492, "en": "An app update is still in progress. Wait for it to finish, then try restarting again."}
+{"i": 3493, "en": "An earlier change didn't finish. Repair it before changing it again."}
+{"i": 3494, "en": "An earlier change didn't finish. Repair it from Installed, then try again."}
+{"i": 3495, "en": "An error was thrown."}
+{"i": 3496, "en": "An experimental MCP server implementation for Azure AI Foundry that exposes unified tools for models, knowledge, evaluation and deployment."}
+{"i": 3497, "en": "An instrumentation function threw an error:"}
+{"i": 3498, "en": "An unexpected catalogue response was refused."}
+{"i": 3499, "en": "An unexpected error caused the view to crash. You can try reloading to recover."}
+{"i": 3500, "en": "Analyze code quality and security with SonarQube Server or Cloud directly in AI assistants."}
+{"i": 3501, "en": "Analyze the files in this folder and scaffold a well-organized project structure with best practices for the detected language and framework. Add a package.json, pyproject.toml, or Cargo.toml if missing."}
+{"i": 3502, "en": "Analyze this codebase for performance issues — expensive queries, unnecessary re-renders, synchronous blocking, large bundle imports. Fix the worst ones and explain the improvement."}
+{"i": 3503, "en": "Anchor Alias"}
+{"i": 3504, "en": "And "}
+{"i": 3505, "en": "Angular Template"}
+{"i": 3506, "en": "Anima MCP Server"}
+{"i": 3507, "en": "Animate preview"}
+{"i": 3508, "en": "Animation"}
+{"i": 3509, "en": "Anno Domini"}
+{"i": 3510, "en": "Annotate image"}
+{"i": 3511, "en": "Annotated screenshot export returned invalid image data."}
+{"i": 3512, "en": "Annotation tool"}
+{"i": 3513, "en": "Announcements"}
+{"i": 3514, "en": "Anonymous"}
+{"i": 3515, "en": "AnonymousStore"}
+{"i": 3516, "en": "Another GitHub sign-in is in progress."}
+{"i": 3517, "en": "Another SSH connection is waiting for credentials."}
+{"i": 3518, "en": "Another group is migrating."}
+{"i": 3519, "en": "Another interactive SSH connection is in progress."}
+{"i": 3520, "en": "Another migration is in progress."}
+{"i": 3521, "en": "Another model is downloading."}
+{"i": 3522, "en": "Another update is in progress. Wait for it to finish before changing Computer Use."}
+{"i": 3523, "en": "Another voice recording is already in progress. Try again in a moment."}
+{"i": 3524, "en": "Another voice recording is already running."}
+{"i": 3525, "en": "Answer session prompt"}
+{"i": 3526, "en": "Answer the agent"}
+{"i": 3527, "en": "Answer the agent's question on screen."}
+{"i": 3528, "en": "Answered"}
+{"i": 3529, "en": "Answered session prompt"}
+{"i": 3530, "en": "Answering session prompt"}
+{"i": 3531, "en": "Any uncommitted work is saved to a recovery ref first."}
+{"i": 3532, "en": "Anyone can see this repository"}
+{"i": 3533, "en": "Anyone who can read the repository can see it, and anyone with write access can edit it. Runs act as the Copilot app."}
+{"i": 3534, "en": "App PID"}
+{"i": 3535, "en": "App canvas"}
+{"i": 3536, "en": "App canvas access changed while loading the extension."}
+{"i": 3537, "en": "App instructions"}
+{"i": 3538, "en": "App state footprint"}
+{"i": 3539, "en": "App uptime"}
+{"i": 3540, "en": "App-managed and file-backed preferences that apply across projects."}
+{"i": 3541, "en": "App-owned pressure"}
+{"i": 3542, "en": "App-owned processes"}
+{"i": 3543, "en": "AppCache"}
+{"i": 3544, "en": "AppConfig"}
+{"i": 3545, "en": "AppData"}
+{"i": 3546, "en": "AppLog"}
+{"i": 3547, "en": "AppRoot"}
+{"i": 3548, "en": "AppWindow"}
+{"i": 3549, "en": "Application log files."}
+{"i": 3550, "en": "Application logs"}
+{"i": 3551, "en": "Applications"}
+{"i": 3552, "en": "Applicative"}
+{"i": 3553, "en": "Applied"}
+{"i": 3554, "en": "Applied to every Agent Merge turn."}
+{"i": 3555, "en": "Applied when required checks are failing."}
+{"i": 3556, "en": "Applied when responding to review comments or new pull request feedback."}
+{"i": 3557, "en": "Applied when the branch conflicts with or must be updated from its base."}
+{"i": 3558, "en": "Apply changes"}
+{"i": 3559, "en": "Apply improvement"}
+{"i": 3560, "en": "Apply patch"}
+{"i": 3561, "en": "Apply this extension change"}
+{"i": 3562, "en": "Apply was already sent. Inspect or cancel the original operation instead."}
+{"i": 3563, "en": "Applying change set to a document with the wrong length"}
+{"i": 3564, "en": "Applying changes"}
+{"i": 3565, "en": "Approaching"}
+{"i": 3566, "en": "Approval"}
+{"i": 3567, "en": "Approve"}
+{"i": 3568, "en": "Approve all is now disabled."}
+{"i": 3569, "en": "Approve all tool, path, and URL requests."}
+{"i": 3570, "en": "Approve and implement this plan"}
+{"i": 3571, "en": "Approve and implement with fleet"}
+{"i": 3572, "en": "Approve anyway and implement with autopilot"}
+{"i": 3573, "en": "Approve anyway and implement with fleet"}
+{"i": 3574, "en": "Approve plan"}
+{"i": 3575, "en": "Approve result"}
+{"i": 3576, "en": "Approve, request changes on, or comment on a pull request, with the review's draft comments."}
+{"i": 3577, "en": "Approved automatically because this tool call was considered safe."}
+{"i": 3578, "en": "Approved plan"}
+{"i": 3579, "en": "Approves the current pull request."}
+{"i": 3580, "en": "Approving"}
+{"i": 3581, "en": "Apps you always allow will appear here."}
+{"i": 3582, "en": "Apr"}
+{"i": 3583, "en": "Aptos Display"}
+{"i": 3584, "en": "Aptos, Arial, sans-serif"}
+{"i": 3585, "en": "Arch"}
+{"i": 3586, "en": "Archive / Remove"}
+{"i": 3587, "en": "Archive all chats"}
+{"i": 3588, "en": "Archive merged or closed PRs"}
+{"i": 3589, "en": "Archive pinned sessions"}
+{"i": 3590, "en": "Archive sessions"}
+{"i": 3591, "en": "Archive several sessions at once."}
+{"i": 3592, "en": "Archived "}
+{"i": 3593, "en": "Archived nested sessions keep their history and artifacts. Their local worktrees are removed."}
+{"i": 3594, "en": "Archived sessions can't be pinned."}
+{"i": 3595, "en": "Archived sessions cannot merge to parent."}
+{"i": 3596, "en": "Argument hint"}
+{"i": 3597, "en": "Argus Testing — Autonomous QA MCP"}
+{"i": 3598, "en": "Arial, sans-serif"}
+{"i": 3599, "en": "Arm MCP Server"}
+{"i": 3600, "en": "Arm checks canary"}
+{"i": 3601, "en": "Armature"}
+{"i": 3602, "en": "Armchair"}
+{"i": 3603, "en": "Arming checks canary."}
+{"i": 3604, "en": "Arrange"}
+{"i": 3605, "en": "Arrange which fields each list widget row shows and how they look."}
+{"i": 3606, "en": "ArrayExpression DictionaryExpression SetExpression TupleExpression"}
+{"i": 3607, "en": "Arrow keys move it. Shift and arrow keys resize it."}
+{"i": 3608, "en": "ArrowFunction"}
+{"i": 3609, "en": "Artifact media public report unavailable"}
+{"i": 3610, "en": "Ask Copilot"}
+{"i": 3611, "en": "Ask My Copilot"}
+{"i": 3612, "en": "Ask My Copilot to keep a priority or next step in view."}
+{"i": 3613, "en": "Ask My Copilot to schedule a reminder or recurring task."}
+{"i": 3614, "en": "Ask My Copilot to schedule this one-time task again."}
+{"i": 3615, "en": "Ask a question or give an instruction…"}
+{"i": 3616, "en": "Ask about these lines…"}
+{"i": 3617, "en": "Ask anything"}
+{"i": 3618, "en": "Ask every time"}
+{"i": 3619, "en": "Ask for the "}
+{"i": 3620, "en": "Ask the agent to open a draft pull request that's not ready for review."}
+{"i": 3621, "en": "Ask the agent to open a pull request and merge it once it is ready."}
+{"i": 3622, "en": "Ask the agent to open a pull request for review."}
+{"i": 3623, "en": "Ask the agent to summarize the latest Microsoft 365 emails, messages, and meetings."}
+{"i": 3624, "en": "Ask the group conversation to set up scheduled improvement proposals."}
+{"i": 3625, "en": "Ask this agent to put recurring work on a schedule, like a morning digest or a weekly report."}
+{"i": 3626, "en": "Asked"}
+{"i": 3627, "en": "Asked for a yes"}
+{"i": 3628, "en": "Asked user:"}
+{"i": 3629, "en": "Asking side question"}
+{"i": 3630, "en": "Asking user:"}
+{"i": 3631, "en": "Asks the parent session to inspect the fork worktree and intelligently merge the fork's intended changes without overwriting unrelated parent work."}
+{"i": 3632, "en": "Assertion error"}
+{"i": 3633, "en": "Assign shortcut"}
+{"i": 3634, "en": "Assignee lookup became stale after the GitHub account changed."}
+{"i": 3635, "en": "Assignee lookup failed"}
+{"i": 3636, "en": "Assignee lookup is unavailable."}
+{"i": 3637, "en": "Assisted"}
+{"i": 3638, "en": "Asterisk"}
+{"i": 3639, "en": "AtKeyword Interpolation"}
+{"i": 3640, "en": "AtKeyword import charset namespace keyframes media supports font-feature-values"}
+{"i": 3641, "en": "AtKeyword import charset namespace keyframes media supports include mixin use forward extend at-root"}
+{"i": 3642, "en": "Atlassian Rovo MCP Server"}
+{"i": 3643, "en": "Atom.com — Premium Domains"}
+{"i": 3644, "en": "Attach"}
+{"i": 3645, "en": "Attach health check logs"}
+{"i": 3646, "en": "Attach images or videos"}
+{"i": 3647, "en": "Attach selection to prompt"}
+{"i": 3648, "en": "Attach selection to prompt with comment"}
+{"i": 3649, "en": "Attach the selected plan text to the prompt composer."}
+{"i": 3650, "en": "Attach the selected ungrouped automation to this group."}
+{"i": 3651, "en": "Attach to prompt with comment"}
+{"i": 3652, "en": "Attach up to 100 existing sessions. Labels here do not rename the sessions."}
+{"i": 3653, "en": "Attached Element Context from Integrated Browser"}
+{"i": 3654, "en": "Attached per-session Tauri Channels."}
+{"i": 3655, "en": "Attaching"}
+{"i": 3656, "en": "Attaching health check logs…"}
+{"i": 3657, "en": "Attachment cannot be opened"}
+{"i": 3658, "en": "Attachment loading"}
+{"i": 3659, "en": "Attachment upload is unavailable."}
+{"i": 3660, "en": "Attachments aren't supported in question answers"}
+{"i": 3661, "en": "Attachments can only be staged in the Tauri app"}
+{"i": 3662, "en": "Attachments restored to composer."}
+{"i": 3663, "en": "Attachments stay unchanged"}
+{"i": 3664, "en": "Attempt binding changed"}
+{"i": 3665, "en": "Attention"}
+{"i": 3666, "en": "Audit this codebase for bugs and security vulnerabilities. Focus on injection, auth bypass, secrets in code, and unsafe dependencies. Fix the most critical ones and explain each finding."}
+{"i": 3667, "en": "Aug"}
+{"i": 3668, "en": "Auth required"}
+{"i": 3669, "en": "AuthStore"}
+{"i": 3670, "en": "Authentication failed"}
+{"i": 3671, "en": "Authentication is already in progress."}
+{"i": 3672, "en": "Author this workflow"}
+{"i": 3673, "en": "Authored by me"}
+{"i": 3674, "en": "Authored item"}
+{"i": 3675, "en": "Authorization"}
+{"i": 3676, "en": "Authorization complete"}
+{"i": 3677, "en": "Authorization update unavailable"}
+{"i": 3678, "en": "Authorization was interrupted by a lost connection. Reconnect, then authorize again."}
+{"i": 3679, "en": "Authorize"}
+{"i": 3680, "en": "Authorize Copilot to manage connector connections and use their tools. Your other GitHub access is unchanged."}
+{"i": 3681, "en": "Authorize Google Workspace in your browser. This is a limited preview, and your Google account must be added to Google's allow-list before you can sign in."}
+{"i": 3682, "en": "Authorize OneDrive with the Windows account provider."}
+{"i": 3683, "en": "Authorize read-only Google Drive imports in the system browser."}
+{"i": 3684, "en": "Authorize the app"}
+{"i": 3685, "en": "Authorize with GitHub.com using a device code."}
+{"i": 3686, "en": "Authorize with Microsoft in your browser."}
+{"i": 3687, "en": "Authorized actions this run:"}
+{"i": 3688, "en": "Auto approval is now enabled."}
+{"i": 3689, "en": "Auto-approve all tool, path, and URL requests."}
+{"i": 3690, "en": "Auto-merge failed"}
+{"i": 3691, "en": "Auto-merge is being disabled."}
+{"i": 3692, "en": "Auto-merge is being enabled."}
+{"i": 3693, "en": "Auto-open in browser"}
+{"i": 3694, "en": "Autofix check options"}
+{"i": 3695, "en": "Autofix checks"}
+{"i": 3696, "en": "Automate browsers with accessibility-tree interactions."}
+{"i": 3697, "en": "Automate tasks, processes, and approvals with AI."}
+{"i": 3698, "en": "Automate web browsers using accessibility trees for testing and data extraction."}
+{"i": 3699, "en": "Automate your pull request lifecycle."}
+{"i": 3700, "en": "Automatic cleanup"}
+{"i": 3701, "en": "Automatic plugin update failed"}
+{"i": 3702, "en": "Automatic sessions marked as read."}
+{"i": 3703, "en": "Automatically add sessions updated within this window when an environment connects."}
+{"i": 3704, "en": "Automatically approve tool requests that pass an LLM safety check. Ask otherwise."}
+{"i": 3705, "en": "Automatically archive and delete sessions linked to merged pull requests after they've been inactive."}
+{"i": 3706, "en": "Automatically archive and delete sessions linked to merged pull requests after they've been inactive. Deleting a session also deletes its workflow runs and can't be undone."}
+{"i": 3707, "en": "Automatically launch GitHub Copilot when you log in to your computer."}
+{"i": 3708, "en": "Automation added to group"}
+{"i": 3709, "en": "Automation added, but the run wasn't started"}
+{"i": 3710, "en": "Automation could not start"}
+{"i": 3711, "en": "Automation failed"}
+{"i": 3712, "en": "Automation finished"}
+{"i": 3713, "en": "Automation group sections"}
+{"i": 3714, "en": "Automation is running"}
+{"i": 3715, "en": "Automation metadata"}
+{"i": 3716, "en": "Automation needs your input"}
+{"i": 3717, "en": "Automation revision:"}
+{"i": 3718, "en": "Automation source"}
+{"i": 3719, "en": "Automation source filters"}
+{"i": 3720, "en": "Automation type"}
+{"i": 3721, "en": "Automation unavailable"}
+{"i": 3722, "en": "Automation views"}
+{"i": 3723, "en": "Automation was interrupted"}
+{"i": 3724, "en": "Automations could not be loaded."}
+{"i": 3725, "en": "Automations triggered by repository events, even when your computer is off."}
+{"i": 3726, "en": "Autopilot runs end-to-end without stopping to check in."}
+{"i": 3727, "en": "Autopilot with fleet"}
+{"i": 3728, "en": "Availability"}
+{"i": 3729, "en": "Availability unknown"}
+{"i": 3730, "en": "Available as a slash command"}
+{"i": 3731, "en": "Available environments appear here automatically."}
+{"i": 3732, "en": "Available on host"}
+{"i": 3733, "en": "Available once the session starts."}
+{"i": 3734, "en": "Available plugins"}
+{"i": 3735, "en": "Available to you across all sessions."}
+{"i": 3736, "en": "Avalara AvaTax"}
+{"i": 3737, "en": "Avalara Classification"}
+{"i": 3738, "en": "Avalara Cross-Border"}
+{"i": 3739, "en": "Avalara Developer Documentation"}
+{"i": 3740, "en": "Avalara Returns"}
+{"i": 3741, "en": "Avalara Tax Content"}
+{"i": 3742, "en": "Avalara Tax Registrations and Business Licenses"}
+{"i": 3743, "en": "Average gap"}
+{"i": 3744, "en": "Average lag"}
+{"i": 3745, "en": "Await"}
+{"i": 3746, "en": "Awaiting eligible Shadow job"}
+{"i": 3747, "en": "Awaiting ready for review"}
+{"i": 3748, "en": "Awesome Copilot MCP Server"}
+{"i": 3749, "en": "Axe"}
+{"i": 3750, "en": "Axiom"}
+{"i": 3751, "en": "Azure AI Foundry"}
+{"i": 3752, "en": "Azure API key"}
+{"i": 3753, "en": "Azure API version"}
+{"i": 3754, "en": "Azure DevOps access is unavailable. Close this dialog and try again."}
+{"i": 3755, "en": "Azure Kubernetes Service"}
+{"i": 3756, "en": "Azure MCP Server"}
+{"i": 3757, "en": "Azure REST API version, e.g. \"2024-10-21\". Leave as the default unless your deployment needs a specific version."}
+{"i": 3758, "en": "BEST "}
+{"i": 3759, "en": "BG Plane"}
+{"i": 3760, "en": "BOOLEAN INT LONG FLOAT DOUBLE CHARARRAY BYTEARRAY BAG TUPLE MAP "}
+{"i": 3761, "en": "Back to chat"}
+{"i": 3762, "en": "Back to reference "}
+{"i": 3763, "en": "Back to repository list"}
+{"i": 3764, "en": "Back to session"}
+{"i": 3765, "en": "Backend diagnostics"}
+{"i": 3766, "en": "Backend state"}
+{"i": 3767, "en": "Background activity"}
+{"i": 3768, "en": "Background subagent in a dedicated child"}
+{"i": 3769, "en": "Background subagent in this agent"}
+{"i": 3770, "en": "Background subagent in this agent. No separate child conversation."}
+{"i": 3771, "en": "Background sync / Alive"}
+{"i": 3772, "en": "Background task"}
+{"i": 3773, "en": "Background tasks"}
+{"i": 3774, "en": "Backlog"}
+{"i": 3775, "en": "Backoff until "}
+{"i": 3776, "en": "Backslash"}
+{"i": 3777, "en": "Backtick"}
+{"i": 3778, "en": "Backward"}
+{"i": 3779, "en": "Bad Request"}
+{"i": 3780, "en": "BadgeCheck"}
+{"i": 3781, "en": "Balance"}
+{"i": 3782, "en": "Balances cost/speed and capability based on task complexity."}
+{"i": 3783, "en": "Bandage"}
+{"i": 3784, "en": "Banner shown"}
+{"i": 3785, "en": "Bars"}
+{"i": 3786, "en": "Base UI"}
+{"i": 3787, "en": "Base URL copied"}
+{"i": 3788, "en": "Base branch"}
+{"i": 3789, "en": "Base parser provided to `markdown` should be a Markdown parser"}
+{"i": 3790, "en": "Base path on host"}
+{"i": 3791, "en": "Base16 Flat"}
+{"i": 3792, "en": "Base16 Mocha"}
+{"i": 3793, "en": "Basicmachines Co Basic Memory"}
+{"i": 3794, "en": "Bath"}
+{"i": 3795, "en": "Bcc"}
+{"i": 3796, "en": "Bearer token"}
+{"i": 3797, "en": "Because"}
+{"i": 3798, "en": "Bed"}
+{"i": 3799, "en": "BedDouble"}
+{"i": 3800, "en": "Before Christ"}
+{"i": 3801, "en": "Before and after"}
+{"i": 3802, "en": "BeforeDragging"}
+{"i": 3803, "en": "Bibitem"}
+{"i": 3804, "en": "BigInt defaults cannot be represented in JSON Schema"}
+{"i": 3805, "en": "BigInt literals cannot be represented in JSON Schema"}
+{"i": 3806, "en": "Billing setup required"}
+{"i": 3807, "en": "Binary"}
+{"i": 3808, "en": "Binary file - no diff available"}
+{"i": 3809, "en": "Binary file — no diff available"}
+{"i": 3810, "en": "Bind a dev server without clashing across worktrees."}
+{"i": 3811, "en": "BittleBits GEO Assistant"}
+{"i": 3812, "en": "Black"}
+{"i": 3813, "en": "Black Duck Security Scanner"}
+{"i": 3814, "en": "Blame"}
+{"i": 3815, "en": "Blinds"}
+{"i": 3816, "en": "Block ClassBody SwitchBody EnumBody ObjectExpression ArrayExpression ObjectType"}
+{"i": 3817, "en": "Block EnumBody DeclarationList"}
+{"i": 3818, "en": "Block EnumBody DeclarationList SwitchBody ArrayExpression ValueList"}
+{"i": 3819, "en": "Block KeyframeList"}
+{"i": 3820, "en": "Block RuleSet"}
+{"i": 3821, "en": "Block SwitchBlock SelectBlock LiteralValue InterfaceType StructType SpecList"}
+{"i": 3822, "en": "Block decorations may not be specified via plugins"}
+{"i": 3823, "en": "Blocked by policy"}
+{"i": 3824, "en": "Blocking dialog handler failed:"}
+{"i": 3825, "en": "Blocks"}
+{"i": 3826, "en": "Blue Dolphin"}
+{"i": 3827, "en": "Bluetooth"}
+{"i": 3828, "en": "Bob Amplitude"}
+{"i": 3829, "en": "Bob Frequency"}
+{"i": 3830, "en": "Bolt"}
+{"i": 3831, "en": "BookmarkStore"}
+{"i": 3832, "en": "Bookmarked"}
+{"i": 3833, "en": "Bookmarks"}
+{"i": 3834, "en": "Bounded"}
+{"i": 3835, "en": "Boxes"}
+{"i": 3836, "en": "Braces"}
+{"i": 3837, "en": "Brainfuck"}
+{"i": 3838, "en": "Branch on session.create vs session.archive in one script."}
+{"i": 3839, "en": "Branch or PR"}
+{"i": 3840, "en": "Branch update failed"}
+{"i": 3841, "en": "Branch update strategy"}
+{"i": 3842, "en": "Branch update unavailable"}
+{"i": 3843, "en": "Branches"}
+{"i": 3844, "en": "Branches refreshed."}
+{"i": 3845, "en": "BreckenWander Travel"}
+{"i": 3846, "en": "Brewfile"}
+{"i": 3847, "en": "BrickWall"}
+{"i": 3848, "en": "Bridge destroyed"}
+{"i": 3849, "en": "BriefcaseMedical"}
+{"i": 3850, "en": "Bright Data"}
+{"i": 3851, "en": "Bright green"}
+{"i": 3852, "en": "Brightdata"}
+{"i": 3853, "en": "Bring an archived session back."}
+{"i": 3854, "en": "Bring design context into your AI-powered workflow."}
+{"i": 3855, "en": "Bring forward"}
+{"i": 3856, "en": "Bring notes, documents, or code. No GitHub repository needed."}
+{"i": 3857, "en": "Bring the tools and context you use every day into Copilot."}
+{"i": 3858, "en": "Bring to front"}
+{"i": 3859, "en": "Bring your own API keys to use model providers beyond Copilot."}
+{"i": 3860, "en": "Bring your own model providers"}
+{"i": 3861, "en": "Broom"}
+{"i": 3862, "en": "Browse Azure ML registry"}
+{"i": 3863, "en": "Browse Azure ML registry models"}
+{"i": 3864, "en": "Browse MCP servers by category."}
+{"i": 3865, "en": "Browse all plugins"}
+{"i": 3866, "en": "Browse and attach files and folders from Microsoft OneDrive."}
+{"i": 3867, "en": "Browse and manage MCP servers, plugins, skills, and other extensions from the sidebar."}
+{"i": 3868, "en": "Browse canvas"}
+{"i": 3869, "en": "Browse connectors"}
+{"i": 3870, "en": "Browse extensions"}
+{"i": 3871, "en": "Browse files and folders in OneDrive."}
+{"i": 3872, "en": "Browse plugins"}
+{"i": 3873, "en": "Browse skills"}
+{"i": 3874, "en": "Browse the catalog to find MCP servers, plugins, skills, extensions, and canvases."}
+{"i": 3875, "en": "Browser PerformanceObserver long-task entries, when the WebView engine exposes them."}
+{"i": 3876, "en": "Browser preview"}
+{"i": 3877, "en": "Browser preview URL is not allowed."}
+{"i": 3878, "en": "Browser screenshot did not return PNG image data."}
+{"i": 3879, "en": "Browser, new tab"}
+{"i": 3880, "en": "Browsing is limited to the first "}
+{"i": 3881, "en": "Brush"}
+{"i": 3882, "en": "BrushCleaning"}
+{"i": 3883, "en": "Budget"}
+{"i": 3884, "en": "Buffer"}
+{"i": 3885, "en": "Bug"}
+{"i": 3886, "en": "Bug Chance"}
+{"i": 3887, "en": "Bug Hit Force"}
+{"i": 3888, "en": "Bug Speed"}
+{"i": 3889, "en": "Build a personal landing page with dark mode."}
+{"i": 3890, "en": "Build a snake game with score tracking and increasing speed."}
+{"i": 3891, "en": "Build a stack of small, dependent PRs — one session per layer, each reviewed natively, then linked as a GitHub Stack. Accepts a message after the command."}
+{"i": 3892, "en": "Build a to-do web app with smooth animations."}
+{"i": 3893, "en": "Build a weather app that shows live forecasts."}
+{"i": 3894, "en": "Build browser games on gamedev.pl from your coding agent."}
+{"i": 3895, "en": "Build on your code, documentation, and shared projects."}
+{"i": 3896, "en": "Build personal interactive apps with real URLs and persistent storage, using any AI."}
+{"i": 3897, "en": "Build secure, accessible, reliable software."}
+{"i": 3898, "en": "Build, test, and deploy hosted agents with Microsoft Foundry."}
+{"i": 3899, "en": "Building the widget timed out. Try again."}
+{"i": 3900, "en": "Building widget"}
+{"i": 3901, "en": "Building your widget..."}
+{"i": 3902, "en": "Built-in, Plugin-contributed"}
+{"i": 3903, "en": "Bulk stage prompt"}
+{"i": 3904, "en": "Bundled"}
+{"i": 3905, "en": "Bundled Git unavailable"}
+{"i": 3906, "en": "ByHeight"}
+{"i": 3907, "en": "ByPos"}
+{"i": 3908, "en": "Bypass branch rules and merge now."}
+{"i": 3909, "en": "Bypass rules and merge"}
+{"i": 3910, "en": "Bypass rules and rebase merge"}
+{"i": 3911, "en": "Bypass rules and squash merge"}
+{"i": 3912, "en": "Byte out of range"}
+{"i": 3913, "en": "Bytes"}
+{"i": 3914, "en": "CAC"}
+{"i": 3915, "en": "CANVAS"}
+{"i": 3916, "en": "CAST Imaging MCP Server"}
+{"i": 3917, "en": "CI failure instructions"}
+{"i": 3918, "en": "CI failures"}
+{"i": 3919, "en": "CI, Build and test"}
+{"i": 3920, "en": "CLI"}
+{"i": 3921, "en": "CLI Processes"}
+{"i": 3922, "en": "CLI processes"}
+{"i": 3923, "en": "CLI session"}
+{"i": 3924, "en": "CMake"}
+{"i": 3925, "en": "COLOR"}
+{"i": 3926, "en": "CPU threads"}
+{"i": 3927, "en": "CQL"}
+{"i": 3928, "en": "CRON"}
+{"i": 3929, "en": "CRON syntax"}
+{"i": 3930, "en": "CRON syntax. Opens in a new browser tab."}
+{"i": 3931, "en": "Cache"}
+{"i": 3932, "en": "Cache queries"}
+{"i": 3933, "en": "Cache reads"}
+{"i": 3934, "en": "Cache rebuilt"}
+{"i": 3935, "en": "Cache writes"}
+{"i": 3936, "en": "Cached input"}
+{"i": 3937, "en": "Calculator"}
+{"i": 3938, "en": "Calendar"}
+{"i": 3939, "en": "CalendarDays"}
+{"i": 3940, "en": "CalendarFold"}
+{"i": 3941, "en": "CallExpression/VariableName TaggedTemplateExpression/VariableName"}
+{"i": 3942, "en": "CallTag ValueName FontName"}
+{"i": 3943, "en": "Callbacks"}
+{"i": 3944, "en": "Calling `require` for \""}
+{"i": 3945, "en": "Calls"}
+{"i": 3946, "en": "Calls to EditorView.setState are not allowed while an update is in progress"}
+{"i": 3947, "en": "Calls to EditorView.update are not allowed while an update is in progress"}
+{"i": 3948, "en": "Calm Days, Sober Nights Sky"}
+{"i": 3949, "en": "Cam Follow"}
+{"i": 3950, "en": "Cam Scroll Max"}
+{"i": 3951, "en": "Cam Scroll Min"}
+{"i": 3952, "en": "Can merge by bypassing rules"}
+{"i": 3953, "en": "Can merge cleanly."}
+{"i": 3954, "en": "Can merge with admin bypass"}
+{"i": 3955, "en": "Can not derive from a modified tag"}
+{"i": 3956, "en": "Can't add per-node props to node types"}
+{"i": 3957, "en": "Can't be merged again."}
+{"i": 3958, "en": "Can't generate CSS selector for non-element node type."}
+{"i": 3959, "en": "Can't read the data of '"}
+{"i": 3960, "en": "Can't store a per-node prop on a node type"}
+{"i": 3961, "en": "Cancel and try again after restoring access."}
+{"i": 3962, "en": "Cancel connection"}
+{"i": 3963, "en": "Cancel model download"}
+{"i": 3964, "en": "Cancel operation"}
+{"i": 3965, "en": "Cancel original operation"}
+{"i": 3966, "en": "Cancel queued"}
+{"i": 3967, "en": "Cancel schedule?"}
+{"i": 3968, "en": "Cancel the selected model's download."}
+{"i": 3969, "en": "Cancel widget creation"}
+{"i": 3970, "en": "Canceling schedule"}
+{"i": 3971, "en": "Cancelled. Nothing was added."}
+{"i": 3972, "en": "Cancelled. The Skill is unchanged."}
+{"i": 3973, "en": "Cancelling connection…"}
+{"i": 3974, "en": "Cancelling the SSH connection…"}
+{"i": 3975, "en": "Cancelling… This isn't confirmed yet."}
+{"i": 3976, "en": "Cannot "}
+{"i": 3977, "en": "Cannot access index `"}
+{"i": 3978, "en": "Cannot add the same private member more than once"}
+{"i": 3979, "en": "Cannot call `"}
+{"i": 3980, "en": "Cannot compile `"}
+{"i": 3981, "en": "Cannot compile unknown node `"}
+{"i": 3982, "en": "Cannot confirm the repository identity from this checkout's `origin`. Make sure the host is reachable and the directory is the intended repository, then try again."}
+{"i": 3983, "en": "Cannot convert undefined or null to object"}
+{"i": 3984, "en": "Cannot create clouds without an attached canvas"}
+{"i": 3985, "en": "Cannot create synthetic image attachments without a canvas"}
+{"i": 3986, "en": "Cannot derive an AA colorblind diff foreground"}
+{"i": 3987, "en": "Cannot derive an AA diff hunk foreground"}
+{"i": 3988, "en": "Cannot find module '"}
+{"i": 3989, "en": "Cannot merge"}
+{"i": 3990, "en": "Cannot parse a reference cycle that closes through a transform"}
+{"i": 3991, "en": "Cannot read private member from an object whose class did not declare it"}
+{"i": 3992, "en": "Cannot resolve promise with itself"}
+{"i": 3993, "en": "Cannot restore a browser preview without its URL."}
+{"i": 3994, "en": "Cannot serialize code with `"}
+{"i": 3995, "en": "Cannot serialize emphasis with `"}
+{"i": 3996, "en": "Cannot serialize rules with `"}
+{"i": 3997, "en": "Cannot serialize rules with repetition `"}
+{"i": 3998, "en": "Cannot serialize strong with `"}
+{"i": 3999, "en": "Cannot serialize title with `"}
+{"i": 4000, "en": "Cannot specify both `message` and `error` params"}
+{"i": 4001, "en": "Cannot specify children on an index route"}
+{"i": 4002, "en": "Cannot write private member to an object whose class did not declare it"}
+{"i": 4003, "en": "Canvas artifact files"}
+{"i": 4004, "en": "Canvas capable"}
+{"i": 4005, "en": "Canvas color"}
+{"i": 4006, "en": "Canvas extension check finished. Some extensions still couldn't load."}
+{"i": 4007, "en": "Canvas extensions"}
+{"i": 4008, "en": "Canvas extensions loaded."}
+{"i": 4009, "en": "Canvas from URL…"}
+{"i": 4010, "en": "Canvas icon"}
+{"i": 4011, "en": "Canvas import requires an active session."}
+{"i": 4012, "en": "Canvas opening was cancelled."}
+{"i": 4013, "en": "Canvas required"}
+{"i": 4014, "en": "Canvases, sidebar section"}
+{"i": 4015, "en": "Cap JS"}
+{"i": 4016, "en": "Capabilities"}
+{"i": 4017, "en": "Caps the memory budget against everything already running on this machine."}
+{"i": 4018, "en": "Capture"}
+{"i": 4019, "en": "Capture screenshot"}
+{"i": 4020, "en": "Capture screenshots of webpages as images or PDFs with Screenshot Scout."}
+{"i": 4021, "en": "Captured browser preview"}
+{"i": 4022, "en": "Captured browser viewport to annotate"}
+{"i": 4023, "en": "Captured code preview"}
+{"i": 4024, "en": "Captured diff workspace mismatch."}
+{"i": 4025, "en": "Captured diffs cannot request live workspace content."}
